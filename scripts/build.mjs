@@ -1,0 +1,1828 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import { fileURLToPath } from 'node:url';
+import {
+  readUtf8,
+  readJsonUtf8,
+  writeUtf8,
+  writeJsonUtf8,
+  normalizeUrlPath,
+  buildCanonicalUrl
+} from './lib/fs-utf8.mjs';
+import { formatMoney } from './lib/rates.mjs';
+import { buildCollections } from './lib/collections.mjs';
+import { buildGuides } from './lib/guides.mjs';
+import { getProductHistoryMetrics, getTodayUtcDateStr } from './lib/history.mjs';
+import { generateBrandIcons } from './lib/icon.mjs';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const DEFAULT_ROOT = path.resolve(__dirname, '..');
+
+export function escapeHtml(str) {
+  return String(str ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function escapeJsonForScript(obj) {
+  return JSON.stringify(obj).replace(/</g, '\\u003c');
+}
+
+function compactCss(css) {
+  return String(css)
+    .replace(/\/\*[\s\S]*?\*\//g, '')
+    .replace(/\s+/g, ' ')
+    .replace(/\s*([{};,:>])\s*/g, '$1')
+    .replace(/;}/g, '}')
+    .trim();
+}
+
+function compactJs(js) {
+  return String(js)
+    .split('\n')
+    .map((l) => l.trim())
+    .filter((l) => l && !l.startsWith('//'))
+    .join('\n');
+}
+
+function sha256Short(payload) {
+  return crypto.createHash('sha256').update(String(payload), 'utf8').digest('hex').slice(0, 20);
+}
+
+function buildShopifyImgTag(src, alt, { priority = false, id = '', extraData = '' } = {}) {
+  if (!src) {
+    return `<div class="card-placeholder">${escapeHtml(alt || 'Glove image')}</div>`;
+  }
+  const isShopifyCdn = /cdn\.shopify\.com|\/cdn\/shop\//i.test(src);
+  let srcsetAttr = '';
+  if (isShopifyCdn && !/[?&]width=\d+/i.test(src)) {
+    const sep = src.includes('?') ? '&' : '?';
+    const w320 = `${src}${sep}width=320`;
+    const w640 = `${src}${sep}width=640`;
+    srcsetAttr = ` srcset="${escapeHtml(w320)} 320w, ${escapeHtml(w640)} 640w" sizes="(max-width: 640px) 46vw, 300px"`;
+  }
+  const loadAttr = priority
+    ? 'fetchpriority="high" decoding="async"'
+    : 'loading="lazy" decoding="async"';
+  const idAttr = id ? ` id="${escapeHtml(id)}"` : '';
+  const dataAttr = extraData ? ` ${extraData}` : '';
+  return `<img${idAttr} src="${escapeHtml(src)}"${srcsetAttr} alt="${escapeHtml(alt || '')}" width="320" height="320" ${loadAttr}${dataAttr}>`;
+}
+
+function renderBreadcrumbJsonLd(siteUrl, crumbs) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: crumbs.map((c, idx) => ({
+      '@type': 'ListItem',
+      position: idx + 1,
+      name: c.name,
+      item: buildCanonicalUrl(siteUrl, c.path)
+    }))
+  };
+}
+
+function renderItemListJsonLd(siteUrl, products, maxItems = 24) {
+  const indexableProducts = products.filter((p) => p.isCompared);
+  const slice = indexableProducts.slice(0, maxItems);
+  if (slice.length === 0) return null;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    numberOfItems: indexableProducts.length,
+    itemListElement: slice.map((p, idx) => ({
+      '@type': 'ListItem',
+      position: idx + 1,
+      url: buildCanonicalUrl(siteUrl, `/p/${p.slug}/`),
+      name: p.title
+    }))
+  };
+}
+
+function renderBreadcrumbsHtml(crumbs) {
+  if (!crumbs || crumbs.length <= 1) return '';
+  const parts = crumbs.map((c, idx) => {
+    if (idx === crumbs.length - 1) return `<span>${escapeHtml(c.name)}</span>`;
+    return `<a href="${escapeHtml(normalizeUrlPath(c.path))}">${escapeHtml(c.name)}</a><span>/</span>`;
+  });
+  return `<nav class="breadcrumbs" aria-label="Breadcrumb">${parts.join(' ')}</nav>`;
+}
+
+function stripEmDash(str) {
+  return String(str ?? '').replace(/\s*\u2014\s*/g, ' - ');
+}
+
+const CAT_SHORT_MAP = {
+  'boxing-gloves': 'Boxing',
+  'muay-thai-gloves': 'Muay Thai',
+  'sparring-gloves': 'Sparring',
+  'bag-gloves': 'Bag',
+  'mma-gloves': 'MMA'
+};
+
+function renderCompareButton(p, extraClass = '') {
+  const sizeList = p.inStockSizes.length > 0 ? p.inStockSizes : p.allSizes;
+  const cls = extraClass ? `btn-compare-toggle ${extraClass}` : 'btn-compare-toggle';
+  const savingVal = Math.max(p.maxSameColorSavingPct || 0, p.maxRetailSalePct || 0);
+  return `<button type="button" class="${cls}"
+    data-compare-btn
+    data-compare-slug="${escapeHtml(p.slug)}"
+    data-compare-title="${escapeHtml(p.title)}"
+    data-compare-brand="${escapeHtml(p.brand)}"
+    data-compare-cat="${escapeHtml(CAT_SHORT_MAP[p.category] || 'Boxing')}"
+    data-compare-usd="${p.minPriceUsd}"
+    data-compare-maxusd="${p.maxPriceUsd}"
+    data-compare-saving="${savingVal}"
+    data-compare-stores="${p.inStockStoreCount}"
+    data-compare-beststore="${escapeHtml(p.bestOffer?.storeName || '')}"
+    data-compare-besturl="${escapeHtml(p.bestOffer?.url || `/p/${p.slug}/`)}"
+    data-compare-instock="${p.inStock ? '1' : '0'}"
+    data-compare-closure="${escapeHtml(p.closure || 'velcro')}"
+    data-compare-material="${escapeHtml(p.material || 'unknown')}"
+    data-compare-sizes="${escapeHtml(sizeList.join(', '))}"
+    data-compare-colors="${(p.colors || []).length}"
+    data-compare-img="${escapeHtml(p.image || '')}">+ Compare</button>`;
+}
+
+function shortPillLabel(lbl) {
+  return String(lbl || '')
+    .replace('Velcro / Hook & Loop', 'Velcro')
+    .replace('Genuine Leather', 'Real Leather')
+    .replace('Microfiber & Synthetic', 'Microfiber')
+    .replace('Pro Tier ($200+)', '$200+ Pro');
+}
+
+function renderStatPills(totalCount, comparedCount, minUsd) {
+  const p1 = `<span class="stat-pill">${totalCount} ${totalCount === 1 ? 'GLOVE' : 'GLOVES'}</span>`;
+  const p2 = comparedCount > 0 ? `<span class="stat-pill accent">${comparedCount} MULTI-STORE</span>` : '';
+  const p3 = minUsd != null
+    ? `<span class="stat-pill">FROM <span data-price-amount="${minUsd}" data-price-currency="USD">${escapeHtml(formatMoney(minUsd, 'USD', { wholeIfClean: true }))}</span></span>`
+    : '';
+  return `<div class="stat-pills">${p1}${p2}${p3}</div>`;
+}
+
+function firstProductImage(list, siteUrl) {
+  const hit = (list || []).find((p) => p.inStock && p.image) || (list || []).find((p) => p.image);
+  return hit?.image || `${String(siteUrl || '').replace(/\/+$/, '')}/logo.png`;
+}
+
+function renderProductCard(p, { priority = false } = {}) {
+  const swatches = (p.colors || []).slice(0, 6).map((c) => {
+    const imgAttr = c.image ? ` data-swatch-image="${escapeHtml(c.image)}"` : '';
+    return `<span class="swatch-dot" style="background:${escapeHtml(c.hex || '#475569')}" title="${escapeHtml(c.label)}"${imgAttr}></span>`;
+  }).join('');
+
+  const sizeList = p.inStockSizes.length > 0 ? p.inStockSizes : p.allSizes;
+  const sizePreview = sizeList.slice(0, 4).join(' · ');
+  const savingBadge = p.maxSameColorSavingPct >= 5
+    ? `<span class="badge-saving">Up to ${p.maxSameColorSavingPct}% cheaper</span>`
+    : '';
+  const saleBadge = p.maxRetailSalePct >= 10 && p.maxSameColorSavingPct < 5
+    ? `<span class="badge-sale">-${p.maxRetailSalePct}% RRP</span>`
+    : '';
+
+  const storeLabel = p.inStockStoreCount >= 2
+    ? `<span class="card-stores">${p.inStockStoreCount} shops</span>`
+    : p.inStockStoreCount === 1
+      ? `<span class="card-stores single">1 shop</span>`
+      : `<span class="card-stores single">Sold out</span>`;
+
+  const priceAmount = p.inStockStoreCount === 1 && p.bestOffer
+    ? p.bestOffer.priceNative
+    : p.minPriceUsd;
+  const priceCur = p.inStockStoreCount === 1 && p.bestOffer
+    ? p.bestOffer.currency
+    : 'USD';
+
+  return `
+    <article class="product-card"
+      data-product-card
+      data-title="${escapeHtml(`${p.title} ${p.brand}`.toLowerCase())}"
+      data-brand="${escapeHtml(p.brandSlug)}"
+      data-sizes="${escapeHtml(sizeList.join('|'))}"
+      data-colors="${escapeHtml((p.filterColors || []).join(','))}"
+      data-closure="${escapeHtml(p.closure || '')}"
+      data-material="${escapeHtml(p.material || '')}"
+      data-compared="${p.isCompared ? '1' : '0'}"
+      data-price-usd="${p.minPriceUsd}"
+      data-stores="${p.inStockStoreCount}"
+      data-saving="${p.maxSameColorSavingPct || 0}">
+      <a href="/p/${escapeHtml(p.slug)}/" class="card-media">
+        ${savingBadge}
+        ${saleBadge}
+        ${buildShopifyImgTag(p.image, p.title, { priority })}
+      </a>
+      <div class="card-body">
+        <div class="card-top-row">
+          <div class="card-brand">${escapeHtml(p.brand)}</div>
+          ${renderCompareButton(p)}
+        </div>
+        <a href="/p/${escapeHtml(p.slug)}/"><h3 class="card-title">${escapeHtml(p.title)}</h3></a>
+        ${swatches ? `<div class="card-swatches">${swatches}</div>` : ''}
+        ${sizePreview ? `<div class="card-sizes">${escapeHtml(sizePreview)}</div>` : ''}
+        <div class="card-footer">
+          <div class="card-price">
+            ${p.inStockStoreCount >= 2 ? '<small>from</small>' : ''}
+            <span data-price-amount="${priceAmount}" data-price-currency="${escapeHtml(priceCur)}">${escapeHtml(formatMoney(priceAmount, priceCur))}</span>
+          </div>
+          ${storeLabel}
+        </div>
+      </div>
+    </article>`;
+}
+
+function renderFilterBar(products) {
+  if (products.length < 2) return '';
+  const brandsMap = new Map();
+  const sizesSet = new Set();
+  const colorsSet = new Set();
+
+  for (const p of products) {
+    if (p.brandSlug && p.brand) brandsMap.set(p.brandSlug, p.brand);
+    for (const s of p.allSizes || []) sizesSet.add(s);
+    for (const c of p.filterColors || []) colorsSet.add(c);
+  }
+
+  const brandOptions = Array.from(brandsMap.entries())
+    .sort((a, b) => a[1].localeCompare(b[1]))
+    .map(([slug, name]) => `<option value="${escapeHtml(slug)}">${escapeHtml(name)}</option>`)
+    .join('');
+
+  const sizeOrder = ['4 oz', '6 oz', '7 oz', '8 oz', '10 oz', '12 oz', '14 oz', '16 oz', '18 oz', '20 oz', '22 oz', '24 oz', 'S', 'M', 'L', 'XL', 'S/M', 'L/XL'];
+  const sortedSizes = Array.from(sizesSet).sort((a, b) => {
+    const ia = sizeOrder.indexOf(a);
+    const ib = sizeOrder.indexOf(b);
+    return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+  });
+  const sizeOptions = sortedSizes.map((s) => `<option value="${escapeHtml(s)}">${escapeHtml(s)}</option>`).join('');
+
+  const colorOptions = Array.from(colorsSet).sort().map((c) => {
+    const label = c.charAt(0).toUpperCase() + c.slice(1);
+    return `<option value="${escapeHtml(c)}">${escapeHtml(label)}</option>`;
+  }).join('');
+
+  return `
+    <div class="advisor-banner" data-advisor-banner>
+      <span>Quick Pick applied</span>
+      <button type="button" class="color-pill" data-advisor-reset>Reset</button>
+    </div>
+    <div class="filter-bar" data-filter-bar>
+      <input type="search" data-f-query placeholder="Search model..." aria-label="Filter models">
+      ${sizeOptions ? `<select data-f-size aria-label="Weight"><option value="">Weight</option>${sizeOptions}</select>` : ''}
+      ${brandsMap.size > 1 ? `<select data-f-brand aria-label="Brand"><option value="">Brand</option>${brandOptions}</select>` : ''}
+      <select data-f-closure aria-label="Strap">
+        <option value="">Strap</option>
+        <option value="velcro">Velcro</option>
+        <option value="lace-up">Lace-Up</option>
+      </select>
+      <select data-f-material aria-label="Material">
+        <option value="">Material</option>
+        <option value="leather">Leather</option>
+        <option value="synthetic">Microfiber / PU</option>
+      </select>
+      ${colorOptions ? `<select data-f-color aria-label="Color"><option value="">Color</option>${colorOptions}</select>` : ''}
+      <select data-f-maxprice aria-label="Max Price">
+        <option value="">Max Price</option>
+        <option value="75">Under 75</option>
+        <option value="100">Under 100</option>
+        <option value="150">Under 150</option>
+        <option value="200">Under 200</option>
+      </select>
+      <label class="filter-check">
+        <input type="checkbox" data-f-compared>
+        2+ Shops
+      </label>
+      <select data-f-sort aria-label="Sort">
+        <option value="stores">Sort: Top Match</option>
+        <option value="saving">Biggest Drop</option>
+        <option value="price-asc">Price: Low</option>
+        <option value="price-desc">Price: High</option>
+      </select>
+      <span class="filter-count" data-filter-count>${products.length} gloves</span>
+    </div>`;
+}
+
+function renderGloveDnaCard(p) {
+  const cutMap = {
+    'muay-thai-gloves': 'Thai Cut · Short clinch cuff',
+    'sparring-gloves': 'Sparring Cut · Soft partner foam',
+    'bag-gloves': 'Bag Cut · Dense heavy-bag foam',
+    'mma-gloves': 'MMA Cut · Open-palm grip',
+    'boxing-gloves': 'Boxing Cut · Locked wrist cuff'
+  };
+  const cutText = cutMap[p.category] || cutMap['boxing-gloves'];
+
+  const closureText = p.closure === 'lace-up'
+    ? 'Lace-Up · Max wrist lock'
+    : 'Velcro · Quick solo on/off';
+
+  const matText = p.material === 'leather'
+    ? 'Real Cowhide Leather'
+    : p.material === 'microfiber'
+      ? 'Pro Microfiber Shell'
+      : p.material === 'synthetic'
+        ? 'Synthetic PU Shell'
+        : 'Check shop specs';
+
+  const weightTip = p.category === 'mma-gloves'
+    ? '4 oz Fight · 7 oz Spar'
+    : '10-12 oz Bag · 14-16 oz Spar';
+
+  return `
+    <section class="dna-card">
+      <h2 style="margin:0;font-size:1.12rem">Quick Breakdown</h2>
+      <div class="dna-grid">
+        <div class="dna-item">
+          <strong>Cut</strong>
+          <span>${escapeHtml(cutText)}</span>
+        </div>
+        <div class="dna-item">
+          <strong>Strap</strong>
+          <span>${escapeHtml(closureText)}</span>
+        </div>
+        <div class="dna-item">
+          <strong>Shell</strong>
+          <span>${escapeHtml(matText)}</span>
+        </div>
+        <div class="dna-item">
+          <strong>Sizing</strong>
+          <span>${escapeHtml(weightTip)} · <a href="/guides/boxing-glove-size-weight-guide/">Chart →</a></span>
+        </div>
+      </div>
+    </section>`;
+}
+
+function renderPriceHistorySvg(points) {
+  if (!points || points.length < 2) return '';
+  const w = 560;
+  const h = 110;
+  const pad = 14;
+  const prices = points.map((pt) => pt.p);
+  const minP = Math.min(...prices);
+  const maxP = Math.max(...prices);
+  const span = Math.max(maxP - minP, 1);
+
+  const coords = points.map((pt, idx) => {
+    const x = pad + (idx / (points.length - 1)) * (w - pad * 2);
+    const y = h - pad - ((pt.p - minP) / span) * (h - pad * 2);
+    return `${x.toFixed(1)},${y.toFixed(1)}`;
+  }).join(' ');
+
+  return `
+    <svg viewBox="0 0 ${w} ${h}" width="100%" height="110" role="img" aria-label="Daily lowest USD price trend" style="margin-top:0.65rem;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px">
+      <polyline fill="none" stroke="#047857" stroke-width="2.5" points="${coords}" />
+    </svg>`;
+}
+
+function renderLayout({
+  config,
+  ratesData,
+  urlPath,
+  title,
+  description,
+  isIndexable,
+  ogImage = '',
+  ogType = 'website',
+  jsonLdBlocks = [],
+  currentNav = '',
+  todayDateStr,
+  bodyHtml
+}) {
+  const cleanPath = normalizeUrlPath(urlPath);
+  const canonicalUrl = buildCanonicalUrl(config.siteUrl, cleanPath);
+  const buildDateStr = todayDateStr || getTodayUtcDateStr();
+
+  const robotsMeta = isIndexable ? '' : '\n  <meta name="robots" content="noindex,follow">';
+  const canonicalLink = isIndexable ? `\n  <link rel="canonical" href="${escapeHtml(canonicalUrl)}">` : '';
+  const ogUrlMeta = isIndexable ? `\n  <meta property="og:url" content="${escapeHtml(canonicalUrl)}">` : '';
+  const resolvedOgImage = ogImage || `${config.siteUrl.replace(/\/+$/, '')}/logo.png`;
+  const fontsUrl = 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap';
+
+  const ldScripts = jsonLdBlocks
+    .filter(Boolean)
+    .map((block) => `\n  <script type="application/ld+json">${escapeJsonForScript(block)}</script>`)
+    .join('');
+
+  const currencyOptions = (config.visitorCurrencies || ['USD', 'EUR', 'GBP', 'CAD', 'AUD'])
+    .map((c) => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`)
+    .join('');
+
+  const navItems = [
+    ...config.categories.map((c) => ({ path: `/${c.id}/`, label: c.shortName || c.name })),
+    { path: '/deals/', label: 'Deals' },
+    { path: '/brands/', label: 'Brands' },
+    { path: '/guides/', label: 'Guides' }
+  ];
+
+  const navHtml = navItems.map((n) => {
+    const active = currentNav === n.path ? ' aria-current="page"' : '';
+    return `<a href="${escapeHtml(n.path)}"${active}>${escapeHtml(n.label)}</a>`;
+  }).join('');
+
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${escapeHtml(title)}</title>
+  <meta name="description" content="${escapeHtml(description)}">${robotsMeta}${canonicalLink}
+  <meta property="og:site_name" content="${escapeHtml(config.siteName)}">
+  <meta property="og:title" content="${escapeHtml(title)}">
+  <meta property="og:description" content="${escapeHtml(description)}">
+  <meta property="og:type" content="${escapeHtml(ogType)}">${ogUrlMeta}
+  <meta property="og:image" content="${escapeHtml(resolvedOgImage)}">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="${fontsUrl}" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="${fontsUrl}"></noscript>
+  <link rel="stylesheet" href="/assets/style.css">${ldScripts}
+  <script>window.__SS_RATES__=${escapeJsonForScript({ date: ratesData?.date || '', rates: ratesData?.rates || {} })};</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand-logo">
+        <img src="/logo.png" alt="${escapeHtml(config.siteName)} logo" width="32" height="32">
+        <span>Striking<em>Scout</em></span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">${navHtml}</nav>
+      <div class="header-tools">
+        <div class="search-box" data-global-search>
+          <input type="search" placeholder="Search BGV1, RS11V, Reyes..." aria-label="Search all gloves">
+          <kbd class="search-kbd" aria-hidden="true">/</kbd>
+          <div class="search-dropdown" data-search-dropdown></div>
+        </div>
+        <select class="currency-select" data-currency-select aria-label="Display currency">${currencyOptions}</select>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    ${bodyHtml}
+  </main>
+
+  <div class="compare-bar" id="compare-bar" role="region" aria-label="Head-to-head glove comparison tray">
+    <div class="compare-chips" id="compare-chips"></div>
+    <div class="compare-actions">
+      <button type="button" class="btn-clear-tape" id="btn-clear-tape">Clear</button>
+      <button type="button" class="btn-open-tape" id="btn-open-tape">Select 1 more glove</button>
+    </div>
+  </div>
+
+  <div class="tape-backdrop" id="tape-backdrop" role="dialog" aria-modal="true" aria-label="Head-to-Head Glove Comparison">
+    <div class="tape-modal">
+      <div class="tape-header">
+        <div>
+          <span class="tape-kicker">HEAD-TO-HEAD</span>
+          <h2 style="margin:0;font-size:1.22rem">Which Glove Wins?</h2>
+        </div>
+        <button type="button" class="color-pill" id="btn-close-tape">Close ×</button>
+      </div>
+      <div id="tape-verdict"></div>
+      <div class="tape-grid" id="tape-grid"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="affiliate-disclosure">
+        <strong>Reader-Supported:</strong> When you click a "View deal" link and buy from a shop, we may earn a small commission at zero extra cost to you. Commissions <strong>never</strong> change how prices are sorted. Lowest in-stock price always ranks #1. <a href="/about/#how-we-make-money">How we make money</a> · <a href="/privacy/">Zero-cookie privacy</a>.
+      </div>
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Glove Categories</h4>
+          <ul>
+            ${config.categories.map((c) => `<li><a href="/${escapeHtml(c.id)}/">${escapeHtml(c.name)}</a></li>`).join('')}
+            <li><a href="/deals/">Current Glove Deals</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Buying Guides</h4>
+          <ul>
+            <li><a href="/guides/boxing-glove-size-weight-guide/">Glove Weight &amp; Oz Size Guide</a></li>
+            <li><a href="/guides/boxing-vs-muay-thai-gloves/">Boxing vs. Muay Thai Gloves</a></li>
+            <li><a href="/guides/velcro-vs-lace-up-leather-vs-microfiber/">Velcro vs. Lace-Up &amp; Materials</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Transparency</h4>
+          <ul>
+            <li><a href="/stores/">Tracked Stores &amp; Live Status</a></li>
+            <li><a href="/brands/">All Tracked Brands</a></li>
+            <li><a href="/about/">About &amp; Methodology</a></li>
+            <li><a href="/about/#how-we-make-money">How We Make Money</a></li>
+            <li><a href="/privacy/">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; ${config.year} ${escapeHtml(config.siteName)}. Independent combat sports price comparison.</span>
+        <span>Prices checked <time datetime="${escapeHtml(buildDateStr)}" data-build-date="${escapeHtml(buildDateStr)}">${escapeHtml(buildDateStr)}</time> · ECB FX (${escapeHtml(ratesData?.date || 'latest')})</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/app.js" defer></script>
+</body>
+</html>
+`;
+}
+
+export function buildSite(options = {}) {
+  const rootDir = options.rootDir || DEFAULT_ROOT;
+  const dataDir = options.dataDir || path.join(rootDir, 'data');
+  const outDir = options.outDir || path.join(rootDir, 'dist');
+  const cacheDir = options.cacheDir || path.join(rootDir, '.cache');
+  const todayDateStr = options.todayDateStr || getTodayUtcDateStr();
+
+  const config = readJsonUtf8(path.join(rootDir, 'site.config.json'));
+  const stores = readJsonUtf8(path.join(dataDir, 'stores.json'), []);
+  const ratesData = readJsonUtf8(path.join(dataDir, 'rates.json'), { base: 'EUR', date: todayDateStr, rates: { EUR: 1, USD: 1.058, GBP: 0.832, CAD: 1.482, AUD: 1.628, THB: 36.45 } });
+  const catalog = readJsonUtf8(path.join(dataDir, 'catalog.json'), { generatedAt: null, stats: {}, products: [] });
+  const historyData = readJsonUtf8(path.join(dataDir, 'price-history.json'), { floorDate: config.historyFloorDate, products: {} });
+  const storeStatusData = readJsonUtf8(path.join(dataDir, 'store-status.json'), { updatedAt: null, stores: {} });
+  const prevLastmod = readJsonUtf8(path.join(dataDir, 'lastmod.json'), {});
+
+  const products = Array.isArray(catalog.products) ? catalog.products : [];
+  const comparedProducts = products.filter((p) => p.isCompared);
+  const enabledStores = stores.filter((s) => s.enabled !== false);
+  const totalStoresCount = enabledStores.length;
+
+  fs.rmSync(outDir, { recursive: true, force: true });
+  fs.mkdirSync(outDir, { recursive: true });
+
+  writeUtf8(path.join(outDir, 'assets', 'style.css'), compactCss(readUtf8(path.join(rootDir, 'src', 'style.css'))));
+  writeUtf8(path.join(outDir, 'assets', 'app.js'), compactJs(readUtf8(path.join(rootDir, 'src', 'app.js'))));
+  generateBrandIcons(outDir);
+
+  const sitemapEntries = [];
+  const registerPage = (urlPath, htmlContent, isIndexable, contentFingerprint) => {
+    const cleanPath = normalizeUrlPath(urlPath);
+    const outFile = cleanPath.endsWith('.html')
+      ? path.join(outDir, cleanPath.slice(1))
+      : path.join(outDir, cleanPath.slice(1), 'index.html');
+    writeUtf8(outFile, htmlContent);
+    if (isIndexable) {
+      sitemapEntries.push({ path: cleanPath, fingerprint: sha256Short(contentFingerprint) });
+    }
+  };
+
+  const collections = buildCollections(products, config);
+  const guides = buildGuides(catalog, config);
+
+  const collectionsByCategory = new Map();
+  for (const col of collections) {
+    if (!collectionsByCategory.has(col.category)) collectionsByCategory.set(col.category, []);
+    collectionsByCategory.get(col.category).push(col);
+  }
+
+  const brandGroupsMap = new Map();
+  for (const p of products) {
+    if (!p.brandSlug || p.brandSlug === 'other') continue;
+    if (!brandGroupsMap.has(p.brandSlug)) {
+      brandGroupsMap.set(p.brandSlug, { name: p.brand, slug: p.brandSlug, products: [] });
+    }
+    brandGroupsMap.get(p.brandSlug).products.push(p);
+  }
+  const brandPages = Array.from(brandGroupsMap.values()).map((b) => {
+    const comp = b.products.filter((p) => p.isCompared);
+    const inSt = b.products.filter((p) => p.inStock);
+    const stIds = new Set();
+    const mGroups = new Set();
+    for (const p of b.products) {
+      for (const o of p.offers) {
+        if (o.inStock) {
+          stIds.add(o.storeId);
+          mGroups.add(o.merchantGroup || o.storeId);
+        }
+      }
+    }
+    const pricePool = inSt.length > 0 ? inSt : b.products;
+    const minPriceUsd = Math.min(...pricePool.map((p) => p.minPriceUsd));
+    const isIndexable = b.products.length >= (config.brandMinTotal ?? 6) && comp.length >= (config.brandMinCompared ?? 3) && mGroups.size >= 2;
+    return {
+      ...b,
+      totalCount: b.products.length,
+      comparedCount: comp.length,
+      storeCount: stIds.size,
+      minPriceUsd,
+      isIndexable
+    };
+  }).sort((a, b) => b.comparedCount - a.comparedCount || b.totalCount - a.totalCount || a.name.localeCompare(b.name));
+
+  // =========================================================================
+  // 1. Homepage `/` — Cockpit Bento + 15-Second Glove Advisor (Lot 3)
+  // =========================================================================
+  const topSavingsProducts = comparedProducts
+    .filter((p) => p.maxSameColorSavingPct >= 5)
+    .sort((a, b) => b.maxSameColorSavingPct - a.maxSameColorSavingPct || b.inStockStoreCount - a.inStockStoreCount)
+    .slice(0, 8);
+  const homeShowcase = topSavingsProducts.length >= 4 ? topSavingsProducts : comparedProducts.slice(0, 8);
+
+  const homeCatCardsHtml = config.categories.map((cat) => {
+    const catProds = products.filter((p) => p.category === cat.id);
+    const catComp = catProds.filter((p) => p.isCompared).length;
+    const inSt = catProds.filter((p) => p.inStock);
+    const minUsd = inSt.length > 0 ? Math.min(...inSt.map((p) => p.minPriceUsd)) : null;
+    const metaLine = catComp > 0
+      ? `${catComp} compared · from ${formatMoney(minUsd, 'USD', { wholeIfClean: true })}`
+      : catProds.length > 0
+        ? `${catProds.length} models`
+        : `Browse ${cat.shortName} →`;
+    return `
+      <a href="/${escapeHtml(cat.id)}/" class="cat-card">
+        <div>
+          <h3>${escapeHtml(cat.name)}</h3>
+          <p class="cat-tag">${escapeHtml(cat.shortTag || cat.shortName)}</p>
+        </div>
+        <div class="cat-card-meta">${escapeHtml(metaLine)}</div>
+      </a>`;
+  }).join('');
+
+  const homeGuidesHtml = guides.map((g) => `
+    <a href="${escapeHtml(g.path)}" class="cat-card">
+      <div>
+        <h3>${escapeHtml(g.title)}</h3>
+        <p class="cat-tag">${escapeHtml(g.shortSummary || g.summary)}</p>
+      </div>
+      <div class="cat-card-meta">${g.readingMinutes} min →</div>
+    </a>`).join('');
+
+  const homeTitle = comparedProducts.length > 0
+    ? `${config.siteName}: Compare Boxing, Muay Thai & MMA Glove Prices (${totalStoresCount} Stores)`
+    : `${config.siteName}: Boxing, Muay Thai & MMA Glove Price Tracker (${totalStoresCount} Stores)`;
+  const homeDesc = comparedProducts.length > 0
+    ? `Compare real daily prices on ${comparedProducts.length} boxing, Muay Thai, sparring, bag, and MMA gloves across ${totalStoresCount} fight shops in USD, EUR, GBP, CAD, and AUD.`
+    : `Real price tracker checking ${totalStoresCount} boxing, Muay Thai, and MMA fight shops twice daily across USD, EUR, GBP, CAD, and AUD.`;
+
+  const homeBody = `
+    <section class="hero">
+      <div class="container hero-bento">
+        <div>
+          <span class="hero-eyebrow">Real Prices · Checked 2× Daily</span>
+          <h1>Find the Cheapest Store for Your Next Gloves.</h1>
+          <p>${totalStoresCount} fight shops checked twice daily. Lowest price always #1.</p>
+          <div class="hero-search" data-global-search>
+            <input type="search" placeholder="Search Fairtex BGV1, Rival RS11V, Cleto Reyes 16 oz..." aria-label="Search gloves">
+            <kbd class="search-kbd" aria-hidden="true">/</kbd>
+            <div class="search-dropdown" data-search-dropdown></div>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-card">
+              <div class="stat-value">${totalStoresCount}</div>
+              <div class="stat-label">Fight Shops</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-value">${comparedProducts.length}</div>
+              <div class="stat-label">In 2+ Shops</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-value">${products.length}</div>
+              <div class="stat-label">Glove Models</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-value">5</div>
+              <div class="stat-label">Currencies</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="advisor-card" data-glove-advisor aria-label="Quick Glove Picker">
+          <div class="advisor-header">
+            <h2 class="advisor-title">15-Second Glove Picker</h2>
+            <span class="advisor-tag">QUICK PICK</span>
+          </div>
+          <div>
+            <div class="advisor-group-label">1. What You Train</div>
+            <div class="advisor-pills">
+              <button type="button" class="adv-pill" data-adv-goal="boxing-gloves">All-Around</button>
+              <button type="button" class="adv-pill active" data-adv-goal="sparring-gloves">Sparring</button>
+              <button type="button" class="adv-pill" data-adv-goal="muay-thai-gloves">Muay Thai</button>
+              <button type="button" class="adv-pill" data-adv-goal="bag-gloves">Heavy Bag</button>
+              <button type="button" class="adv-pill" data-adv-goal="mma-gloves">MMA</button>
+            </div>
+          </div>
+          <div>
+            <div class="advisor-group-label">2. Your Weight</div>
+            <div class="advisor-pills">
+              <button type="button" class="adv-pill" data-adv-weight="light">&lt; 65 kg / 145 lbs</button>
+              <button type="button" class="adv-pill active" data-adv-weight="mid">65-80 kg / 145-175 lbs</button>
+              <button type="button" class="adv-pill" data-adv-weight="heavy">&gt; 80 kg / 175+ lbs</button>
+            </div>
+          </div>
+          <div>
+            <div class="advisor-group-label">3. Wrist Strap</div>
+            <div class="advisor-pills">
+              <button type="button" class="adv-pill active" data-adv-setup="velcro">Solo (Velcro)</button>
+              <button type="button" class="adv-pill" data-adv-setup="lace-up">Coach / Lace-Up</button>
+              <button type="button" class="adv-pill" data-adv-setup="any">Either</button>
+            </div>
+          </div>
+          <div class="advisor-readout" id="advisor-readout">Recommended: 16 oz Velcro · Standard sparring spec</div>
+          <a href="/sparring-gloves/?size=16+oz&amp;closure=velcro&amp;advisor=1" class="advisor-cta" id="advisor-cta">See matching gloves →</a>
+        </aside>
+      </div>
+    </section>
+
+    <div class="container">
+      <section class="section">
+        <div class="section-header">
+          <h2>Shop by Style</h2>
+          <a href="/deals/" class="section-link">See live deals →</a>
+        </div>
+        <div class="cat-grid">${homeCatCardsHtml}</div>
+      </section>
+
+      ${homeShowcase.length > 0 ? `
+      <section class="section">
+        <div class="section-header">
+          <h2>Biggest Price Drops Right Now</h2>
+          <a href="/deals/" class="section-link">See all deals →</a>
+        </div>
+        <div class="product-grid">
+          ${homeShowcase.map((p, idx) => renderProductCard(p, { priority: idx < 2 })).join('')}
+        </div>
+      </section>` : ''}
+
+      ${brandPages.length > 0 ? `
+      <section class="section">
+        <div class="section-header">
+          <h2>Top Brands</h2>
+          <a href="/brands/" class="section-link">All ${brandPages.length} brands →</a>
+        </div>
+        <div class="pill-row">
+          ${brandPages.slice(0, 12).map((b) => `<a class="pill-link" href="/brands/${escapeHtml(b.slug)}/">${escapeHtml(b.name)}</a>`).join('')}
+        </div>
+      </section>` : ''}
+
+      <section class="section">
+        <div class="section-header">
+          <h2>Quick Buying Guides</h2>
+          <a href="/guides/" class="section-link">All guides →</a>
+        </div>
+        <div class="cat-grid">${homeGuidesHtml}</div>
+      </section>
+
+      <section class="section trust-strip" aria-label="How StrikingScout works">
+        <div class="trust-card"><span>✓</span> ${totalStoresCount} Stores Checked 2× Daily</div>
+        <div class="trust-card"><span>✓</span> Lowest Price Always Ranked #1</div>
+        <div class="trust-card"><span>✓</span> Same-Color Verified Savings</div>
+      </section>
+    </div>`;
+
+  const homeJsonLd = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Organization',
+      name: config.siteName,
+      url: `${config.siteUrl}/`,
+      logo: {
+        '@type': 'ImageObject',
+        url: `${config.siteUrl}/logo.png`,
+        width: 512,
+        height: 512
+      }
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      name: config.siteName,
+      url: `${config.siteUrl}/`
+    }
+  ];
+
+  const homeFingerprint = JSON.stringify({
+    v: 2,
+    total: products.length,
+    comp: comparedProducts.length,
+    top: homeShowcase.map((p) => [p.slug, p.inStockStoreCount, p.bestOffer?.priceNative, p.bestOffer?.currency])
+  });
+  registerPage('/', renderLayout({
+    config,
+    ratesData,
+    urlPath: '/',
+    title: homeTitle,
+    description: homeDesc,
+    isIndexable: true,
+    ogImage: firstProductImage(homeShowcase, config.siteUrl),
+    jsonLdBlocks: homeJsonLd,
+    todayDateStr,
+    bodyHtml: homeBody
+  }), true, homeFingerprint);
+
+  // =========================================================================
+  // 2. Category Pages `/<category>/` (with Answer-First summary — Lot 4)
+  // =========================================================================
+  const catById = new Map(config.categories.map((c) => [c.id, c]));
+
+  for (const cat of config.categories) {
+    const catPath = `/${cat.id}/`;
+    const catProducts = products.filter((p) => p.category === cat.id);
+    const catCompared = catProducts.filter((p) => p.isCompared);
+    const catInStock = catProducts.filter((p) => p.inStock);
+    const catStoreIds = new Set();
+    for (const p of catProducts) {
+      for (const o of p.offers) {
+        if (o.inStock) catStoreIds.add(o.storeId);
+      }
+    }
+    const storeNum = catStoreIds.size || totalStoresCount;
+    const minUsd = catInStock.length > 0 ? Math.min(...catInStock.map((p) => p.minPriceUsd)) : null;
+
+    const catTitle = catCompared.length > 0
+      ? `${cat.name}: Compare Prices Across ${storeNum} Stores (${config.year}) | ${config.siteName}`
+      : `${cat.name}: Tracked Across ${storeNum} Stores (${config.year}) | ${config.siteName}`;
+    const catDesc = minUsd != null
+      ? `Compare real prices on ${catProducts.length} ${cat.name.toLowerCase()} (${catCompared.length} in 2+ shops) starting from ${formatMoney(minUsd, 'USD')} across ${storeNum} fight shops.`
+      : `${cat.description} Checked twice daily across ${storeNum} fight shops.`;
+
+    const prefOrder = ['16-oz', '14-oz', '12-oz', '10-oz', '7-oz', '4-oz', 'leather', 'velcro', 'lace-up', 'under-150', 'under-100'];
+    const allCatCols = (collectionsByCategory.get(cat.id) || [])
+      .sort((a, b) => Number(b.isIndexable) - Number(a.isIndexable) || b.comparedCount - a.comparedCount);
+    const topPills = [...allCatCols]
+      .sort((a, b) => {
+        const ia = prefOrder.indexOf(a.slug);
+        const ib = prefOrder.indexOf(b.slug);
+        if (ia !== -1 || ib !== -1) return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+        return Number(b.isIndexable) - Number(a.isIndexable) || b.comparedCount - a.comparedCount;
+      })
+      .slice(0, 8);
+    const extraIndexableCols = allCatCols.filter((c) => c.isIndexable && !topPills.some((tp) => tp.path === c.path));
+
+    const crumbs = [
+      { name: 'Home', path: '/' },
+      { name: cat.name, path: catPath }
+    ];
+
+    const catBody = `
+      <div class="container">
+        ${renderBreadcrumbsHtml(crumbs)}
+        <div class="page-header">
+          <h1>${escapeHtml(cat.name)}</h1>
+          ${renderStatPills(catProducts.length, catCompared.length, minUsd)}
+        </div>
+        ${topPills.length > 0 ? `
+        <div class="pill-row" aria-label="Quick filters">
+          ${topPills.map((sc) => `<a class="pill-link" href="${escapeHtml(sc.path)}">${escapeHtml(shortPillLabel(sc.shortLabel))}</a>`).join('')}
+        </div>` : ''}
+        ${renderFilterBar(catProducts)}
+        ${catProducts.length > 0
+          ? `<div class="product-grid" data-product-grid>${catProducts.map((p, idx) => renderProductCard(p, { priority: idx < 2 })).join('')}</div>`
+          : `<div class="prose-card"><p>Live store collection has not run yet.</p></div>`}
+        <div class="seo-footer-block">
+          <p class="seo-footer-note">${escapeHtml(cat.heroNote)}</p>
+          ${extraIndexableCols.length > 0 ? `<div class="seo-sublinks">${extraIndexableCols.map((sc) => `<a href="${escapeHtml(sc.path)}">${escapeHtml(sc.h1Base)}</a>`).join(' · ')}</div>` : ''}
+        </div>
+      </div>`;
+
+    const catFp = JSON.stringify({
+      v: 2,
+      cat: cat.id,
+      items: catProducts.map((p) => [p.slug, p.inStockStoreCount, p.bestOffer?.priceNative, p.bestOffer?.currency])
+    });
+    registerPage(catPath, renderLayout({
+      config,
+      ratesData,
+      urlPath: catPath,
+      title: catTitle,
+      description: catDesc,
+      isIndexable: true,
+      ogImage: firstProductImage(catProducts, config.siteUrl),
+      currentNav: catPath,
+      todayDateStr,
+      jsonLdBlocks: [
+        renderBreadcrumbJsonLd(config.siteUrl, crumbs),
+        renderItemListJsonLd(config.siteUrl, catProducts)
+      ],
+      bodyHtml: catBody
+    }), true, catFp);
+  }
+
+  // =========================================================================
+  // 3. Long-Tail Collection Pages `/<category>/<slug>/` (with Answer-First — Lot 4)
+  // =========================================================================
+  for (const col of collections) {
+    const parentCat = catById.get(col.category) || { id: col.category, name: 'Gloves' };
+    const crumbs = [
+      { name: 'Home', path: '/' },
+      { name: parentCat.name, path: `/${parentCat.id}/` },
+      { name: col.h1Base, path: col.path }
+    ];
+
+    const colTitle = col.comparedCount > 0
+      ? `${col.h1Base}: ${col.comparedCount} Compared, from ${formatMoney(col.minPriceUsd, 'USD')} (${config.year}) | ${config.siteName}`
+      : `${col.h1Base}: ${col.totalCount} ${col.totalCount === 1 ? 'Product' : 'Products'}, from ${formatMoney(col.minPriceUsd, 'USD')} | ${config.siteName}`;
+
+    const colDesc = col.comparedCount > 0
+      ? `Compare real prices on ${col.comparedCount} ${col.h1Base.toLowerCase()} (${col.totalCount} models across ${col.storeCount} shops), starting at ${formatMoney(col.minPriceUsd, 'USD')}.`
+      : `Browse ${col.totalCount} ${col.h1Base.toLowerCase()} across ${col.storeCount} fight shops, starting from ${formatMoney(col.minPriceUsd, 'USD')}.`;
+
+    const siblingCols = (collectionsByCategory.get(col.category) || [])
+      .filter((c) => c.path !== col.path && c.isIndexable)
+      .slice(0, 8);
+
+    const colBody = `
+      <div class="container">
+        ${renderBreadcrumbsHtml(crumbs)}
+        <div class="page-header">
+          <h1>${escapeHtml(col.h1Base)}</h1>
+          ${renderStatPills(col.totalCount, col.comparedCount, col.minPriceUsd)}
+        </div>
+        ${siblingCols.length > 0 ? `<div class="pill-row">${siblingCols.map((sc) => `<a class="pill-link" href="${escapeHtml(sc.path)}">${escapeHtml(shortPillLabel(sc.shortLabel))}</a>`).join('')}</div>` : ''}
+        ${renderFilterBar(col.products)}
+        <div class="product-grid" data-product-grid>
+          ${col.products.map((p, idx) => renderProductCard(p, { priority: idx < 2 })).join('')}
+        </div>
+        <div class="seo-footer-block">
+          <p class="seo-footer-note">${escapeHtml(col.contextNote)}</p>
+        </div>
+      </div>`;
+
+    const colFp = JSON.stringify({
+      v: 2,
+      col: col.path,
+      items: col.products.map((p) => [p.slug, p.inStockStoreCount, p.bestOffer?.priceNative, p.bestOffer?.currency])
+    });
+    registerPage(col.path, renderLayout({
+      config,
+      ratesData,
+      urlPath: col.path,
+      title: colTitle,
+      description: colDesc,
+      isIndexable: col.isIndexable,
+      ogImage: firstProductImage(col.products, config.siteUrl),
+      currentNav: `/${parentCat.id}/`,
+      todayDateStr,
+      jsonLdBlocks: [
+        renderBreadcrumbJsonLd(config.siteUrl, crumbs),
+        renderItemListJsonLd(config.siteUrl, col.products)
+      ],
+      bodyHtml: colBody
+    }), col.isIndexable, colFp);
+  }
+
+  // =========================================================================
+  // 4. Brands Directory `/brands/` & Individual Brand Pages `/brands/<slug>/`
+  // =========================================================================
+  const brandsCrumbs = [
+    { name: 'Home', path: '/' },
+    { name: 'Brands', path: '/brands/' }
+  ];
+  const brandsDirBody = `
+    <div class="container">
+      ${renderBreadcrumbsHtml(brandsCrumbs)}
+      <div class="page-header">
+        <h1>Glove Brands</h1>
+        <div class="stat-pills">
+          <span class="stat-pill">${brandPages.length} BRANDS</span>
+          <span class="stat-pill accent">${totalStoresCount} SHOPS</span>
+        </div>
+      </div>
+      ${brandPages.length > 0 ? `
+      <div class="cat-grid">
+        ${brandPages.map((b) => `
+          <a href="/brands/${escapeHtml(b.slug)}/" class="cat-card">
+            <div>
+              <h3>${escapeHtml(b.name)}</h3>
+              <p>${b.totalCount} ${b.totalCount === 1 ? 'model' : 'models'} · ${b.storeCount} ${b.storeCount === 1 ? 'store' : 'stores'}</p>
+            </div>
+            <div class="cat-card-meta">${b.comparedCount > 0 ? `${b.comparedCount} compared · from ${formatMoney(b.minPriceUsd, 'USD')}` : `From ${formatMoney(b.minPriceUsd, 'USD')}`}</div>
+          </a>`).join('')}
+      </div>` : `<div class="prose-card"><p>Brands populate automatically after the first catalog update.</p></div>`}
+    </div>`;
+
+  registerPage('/brands/', renderLayout({
+    config,
+    ratesData,
+    urlPath: '/brands/',
+    title: `Glove Brands Tracked Across ${totalStoresCount} Stores (${config.year}) | ${config.siteName}`,
+    description: `Browse ${brandPages.length} boxing, Muay Thai, and MMA glove brands including Fairtex, Twins Special, Cleto Reyes, Rival, Venum, Phenom, Fly, and Winning.`,
+    isIndexable: true,
+    currentNav: '/brands/',
+    todayDateStr,
+    jsonLdBlocks: [renderBreadcrumbJsonLd(config.siteUrl, brandsCrumbs)],
+    bodyHtml: brandsDirBody
+  }), true, JSON.stringify(brandPages.map((b) => [b.slug, b.totalCount, b.comparedCount])));
+
+  for (const b of brandPages) {
+    const bPath = `/brands/${b.slug}/`;
+    const crumbs = [
+      { name: 'Home', path: '/' },
+      { name: 'Brands', path: '/brands/' },
+      { name: b.name, path: bPath }
+    ];
+
+    const bTitle = b.comparedCount > 0
+      ? `${b.name} Gloves: ${b.comparedCount} Compared, from ${formatMoney(b.minPriceUsd, 'USD')} (${config.year}) | ${config.siteName}`
+      : `${b.name} Gloves: ${b.totalCount} ${b.totalCount === 1 ? 'Product' : 'Products'}, from ${formatMoney(b.minPriceUsd, 'USD')} | ${config.siteName}`;
+    const bDesc = b.comparedCount > 0
+      ? `Compare real prices on ${b.comparedCount} ${b.name} boxing, Muay Thai, and MMA gloves (${b.totalCount} models across ${b.storeCount} shops) starting at ${formatMoney(b.minPriceUsd, 'USD')}.`
+      : `Browse ${b.totalCount} ${b.name} gloves across ${b.storeCount} fight shops starting at ${formatMoney(b.minPriceUsd, 'USD')}.`;
+
+    const bBody = `
+      <div class="container">
+        ${renderBreadcrumbsHtml(crumbs)}
+        <div class="page-header">
+          <h1>${escapeHtml(b.name)} Gloves</h1>
+          ${renderStatPills(b.totalCount, b.comparedCount, b.minPriceUsd)}
+        </div>
+        ${renderFilterBar(b.products)}
+        <div class="product-grid" data-product-grid>
+          ${b.products.map((p, idx) => renderProductCard(p, { priority: idx < 2 })).join('')}
+        </div>
+      </div>`;
+
+    const bFp = JSON.stringify({
+      v: 2,
+      brand: b.slug,
+      items: b.products.map((p) => [p.slug, p.inStockStoreCount, p.bestOffer?.priceNative, p.bestOffer?.currency])
+    });
+    registerPage(bPath, renderLayout({
+      config,
+      ratesData,
+      urlPath: bPath,
+      title: bTitle,
+      description: bDesc,
+      isIndexable: b.isIndexable,
+      ogImage: firstProductImage(b.products, config.siteUrl),
+      currentNav: '/brands/',
+      todayDateStr,
+      jsonLdBlocks: [
+        renderBreadcrumbJsonLd(config.siteUrl, crumbs),
+        renderItemListJsonLd(config.siteUrl, b.products)
+      ],
+      bodyHtml: bBody
+    }), b.isIndexable, bFp);
+  }
+
+  // =========================================================================
+  // 5. Product Comparison Pages `/p/<slug>/` (Lots 1, 2, 4)
+  // =========================================================================
+  for (const p of products) {
+    const pPath = `/p/${p.slug}/`;
+    const parentCat = catById.get(p.category) || { id: 'boxing-gloves', name: 'Boxing Gloves' };
+    const crumbs = [
+      { name: 'Home', path: '/' },
+      { name: parentCat.name, path: `/${parentCat.id}/` },
+      { name: p.title, path: pPath }
+    ];
+
+    const isIndexable = Boolean(p.isCompared);
+
+    let pTitle;
+    let pDesc;
+    if (p.isCompared) {
+      pTitle = `${p.title}: from ${formatMoney(p.minPriceUsd, 'USD')} (${p.inStockStoreCount} stores compared) | ${config.siteName}`;
+      const savingClause = p.maxSameColorSavingPct >= 5
+        ? ` Save up to ${p.maxSameColorSavingPct}% on the same colorway.`
+        : '';
+      pDesc = `Compare live prices and in-stock oz weights for ${p.title} across ${p.inStockStoreCount} stores, from ${formatMoney(p.minPriceUsd, 'USD')} to ${formatMoney(p.maxPriceUsd, 'USD')}.${savingClause}`;
+    } else if (p.inStockStoreCount >= 2) {
+      pTitle = `${p.title}: from ${formatMoney(p.minPriceUsd, 'USD')} (${p.brand} Regional Stores) | ${config.siteName}`;
+      pDesc = `${p.title} is available across ${p.inStockStoreCount} official ${p.brand} regional stores starting from ${formatMoney(p.minPriceUsd, 'USD')}.`;
+    } else if (p.inStockStoreCount === 1 && p.bestOffer) {
+      const nativeFormatted = formatMoney(p.bestOffer.priceNative, p.bestOffer.currency);
+      pTitle = `${p.title}: ${nativeFormatted} at ${p.bestOffer.storeName} | ${config.siteName}`;
+      pDesc = `${p.title} is currently in stock at ${p.bestOffer.storeName} for ${nativeFormatted} (${p.bestOffer.currency}). Tracked daily by ${config.siteName}.`;
+    } else {
+      pTitle = `${p.title}: Out of Stock | ${config.siteName}`;
+      pDesc = `${p.title} is currently out of stock across ${p.totalStoreCount} tracked ${p.totalStoreCount === 1 ? 'store' : 'stores'}.`;
+    }
+
+    const pJsonLd = [renderBreadcrumbJsonLd(config.siteUrl, crumbs)];
+    if (isIndexable) {
+      const prodLd = {
+        '@context': 'https://schema.org',
+        '@type': 'Product',
+        name: p.title,
+        brand: { '@type': 'Brand', name: p.brand },
+        category: parentCat.name,
+        url: buildCanonicalUrl(config.siteUrl, pPath),
+        offers: {
+          '@type': 'AggregateOffer',
+          priceCurrency: 'USD',
+          lowPrice: p.minPriceUsd.toFixed(2),
+          highPrice: p.maxPriceUsd.toFixed(2),
+          offerCount: p.inStockStoreCount,
+          availability: 'https://schema.org/InStock'
+        }
+      };
+      if (p.image) prodLd.image = [p.image];
+      if (p.descriptionSnippet) prodLd.description = stripEmDash(p.descriptionSnippet);
+      pJsonLd.push(prodLd);
+    }
+
+    const hist = getProductHistoryMetrics(historyData, p.slug, {
+      floorDate: config.historyFloorDate,
+      minDaysFor30dLow: config.minDaysFor30dLow ?? 7,
+      todayDateStr
+    });
+
+    // Multi-Axis Filter Pills: Colorway + Weight/Size + Ships From Region (Lot 2)
+    const colorPillsHtml = (p.colors && p.colors.length > 0) ? `
+      <div class="pdp-filter-group">
+        <div class="color-selector-label">Colorway</div>
+        <div class="color-pills">
+          <button type="button" class="color-pill active" data-color-select="all" data-color-label="All colors">All colors (${p.offers.length})</button>
+          ${p.colors.map((c) => `
+            <button type="button" class="color-pill"
+              data-color-select="${escapeHtml(c.key)}"
+              data-color-label="${escapeHtml(c.label)}"
+              data-color-image="${escapeHtml(c.image || '')}">
+              <span class="swatch-dot" style="background:${escapeHtml(c.hex || '#475569')}"></span>
+              ${escapeHtml(c.label)}
+            </button>`).join('')}
+        </div>
+      </div>` : '';
+
+    const sizePillsHtml = (p.allSizes && p.allSizes.length > 0) ? `
+      <div class="pdp-filter-group">
+        <div class="color-selector-label">Weight / Size</div>
+        <div class="color-pills">
+          <button type="button" class="color-pill active" data-size-select="all">All weights</button>
+          ${p.allSizes.map((sz) => `<button type="button" class="color-pill" data-size-select="${escapeHtml(sz)}">${escapeHtml(sz)}</button>`).join('')}
+        </div>
+      </div>` : '';
+
+    const regionPillsHtml = p.offers.length >= 2 ? `
+      <div class="pdp-filter-group">
+        <div class="color-selector-label">Ships From (Region) <span id="pdp-filter-status" style="font-weight:600;color:var(--emerald);text-transform:none"></span></div>
+        <div class="color-pills">
+          <button type="button" class="color-pill active" data-region-select="all">All Regions</button>
+          <button type="button" class="color-pill" data-region-select="usca">US &amp; CA</button>
+          <button type="button" class="color-pill" data-region-select="uk">UK</button>
+          <button type="button" class="color-pill" data-region-select="eu">Europe</button>
+          <button type="button" class="color-pill" data-region-select="au">Australia</button>
+          <button type="button" class="color-pill" data-region-select="th">Thailand</button>
+        </div>
+      </div>` : `<div id="pdp-filter-status" style="font-size:0.8rem;font-weight:600;color:var(--emerald);margin-top:0.4rem"></div>`;
+
+    const marketRangeHtml = (p.inStockStoreCount >= 2 && p.maxPriceUsd > p.minPriceUsd) ? `
+      <div class="market-range-box">
+        <div class="market-range-labels">
+          <span style="color:var(--emerald)">Low: <span class="range-num" data-price-amount="${p.minPriceUsd}" data-price-currency="USD">${escapeHtml(formatMoney(p.minPriceUsd, 'USD'))}</span></span>
+          <span style="color:var(--ink-secondary)">Market Price Spread (${p.inStockStoreCount} stores)</span>
+          <span style="color:var(--ink-muted)">High: <span class="range-num" data-price-amount="${p.maxPriceUsd}" data-price-currency="USD">${escapeHtml(formatMoney(p.maxPriceUsd, 'USD'))}</span></span>
+        </div>
+        <div class="market-range-bar" aria-hidden="true"></div>
+      </div>` : '';
+
+    let markedFirstInStock = false;
+    const offerRowsHtml = p.offers.map((o) => {
+      const isBestRow = o.inStock && !markedFirstInStock;
+      if (isBestRow) markedFirstInStock = true;
+
+      const sizesToDisplay = o.inStock ? o.inStockSizes : o.allSizes;
+      const sizeBadges = sizesToDisplay.length > 0
+        ? `<div class="size-tags">${sizesToDisplay.map((sz) => `<span class="size-tag">${escapeHtml(sz)}</span>`).join('')}</div>`
+        : `<span class="offer-price-native">${o.inStock ? 'In stock' : 'Sold out'}</span>`;
+
+      const oldPriceSpan = o.compareNative && o.inStock
+        ? `<span class="offer-compare-old" data-price-amount="${o.compareNative}" data-price-currency="${escapeHtml(o.currency)}">${escapeHtml(formatMoney(o.compareNative, o.currency))}</span>`
+        : '';
+
+      const brandTag = o.storeType === 'brand'
+        ? '<span class="brand-origin-tag">Official Brand</span>'
+        : '';
+
+      const thNote = o.country === 'TH'
+        ? '<div class="th-duty-note">Ships from Thailand · check international shipping &amp; import duties</div>'
+        : '';
+
+      const colorJsonAttr = escapeHtml(JSON.stringify(o.colorOffers || []));
+      const sizeJsonAttr = escapeHtml(JSON.stringify(o.sizeOffers || []));
+
+      return `
+        <tr class="${isBestRow ? 'is-best' : ''}${!o.inStock ? ' is-oos' : ''}"
+          data-offer-row
+          data-store-name="${escapeHtml(o.storeName)}"
+          data-store-country="${escapeHtml(o.country)}"
+          data-store-currency="${escapeHtml(o.currency)}"
+          data-default-native="${o.minPriceNative}"
+          data-default-usd="${o.minPriceUsd}"
+          data-default-instock="${o.inStock ? '1' : '0'}"
+          data-default-sizes="${escapeHtml((o.inStockSizes || []).join('|'))}"
+          data-default-url="${escapeHtml(o.url)}"
+          data-color-offers="${colorJsonAttr}"
+          data-size-offers="${sizeJsonAttr}">
+          <td>
+            <div class="store-cell-name">
+              <span>${escapeHtml(o.storeName)}</span>
+              <span class="country-tag">[${escapeHtml(o.country)} · ${escapeHtml(o.currency)}]</span>
+              ${brandTag}
+              <span class="best-tag" data-best-badge style="${isBestRow ? '' : 'display:none'}">Lowest Price</span>
+            </div>
+            ${thNote}
+          </td>
+          <td data-row-sizes>${sizeBadges}</td>
+          <td>
+            <div>
+              <span class="offer-price-main" data-row-price data-price-amount="${o.minPriceNative}" data-price-currency="${escapeHtml(o.currency)}">${escapeHtml(formatMoney(o.minPriceNative, o.currency))}</span>
+              ${oldPriceSpan}
+            </div>
+            <div class="offer-price-native" data-native-note data-store-currency="${escapeHtml(o.currency)}" data-native-amount="${o.minPriceNative}">
+              Checkout in ${escapeHtml(o.currency)}: ${escapeHtml(formatMoney(o.minPriceNative, o.currency))}
+            </div>
+          </td>
+          <td style="text-align:right">
+            <a href="${escapeHtml(o.url)}"
+               class="btn-deal${!o.inStock ? ' oos' : ''}"
+               data-row-deal
+               rel="sponsored nofollow noopener"
+               target="_blank">${o.inStock ? 'View deal →' : 'Out of stock'}</a>
+          </td>
+        </tr>`;
+    }).join('');
+
+    const related = products
+      .filter((other) => other.slug !== p.slug && (other.category === p.category || other.brandSlug === p.brandSlug) && other.inStock)
+      .slice(0, 4);
+
+    const primaryOffer = p.offers.find((o) => o.inStock) || p.offers[0];
+
+    const pBody = `
+      <div class="container">
+        ${renderBreadcrumbsHtml(crumbs)}
+        <div class="product-top">
+          <div class="product-gallery">
+            ${buildShopifyImgTag(p.image, p.title, {
+              priority: true,
+              id: 'product-main-image',
+              extraData: p.image ? `data-default-src="${escapeHtml(p.image)}"` : ''
+            })}
+          </div>
+          <div class="product-summary">
+            <div class="card-brand">${p.brandSlug && p.brandSlug !== 'other' ? `<a href="/brands/${escapeHtml(p.brandSlug)}/">${escapeHtml(p.brand)}</a>` : `<span>${escapeHtml(p.brand)}</span>`} · <a href="/${escapeHtml(parentCat.id)}/">${escapeHtml(parentCat.name)}</a></div>
+            <h1>${escapeHtml(p.title)}</h1>
+            <div class="spec-chips">
+              <span class="spec-chip">${p.closure === 'lace-up' ? 'Lace-Up' : 'Velcro Strap'}</span>
+              ${p.material ? `<span class="spec-chip">${p.material === 'leather' ? 'Real Leather' : p.material === 'microfiber' ? 'Microfiber' : 'Synthetic PU'}</span>` : ''}
+              ${p.audience !== 'unisex' ? `<span class="spec-chip">${p.audience === 'women' ? "Women's Fit" : 'Kids / Youth'}</span>` : ''}
+              ${p.maxSameColorSavingPct >= 5 && p.sameColorSavingDetail ? `<span class="spec-chip" style="background:var(--emerald-wash);color:var(--emerald);border-color:var(--emerald-border)">Up to ${p.maxSameColorSavingPct}% cheaper (${escapeHtml(p.sameColorSavingDetail.colorLabel)})</span>` : ''}
+              ${renderCompareButton(p, 'pdp-compare-btn')}
+            </div>
+
+            ${primaryOffer ? `
+            <div class="best-price-box" id="best-price-box">
+              <div>
+                <div id="best-price-label" style="font-size:0.76rem;font-weight:700;color:var(--emerald);text-transform:uppercase">
+                  ${p.inStockStoreCount >= 2 ? `Lowest across ${p.inStockStoreCount} in-stock stores` : p.inStockStoreCount === 1 ? `In stock at ${escapeHtml(primaryOffer.storeName)}` : 'Sold out right now'}
+                </div>
+                <div class="best-price-amount" id="best-price-value" data-price-amount="${primaryOffer.minPriceNative}" data-price-currency="${escapeHtml(primaryOffer.currency)}">${escapeHtml(formatMoney(primaryOffer.minPriceNative, primaryOffer.currency))}</div>
+                ${hist.hasEnoughFor30dLow && hist.low30dUsd != null ? `<div style="font-size:0.78rem;color:var(--emerald);font-weight:600">30-day low: <span data-price-amount="${hist.low30dUsd}" data-price-currency="USD">${escapeHtml(formatMoney(hist.low30dUsd, 'USD'))}</span></div>` : ''}
+              </div>
+              <a href="${escapeHtml(primaryOffer.url)}" id="best-price-cta" class="btn-deal${!primaryOffer.inStock ? ' oos' : ''}" rel="sponsored nofollow noopener" target="_blank">
+                ${primaryOffer.inStock ? `Best deal at ${escapeHtml(primaryOffer.storeName)} →` : 'Check store →'}
+              </a>
+            </div>` : ''}
+
+            ${marketRangeHtml}
+            ${colorPillsHtml}
+            ${sizePillsHtml}
+            ${regionPillsHtml}
+          </div>
+        </div>
+
+        <section class="offers-card pdp-offers-card">
+          <div class="offers-card-header">
+            <h2>Store Prices (${p.inStockStoreCount} in stock of ${p.offers.length} ${p.offers.length === 1 ? 'shop' : 'shops'})</h2>
+            <span class="ranking-guarantee">Lowest price ranks #1 · Commissions never change order</span>
+          </div>
+          <div class="table-wrap">
+            <table class="offers-table">
+              <thead>
+                <tr>
+                  <th>Shop &amp; Country</th>
+                  <th>Sizes in Stock</th>
+                  <th>Price</th>
+                  <th style="text-align:right">Shop Link</th>
+                </tr>
+              </thead>
+              <tbody id="offers-tbody">
+                ${offerRowsHtml}
+                <tr id="offers-empty-row" style="display:none">
+                  <td colspan="4" style="text-align:center;padding:1.4rem">
+                    No shops have that exact color, weight, and region in stock right now.
+                    <button type="button" id="pdp-reset-filters" class="color-pill" style="margin-left:0.5rem">Reset filters</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        ${renderGloveDnaCard(p)}
+        ${p.descriptionSnippet ? `<details class="store-desc-toggle"><summary>Store product details</summary><p>${escapeHtml(stripEmDash(p.descriptionSnippet))}${p.descriptionSnippet.length >= 355 ? '…' : ''}</p></details>` : ''}
+
+        <section class="history-card">
+          <h2 style="margin:0 0 0.4rem;font-size:1.12rem">Price History</h2>
+          ${hist.hasEnoughFor30dLow
+            ? `<p style="margin:0;font-size:0.87rem;color:var(--ink-secondary)">30-day range (${hist.validDaysCount} daily checks): <strong><span data-price-amount="${hist.low30dUsd}" data-price-currency="USD">${escapeHtml(formatMoney(hist.low30dUsd, 'USD'))}</span></strong> to <strong><span data-price-amount="${hist.high30dUsd}" data-price-currency="USD">${escapeHtml(formatMoney(hist.high30dUsd, 'USD'))}</span></strong>.</p>${renderPriceHistorySvg(hist.points)}`
+            : `<p style="margin:0;font-size:0.87rem;color:var(--ink-muted)">30-day low unlocks once ${config.minDaysFor30dLow ?? 7} days of daily checks are logged (${hist.validDaysCount} of ${config.minDaysFor30dLow ?? 7} days since ${escapeHtml(config.historyFloorDate)}).</p>${renderPriceHistorySvg(hist.points)}`}
+        </section>
+
+        ${related.length > 0 ? `
+        <section class="section">
+          <div class="section-header">
+            <h2>Other ${escapeHtml(parentCat.name)} to Compare</h2>
+            <a href="/${escapeHtml(parentCat.id)}/" class="section-link">See all ${escapeHtml(parentCat.name)} →</a>
+          </div>
+          <div class="product-grid">
+            ${related.map((r) => renderProductCard(r)).join('')}
+          </div>
+        </section>` : ''}
+        ${(() => {
+          if (!isIndexable) return '';
+          const inSt = p.offers.filter((o) => o.inStock);
+          if (inSt.length < 2) return '';
+          const lowO = inSt[0];
+          const highO = inSt[inSt.length - 1];
+          const spread = highO.minPriceUsd - lowO.minPriceUsd;
+          const mCount = p.inStockMerchantGroupCount || inSt.length;
+          const origins = Array.from(new Set(inSt.map((o) => o.country))).join(', ');
+          const szTxt = p.inStockSizes.length > 0 ? p.inStockSizes.join(', ') : 'standard weights';
+          const summaryTxt = spread >= 0.5 && highO.storeId !== lowO.storeId
+            ? `Live price comparison for ${p.title}: lowest in-stock offer is ${formatMoney(lowO.minPriceUsd, 'USD')} at ${lowO.storeName}, compared to ${formatMoney(highO.minPriceUsd, 'USD')} at ${highO.storeName} (${formatMoney(spread, 'USD')} price spread across ${mCount} independent merchants shipping from ${origins}). Available weights in stock today: ${szTxt}.`
+            : `Live price comparison for ${p.title}: ${formatMoney(lowO.minPriceUsd, 'USD')} across ${mCount} independent merchants (${inSt.map((o) => o.storeName).slice(0, 4).join(', ')}), shipping from ${origins}. Available weights in stock today: ${szTxt}.`;
+          return `<div class="seo-footer-block"><p class="seo-footer-note">${escapeHtml(summaryTxt)}</p></div>`;
+        })()}
+      </div>`;
+
+    const pFp = JSON.stringify({
+      v: 3,
+      slug: p.slug,
+      title: p.title,
+      compared: isIndexable,
+      offers: p.offers.map((o) => [o.storeId, o.inStock, o.minPriceNative, o.currency, o.inStockSizes.join(',')])
+    });
+
+    registerPage(pPath, renderLayout({
+      config,
+      ratesData,
+      urlPath: pPath,
+      title: pTitle,
+      description: pDesc,
+      isIndexable,
+      ogImage: p.image || '',
+      currentNav: `/${parentCat.id}/`,
+      todayDateStr,
+      jsonLdBlocks: pJsonLd,
+      bodyHtml: pBody
+    }), isIndexable, pFp);
+  }
+
+  // =========================================================================
+  // 6. Deals Page `/deals/`
+  // =========================================================================
+  const dealsProducts = products
+    .filter((p) => p.inStock && (p.maxSameColorSavingPct >= 8 || p.maxRetailSalePct >= 10))
+    .sort((a, b) =>
+      Number(b.isCompared) - Number(a.isCompared) ||
+      Math.max(b.maxSameColorSavingPct, b.maxRetailSalePct) - Math.max(a.maxSameColorSavingPct, a.maxRetailSalePct) ||
+      (b.inStockMerchantGroupCount || 0) - (a.inStockMerchantGroupCount || 0)
+    );
+
+  const dealsCrumbs = [
+    { name: 'Home', path: '/' },
+    { name: 'Deals', path: '/deals/' }
+  ];
+  const dealsMinUsd = dealsProducts.length > 0 ? Math.min(...dealsProducts.map((p) => p.minPriceUsd)) : null;
+  const dealsBody = `
+    <div class="container">
+      ${renderBreadcrumbsHtml(dealsCrumbs)}
+      <div class="page-header">
+        <h1>Live Glove Deals</h1>
+        ${renderStatPills(dealsProducts.length, dealsProducts.filter((p) => p.isCompared).length, dealsMinUsd)}
+      </div>
+      ${renderFilterBar(dealsProducts)}
+      ${dealsProducts.length > 0
+        ? `<div class="product-grid" data-product-grid>${dealsProducts.map((p, idx) => renderProductCard(p, { priority: idx < 2 })).join('')}</div>`
+        : `<div class="prose-card"><p>Live deals show up automatically after each catalog check.</p></div>`}
+      <div class="seo-footer-block">
+        <p class="seo-footer-note">Gloves on sale right now, or where one shop beats everyone else on the exact same color.</p>
+      </div>
+    </div>`;
+
+  registerPage('/deals/', renderLayout({
+    config,
+    ratesData,
+    urlPath: '/deals/',
+    title: `Live Boxing & Muay Thai Glove Deals (${config.year}) | ${config.siteName}`,
+    description: `Browse ${dealsProducts.length} live price drops on Fairtex, Twins Special, Cleto Reyes, Rival, Venum, and Hayabusa gloves.`,
+    isIndexable: true,
+    ogImage: firstProductImage(dealsProducts, config.siteUrl),
+    currentNav: '/deals/',
+    todayDateStr,
+    jsonLdBlocks: [
+      renderBreadcrumbJsonLd(config.siteUrl, dealsCrumbs),
+      renderItemListJsonLd(config.siteUrl, dealsProducts)
+    ],
+    bodyHtml: dealsBody
+  }), true, JSON.stringify(dealsProducts.slice(0, 50).map((p) => [p.slug, p.bestOffer?.priceNative, p.bestOffer?.currency])));
+
+  // =========================================================================
+  // 7. Guides Index `/guides/` & Individual Guides `/guides/<slug>/`
+  // =========================================================================
+  const guidesCrumbs = [
+    { name: 'Home', path: '/' },
+    { name: 'Guides', path: '/guides/' }
+  ];
+  const guidesIndexBody = `
+    <div class="container">
+      ${renderBreadcrumbsHtml(guidesCrumbs)}
+      <div class="page-header">
+        <h1>Quick Buying Guides</h1>
+        <p class="context-note">Straight answers on glove weights, Thai vs. boxing cuts, and what actually lasts in the gym.</p>
+      </div>
+      <div class="cat-grid">
+        ${guides.map((g) => `
+          <a href="${escapeHtml(g.path)}" class="cat-card">
+            <div>
+              <h3>${escapeHtml(g.title)}</h3>
+              <p>${escapeHtml(g.summary)}</p>
+            </div>
+            <div class="cat-card-meta">${g.readingMinutes} min read →</div>
+          </a>`).join('')}
+      </div>
+    </div>`;
+
+  registerPage('/guides/', renderLayout({
+    config,
+    ratesData,
+    urlPath: '/guides/',
+    title: `Boxing & Muay Thai Glove Buying Guides (${config.year}) | ${config.siteName}`,
+    description: `Straight-talking size charts (8 oz to 18 oz), Muay Thai vs. boxing cuff tips, and leather vs. microfiber breakdowns.`,
+    isIndexable: true,
+    currentNav: '/guides/',
+    todayDateStr,
+    jsonLdBlocks: [renderBreadcrumbJsonLd(config.siteUrl, guidesCrumbs)],
+    bodyHtml: guidesIndexBody
+  }), true, JSON.stringify({ guides: guides.map((g) => g.slug), count: products.length }));
+
+  for (const g of guides) {
+    const gCrumbs = [
+      { name: 'Home', path: '/' },
+      { name: 'Guides', path: '/guides/' },
+      { name: g.title, path: g.path }
+    ];
+    const gBody = `
+      <div class="container">
+        ${renderBreadcrumbsHtml(gCrumbs)}
+        <article class="prose-card" style="margin-top:0.75rem">
+          <div style="font-size:0.78rem;font-weight:700;color:var(--emerald);text-transform:uppercase">${g.readingMinutes} Min Read · Gym Guide</div>
+          <h1 style="margin:0.35rem 0 1rem;font-size:clamp(1.5rem,2.6vw,2.05rem)">${escapeHtml(g.title)}</h1>
+          ${g.bodyHtml}
+        </article>
+      </div>`;
+
+    const articleLd = {
+      '@context': 'https://schema.org',
+      '@type': 'Article',
+      headline: g.title,
+      description: g.metaDescription,
+      url: buildCanonicalUrl(config.siteUrl, g.path),
+      datePublished: '2026-12-04',
+      dateModified: todayDateStr,
+      author: {
+        '@type': 'Organization',
+        name: config.siteName,
+        url: `${config.siteUrl}/`
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: config.siteName,
+        url: `${config.siteUrl}/`,
+        logo: {
+          '@type': 'ImageObject',
+          url: `${config.siteUrl.replace(/\/+$/, '')}/logo.png`,
+          width: 512,
+          height: 512
+        }
+      }
+    };
+
+    registerPage(g.path, renderLayout({
+      config,
+      ratesData,
+      urlPath: g.path,
+      title: g.metaTitle,
+      description: g.metaDescription,
+      isIndexable: true,
+      ogType: 'article',
+      currentNav: '/guides/',
+      todayDateStr,
+      jsonLdBlocks: [renderBreadcrumbJsonLd(config.siteUrl, gCrumbs), articleLd],
+      bodyHtml: gBody
+    }), true, JSON.stringify({ slug: g.slug, total: products.length, comp: comparedProducts.length }));
+  }
+
+  // =========================================================================
+  // 8. Tracked Stores Status Page `/stores/`
+  // =========================================================================
+  const storesCrumbs = [
+    { name: 'Home', path: '/' },
+    { name: 'Tracked Stores', path: '/stores/' }
+  ];
+  const storeRowsHtml = enabledStores.map((s) => {
+    const st = storeStatusData?.stores?.[s.id] || null;
+    let statusBadge;
+    if (!st) {
+      statusBadge = '<span class="status-pill status-warn">Pending</span>';
+    } else if (st.status === 'ok') {
+      statusBadge = '<span class="status-pill status-ok">Live</span>';
+    } else if (st.status === 'cached') {
+      statusBadge = '<span class="status-pill status-warn">72h Cache</span>';
+    } else {
+      statusBadge = '<span class="status-pill status-err">Offline</span>';
+    }
+
+    const lastCheckStr = st?.lastSuccessAt ? st.lastSuccessAt.slice(0, 16).replace('T', ' ') + ' UTC' : '-';
+    const storeUrl = `https://${s.domain}`;
+
+    return `
+      <tr>
+        <td>
+          <strong><a href="${escapeHtml(storeUrl)}" rel="sponsored nofollow noopener" target="_blank">${escapeHtml(s.name)}</a></strong>
+          <div style="font-size:0.76rem;color:var(--ink-muted)">${escapeHtml(s.domain)}</div>
+        </td>
+        <td><span class="country-tag">[${escapeHtml(s.country)} · ${escapeHtml(s.currency)}]</span></td>
+        <td>${s.type === 'brand' ? '<span class="brand-origin-tag">Official Brand</span>' : 'Fight Shop'}</td>
+        <td>${st ? st.inStockGloveCount : '-'}</td>
+        <td>${st ? st.comparedCount : '-'}</td>
+        <td>${statusBadge}</td>
+        <td style="font-size:0.78rem;color:var(--ink-muted)">${escapeHtml(lastCheckStr)}</td>
+      </tr>`;
+    }).join('');
+
+  const storesBody = `
+    <div class="container">
+      ${renderBreadcrumbsHtml(storesCrumbs)}
+      <div class="page-header">
+        <h1>Tracked Fight Shops (${totalStoresCount})</h1>
+        <div class="stat-pills">
+          <span class="stat-pill accent">${totalStoresCount} LIVE SHOPS</span>
+          <span class="stat-pill">NATIVE CURRENCIES</span>
+        </div>
+      </div>
+      <div class="offers-card">
+        <div class="table-wrap">
+          <table class="offers-table">
+            <thead>
+              <tr>
+                <th>Shop</th>
+                <th>Country &amp; Currency</th>
+                <th>Type</th>
+                <th>Gloves in Stock</th>
+                <th>In 2+ Shops</th>
+                <th>Status</th>
+                <th>Last Checked</th>
+              </tr>
+            </thead>
+            <tbody>${storeRowsHtml}</tbody>
+          </table>
+        </div>
+      </div>
+    </div>`;
+
+  registerPage('/stores/', renderLayout({
+    config,
+    ratesData,
+    urlPath: '/stores/',
+    title: `Tracked Boxing & Muay Thai Shops (${totalStoresCount} Live) | ${config.siteName}`,
+    description: `Live feed status, native currencies, and multi-shop overlap counts for all ${totalStoresCount} fight shops tracked by ${config.siteName}.`,
+    isIndexable: true,
+    todayDateStr,
+    jsonLdBlocks: [renderBreadcrumbJsonLd(config.siteUrl, storesCrumbs)],
+    bodyHtml: storesBody
+  }), true, JSON.stringify({ storeCount: totalStoresCount, totalCompared: comparedProducts.length }));
+
+  // =========================================================================
+  // 9. About & How We Make Money `/about/`
+  // =========================================================================
+  const aboutCrumbs = [
+    { name: 'Home', path: '/' },
+    { name: 'About', path: '/about/' }
+  ];
+  const aboutBody = `
+    <div class="container">
+      ${renderBreadcrumbsHtml(aboutCrumbs)}
+      <article class="prose-card" style="margin-top:0.75rem">
+        <h1 style="margin-top:0">About ${escapeHtml(config.siteName)}</h1>
+        <p class="guide-lead">${escapeHtml(config.siteName)} compares real prices on boxing, Muay Thai, sparring, heavy bag, and MMA gloves. Launched in ${escapeHtml(config.launchMonthYear)}, we check ${totalStoresCount} fight shops and official brand stores across the US, Canada, the UK, Europe, Thailand, and Australia.</p>
+
+        <h2>How We Check Prices</h2>
+        <ul>
+          <li><strong>Twice a Day, Straight From Each Shop:</strong> We pull live stock and prices directly from each shop's catalog twice daily. No fake list prices and zero guesswork.</li>
+          <li><strong>Real Checkout Currencies:</strong> Every shop is checked in its native checkout currency (USD, GBP, EUR, CAD, AUD, or THB) so regional redirects never mess up a price.</li>
+          <li><strong>Same-Color Rule:</strong> When a badge says "Up to X% cheaper", both shops have the exact same color in stock right now. We never compare a clearance colorway against classic black.</li>
+          <li><strong>No Thin Search Pages:</strong> Single-shop products stay browsable on the site, and we mark them <code>noindex</code> until at least two shops have them in stock.</li>
+        </ul>
+
+        <h2 id="how-we-make-money">How We Make Money</h2>
+        <p>${escapeHtml(config.siteName)} is free to use. There are no banner ads, pop-ups, or paid spots.</p>
+        <p>When you click a <strong>"View deal"</strong> link and buy from a partner shop, we may earn a small referral commission (usually 5% to 12%) at <strong>zero extra cost to you</strong>. Plenty of shops on ${escapeHtml(config.siteName)} don't pay us anything, and we list them anyway whenever they have real stock.</p>
+        <p><strong>Ranking Rule:</strong> Every price table is sorted strictly from lowest in-stock price to highest. Commissions never bump a shop higher.</p>
+      </article>
+    </div>`;
+
+  registerPage('/about/', renderLayout({
+    config,
+    ratesData,
+    urlPath: '/about/',
+    title: `About ${config.siteName} & How We Make Money`,
+    description: `See how ${config.siteName} checks real glove prices across ${totalStoresCount} fight shops twice a day and why commissions never change rankings.`,
+    isIndexable: true,
+    todayDateStr,
+    jsonLdBlocks: [renderBreadcrumbJsonLd(config.siteUrl, aboutCrumbs)],
+    bodyHtml: aboutBody
+  }), true, `about-v3-${totalStoresCount}`);
+
+  // =========================================================================
+  // 10. Privacy Policy `/privacy/`
+  // =========================================================================
+  const privacyCrumbs = [
+    { name: 'Home', path: '/' },
+    { name: 'Privacy Policy', path: '/privacy/' }
+  ];
+  const privacyBody = `
+    <div class="container">
+      ${renderBreadcrumbsHtml(privacyCrumbs)}
+      <article class="prose-card" style="margin-top:0.75rem">
+        <h1 style="margin-top:0">Privacy Policy</h1>
+        <p class="guide-lead">${escapeHtml(config.siteName)} runs without tracking cookies, ad pixels, or analytics scripts.</p>
+
+        <h2>Zero Cookies &amp; Zero Tracking</h2>
+        <ul>
+          <li><strong>No Cookies Set by ${escapeHtml(config.siteName)}:</strong> Browsing, searching, filtering, or comparing gloves on ${escapeHtml(config.siteName)} sets zero tracking or session cookies.</li>
+          <li><strong>No Analytics Scripts:</strong> We don't load Google Analytics, Meta pixels, heatmaps, or ad networks.</li>
+          <li><strong>Saved Only on Your Device:</strong> Your currency pick (<code>strikingscout_currency</code> in <code>localStorage</code>) and your Head-to-Head comparison list (<code>strikingscout_tape</code> in <code>sessionStorage</code>) stay in your own browser and are never sent to a server.</li>
+          <li><strong>Hosting &amp; Product Photos:</strong> Pages are hosted on GitHub Pages, and glove photos load from each shop's Shopify CDN using standard web requests.</li>
+        </ul>
+
+        <h2>When You Click Out to a Shop</h2>
+        <p>Clicking "View deal" takes you to that retailer's website under their own privacy and cookie policy. If the link carries an affiliate tag, the shop or its network may set a referral cookie on their domain to credit ${escapeHtml(config.siteName)} if you buy.</p>
+      </article>
+    </div>`;
+
+  registerPage('/privacy/', renderLayout({
+    config,
+    ratesData,
+    urlPath: '/privacy/',
+    title: `Privacy Policy (Zero Cookies) | ${config.siteName}`,
+    description: `${config.siteName} sets zero tracking cookies, runs no third-party analytics scripts, and stores your currency choice solely in browser localStorage.`,
+    isIndexable: true,
+    todayDateStr,
+    jsonLdBlocks: [renderBreadcrumbJsonLd(config.siteUrl, privacyCrumbs)],
+    bodyHtml: privacyBody
+  }), true, 'privacy-v2');
+
+  // =========================================================================
+  // 11. Custom 404 Page `/404.html`
+  // =========================================================================
+  const notFoundBody = `
+    <div class="container">
+      <div class="prose-card" style="margin:2.5rem auto;text-align:center">
+        <h1 style="margin-top:0">Page Not Found (404)</h1>
+        <p>That glove model or collection URL may have moved or sold out across all stores. Search our live catalog or jump into a category below:</p>
+        <div class="hero-search" data-global-search style="margin:1.25rem auto">
+          <input type="search" placeholder="Search Fairtex, Twins, Cleto Reyes, Rival..." aria-label="Search gloves">
+          <kbd class="search-kbd" aria-hidden="true">/</kbd>
+          <div class="search-dropdown" data-search-dropdown></div>
+        </div>
+        <div class="pill-row" style="justify-content:center;margin-top:1.2rem">
+          ${config.categories.map((c) => `<a class="pill-link" href="/${escapeHtml(c.id)}/">${escapeHtml(c.name)}</a>`).join('')}
+          <a class="pill-link" href="/deals/">Glove Deals</a>
+          <a class="pill-link" href="/guides/">Buying Guides</a>
+        </div>
+      </div>
+    </div>`;
+
+  registerPage('/404.html', renderLayout({
+    config,
+    ratesData,
+    urlPath: '/404.html',
+    title: `Page Not Found | ${config.siteName}`,
+    description: `Search boxing, Muay Thai, sparring, bag, and MMA gloves across ${totalStoresCount} stores.`,
+    isIndexable: false,
+    todayDateStr,
+    bodyHtml: notFoundBody
+  }), false, '404');
+
+  // =========================================================================
+  // 12. Search Autocomplete Index `/search-index.json`
+  // =========================================================================
+  const searchItems = [
+    ...products.slice(0, 2500).map((p) => ({
+      t: p.title,
+      u: `/p/${p.slug}/`,
+      p: p.minPriceUsd,
+      c: p.inStockStoreCount,
+      i: p.image || '',
+      s: `${p.title} ${p.brand} ${(p.allSizes || []).join(' ')} ${(p.filterColors || []).join(' ')}`.toLowerCase()
+    })),
+    ...brandPages.map((b) => ({
+      t: `${b.name} Gloves (${b.totalCount})`,
+      u: `/brands/${b.slug}/`,
+      k: 'Brand',
+      s: `${b.name} brand gloves`.toLowerCase()
+    }))
+  ];
+  writeJsonUtf8(path.join(outDir, 'search-index.json'), searchItems, 0);
+
+  // =========================================================================
+  // 13. `lastmod.json` Fingerprinting + `sitemap.xml`
+  // =========================================================================
+  const nextLastmod = {};
+  const changedCanonicalUrls = [];
+
+  for (const entry of sitemapEntries) {
+    const prev = prevLastmod?.[entry.path];
+    let lastmodDate = todayDateStr;
+    if (prev && prev.hash === entry.fingerprint && /^\d{4}-\d{2}-\d{2}$/.test(prev.date)) {
+      lastmodDate = prev.date;
+    } else {
+      changedCanonicalUrls.push(buildCanonicalUrl(config.siteUrl, entry.path));
+    }
+    nextLastmod[entry.path] = {
+      hash: entry.fingerprint,
+      date: lastmodDate
+    };
+  }
+
+  writeJsonUtf8(path.join(dataDir, 'lastmod.json'), nextLastmod);
+  writeJsonUtf8(path.join(cacheDir, 'indexnow-changed.json'), {
+    generatedAt: new Date().toISOString(),
+    changedUrls: changedCanonicalUrls
+  });
+
+  const sitemapXmlRows = sitemapEntries.map((entry) => {
+    const loc = buildCanonicalUrl(config.siteUrl, entry.path);
+    const lastmod = nextLastmod[entry.path].date;
+    return `  <url>\n    <loc>${escapeHtml(loc)}</loc>\n    <lastmod>${escapeHtml(lastmod)}</lastmod>\n  </url>`;
+  }).join('\n');
+
+  const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapXmlRows}\n</urlset>\n`;
+  writeUtf8(path.join(outDir, 'sitemap.xml'), sitemapXml);
+
+  // =========================================================================
+  // 14. `robots.txt`, `llms.txt`, and `<indexNowKey>.txt`
+  // =========================================================================
+  const robotsTxt = `User-agent: *\nAllow: /\n\nSitemap: ${config.siteUrl.replace(/\/+$/, '')}/sitemap.xml\n`;
+  writeUtf8(path.join(outDir, 'robots.txt'), robotsTxt);
+
+  if (config.indexNowKey) {
+    writeUtf8(path.join(outDir, `${config.indexNowKey}.txt`), config.indexNowKey);
+  }
+
+  const llmsTxt = [
+    `# ${config.siteName}`,
+    '',
+    `> ${config.tagline}. Independent combat sports price comparison checking ${totalStoresCount} verified online stores twice daily in their native currencies (USD, GBP, EUR, CAD, AUD, THB).`,
+    '',
+    '## Live Catalog Summary',
+    `- Website: ${config.siteUrl}/`,
+    `- Active stores contributing to multi-store comparisons: ${totalStoresCount}`,
+    `- Glove models tracked: ${products.length}`,
+    `- Truly compared models (in stock at 2+ stores): ${comparedProducts.length}`,
+    `- Ranking policy: Always sorted strictly from lowest in-stock price to highest; affiliate commissions never alter ranking.`,
+    '',
+    '## Core Categories',
+    ...config.categories.map((c) => `- [${c.name}](${config.siteUrl}/${c.id}/): ${c.description}`),
+    `- [Verified Glove Deals](${config.siteUrl}/deals/): Models currently discounted below RRP or showing verified same-color price gaps across stores.`,
+    `- [All Brands](${config.siteUrl}/brands/): Directory of ${brandPages.length} fight gear brands.`,
+    `- [Tracked Stores](${config.siteUrl}/stores/): Full list of ${totalStoresCount} active stores, currencies, and live feed status.`,
+    '',
+    '## Buying Guides',
+    ...guides.map((g) => `- [${g.title}](${config.siteUrl}${g.path}): ${g.summary}`),
+    ''
+  ].join('\n');
+  writeUtf8(path.join(outDir, 'llms.txt'), llmsTxt);
+
+  return {
+    totalProducts: products.length,
+    comparedProducts: comparedProducts.length,
+    collectionsCount: collections.length,
+    indexableCollectionsCount: collections.filter((c) => c.isIndexable).length,
+    brandsCount: brandPages.length,
+    indexableBrandsCount: brandPages.filter((b) => b.isIndexable).length,
+    sitemapUrlCount: sitemapEntries.length,
+    changedUrlCount: changedCanonicalUrls.length
+  };
+}
+
+const isDirectRun = process.argv[1] && path.resolve(process.argv[1]) === path.resolve(fileURLToPath(import.meta.url));
+if (isDirectRun) {
+  const stats = buildSite();
+  console.log(
+    `[StrikingScout] Built static site in dist/ -> ` +
+    `${stats.totalProducts} products (${stats.comparedProducts} indexed), ` +
+    `${stats.collectionsCount} collections (${stats.indexableCollectionsCount} indexed), ` +
+    `${stats.brandsCount} brands (${stats.indexableBrandsCount} indexed), ` +
+    `${stats.sitemapUrlCount} URLs in sitemap.xml.`
+  );
+}

@@ -1,0 +1,128 @@
+name: Daily Price Update & Deploy
+
+on:
+  schedule:
+    # Two staggered off-hour UTC schedules so GitHub Actions never drops top-of-hour crons (§ 13)
+    - cron: '17 4 * * *'
+    - cron: '17 16 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: strikingscout-pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Restore 72h store backup cache
+        uses: actions/cache@v4
+        with:
+          path: .cache/stores
+          key: stores-cache-v1-${{ github.run_id }}
+          restore-keys: |
+            stores-cache-v1-
+
+      - name: Fetch live store prices & ECB rates
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: node scripts/fetch-prices.mjs
+
+      - name: Fetch initial prices if catalog is empty on push
+        if: github.event_name == 'push'
+        run: |
+          node --input-type=module -e "import fs from 'node:fs'; const c=JSON.parse(fs.readFileSync('data/catalog.json','utf8')); process.exit((c.products&&c.products.length>0)?0:1)" || node scripts/fetch-prices.mjs
+
+      - name: Build static site
+        run: node scripts/build.mjs
+
+      - name: Write collection summary
+        run: node scripts/health-summary.mjs --summary
+
+      - name: Commit updated data & history
+        run: |
+          git config user.name "StrikingScout Bot"
+          git config user.email "bot@strikingscout.com"
+          git add data/rates.json data/catalog.json data/price-history.json data/store-status.json data/store-overlap-report.json data/merge-audit.json data/lastmod.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(data): automated price refresh $(date -u +'%Y-%m-%d %H:%M UTC') [skip ci]"
+            git pull --rebase -X theirs origin main
+            git push origin HEAD:main
+          fi
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - name: Upload IndexNow changed URLs payload
+        uses: actions/upload-artifact@v4
+        with:
+          name: indexnow-payload
+          path: .cache/indexnow-changed.json
+          if-no-files-found: ignore
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Download IndexNow changed URLs payload
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: indexnow-payload
+          path: .cache
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+      - name: Notify Bing / IndexNow of changed URLs
+        continue-on-error: true
+        run: node scripts/indexnow.mjs
+
+  check:
+    needs: deploy
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout latest main (post-deploy)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run non-blocking daily health & currency/freshness check
+        run: node scripts/health-summary.mjs --check --verify-live "${{ needs.deploy.outputs.page_url || 'https://strikingscout.com' }}"

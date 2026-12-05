@@ -1,0 +1,64 @@
+{
+  "siteName": "StrikingScout",
+  "tagline": "Real Glove Prices Across Trusted Fight Shops",
+  "siteUrl": "https://strikingscout.com",
+  "launchMonthYear": "December 2026",
+  "year": 2026,
+  "defaultCurrency": "USD",
+  "visitorCurrencies": ["USD", "EUR", "GBP", "CAD", "AUD"],
+  "historyFloorDate": "2026-12-06",
+  "historyMaxInactiveDays": 120,
+  "minDaysFor30dLow": 7,
+  "collectionMinTotal": 6,
+  "collectionMinCompared": 3,
+  "brandMinTotal": 6,
+  "brandMinCompared": 3,
+  "indexNowKey": "8f4a2c91e7b03d56a1c84e29b705df3a",
+  "categories": [
+    {
+      "id": "boxing-gloves",
+      "name": "Boxing Gloves",
+      "shortName": "Boxing",
+      "shortTag": "Locked Wrist Support",
+      "minPriceUsd": 28,
+      "description": "Pure boxing gloves with locked-in wrist support for bag rounds, mitts, and sparring.",
+      "heroNote": "Longer cuffs to keep your wrists straight on heavy hooks, from Cleto Reyes, Rival, Phenom, Fly, and Venum."
+    },
+    {
+      "id": "muay-thai-gloves",
+      "name": "Muay Thai Gloves",
+      "shortName": "Muay Thai",
+      "shortTag": "Clinch & Kick Defense",
+      "minPriceUsd": 28,
+      "description": "Real Thai-cut gloves built for the clinch, catching kicks, and blocking shins.",
+      "heroNote": "Shorter, flexible cuffs so you can open your hands in the clinch. Compare Fairtex, Twins, Primo, Top King, and Boon."
+    },
+    {
+      "id": "sparring-gloves",
+      "name": "Sparring Gloves",
+      "shortName": "Sparring",
+      "shortTag": "14-16 oz Partner Safe",
+      "minPriceUsd": 28,
+      "description": "Softer, broken-in padding built to protect your hands and your training partners.",
+      "heroNote": "Most gyms won't let you spar under 14 oz or 16 oz. Keep a separate pair off the heavy bag."
+    },
+    {
+      "id": "bag-gloves",
+      "name": "Bag Gloves",
+      "shortName": "Bag Gloves",
+      "shortTag": "Heavy Bag Workhorses",
+      "minPriceUsd": 22,
+      "description": "Dense foam built to take daily abuse on heavy bags and Thai pads without flattening out.",
+      "heroNote": "Stiffer padding that lasts way longer on leather and canvas bags. Not meant for sparring."
+    },
+    {
+      "id": "mma-gloves",
+      "name": "MMA Gloves",
+      "shortName": "MMA",
+      "shortTag": "4 oz Fight & 7 oz Spar",
+      "minPriceUsd": 22,
+      "description": "4 oz open-palm fight gloves and 7 oz puffy hybrids for live MMA sparring.",
+      "heroNote": "4 oz for fight night and fast pad work. Go 7 oz if you're shooting takedowns and throwing hands in sparring."
+    }
+  ]
+}
