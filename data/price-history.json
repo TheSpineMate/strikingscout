@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-06",
-  "updatedAt": "2026-12-06T18:51:28.577Z",
+  "updatedAt": "2026-12-06T20:33:55.051Z",
   "products": {
     "fairtex-bgv1": [
       {
@@ -335,7 +335,7 @@
     "venum-1-5-3d-contender-xt": [
       {
         "d": "2026-12-06",
-        "p": 38.49
+        "p": 59.39
       }
     ],
     "venum-2-0-giant-mike-pro-tyson": [
@@ -365,7 +365,7 @@
     "venum-2-5-challenger": [
       {
         "d": "2026-12-06",
-        "p": 59.99
+        "p": 64.81
       }
     ],
     "venum-elite-evo": [
@@ -1811,7 +1811,7 @@
     "cimac-classic": [
       {
         "d": "2026-12-06",
-        "p": 33.65
+        "p": 56.96
       }
     ],
     "cleto-reyes-extra-padding": [
@@ -2483,7 +2483,7 @@
     "venum-custom-elite": [
       {
         "d": "2026-12-06",
-        "p": 128.99
+        "p": 167.03
       }
     ],
     "venum-elite-exclusive-kids": [
@@ -10860,6 +10860,54 @@
       {
         "d": "2026-12-06",
         "p": 82.86
+      }
+    ],
+    "venum-1-5-3d-contender-xt-pu": [
+      {
+        "d": "2026-12-06",
+        "p": 38.49
+      }
+    ],
+    "venum-2-5-challenger-pu": [
+      {
+        "d": "2026-12-06",
+        "p": 59.99
+      }
+    ],
+    "cimac-classic-pu": [
+      {
+        "d": "2026-12-06",
+        "p": 33.65
+      }
+    ],
+    "pro-box-essential-pu": [
+      {
+        "d": "2026-12-06",
+        "p": 46.6
+      }
+    ],
+    "ringside-classic-pu-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 63.44
+      }
+    ],
+    "fairtex-fgv18-pu-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 110
+      }
+    ],
+    "techniques-dst2-pu-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 74.99
+      }
+    ],
+    "techniques-musashi-pu": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
       }
     ]
   }

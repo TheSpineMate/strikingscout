@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T19:58:16.370Z",
-  "totalComparedProducts": 404,
+  "generatedAt": "2026-12-06T20:33:54.727Z",
+  "totalComparedProducts": 402,
   "stores": [
     {
       "storeId": "made4fighters",
@@ -10,10 +10,10 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 871,
-      "inStockGloves": 524,
+      "inStockGloves": 525,
       "participatesInComparisons": 136,
-      "uniqueComparisonsEnabled": 52,
-      "bestPriceCount": 40
+      "uniqueComparisonsEnabled": 51,
+      "bestPriceCount": 39
     },
     {
       "storeId": "thefightfactory",
@@ -23,10 +23,10 @@
       "currency": "AUD",
       "type": "retailer",
       "totalGloves": 484,
-      "inStockGloves": 406,
-      "participatesInComparisons": 123,
-      "uniqueComparisonsEnabled": 58,
-      "bestPriceCount": 26
+      "inStockGloves": 405,
+      "participatesInComparisons": 122,
+      "uniqueComparisonsEnabled": 56,
+      "bestPriceCount": 24
     },
     {
       "storeId": "combatarena",
@@ -36,10 +36,10 @@
       "currency": "EUR",
       "type": "retailer",
       "totalGloves": 447,
-      "inStockGloves": 372,
+      "inStockGloves": 370,
       "participatesInComparisons": 100,
-      "uniqueComparisonsEnabled": 28,
-      "bestPriceCount": 23
+      "uniqueComparisonsEnabled": 27,
+      "bestPriceCount": 22
     },
     {
       "storeId": "fightequipmentuk",
@@ -48,11 +48,11 @@
       "country": "GB",
       "currency": "GBP",
       "type": "retailer",
-      "totalGloves": 499,
-      "inStockGloves": 345,
+      "totalGloves": 498,
+      "inStockGloves": 341,
       "participatesInComparisons": 86,
       "uniqueComparisonsEnabled": 31,
-      "bestPriceCount": 27
+      "bestPriceCount": 28
     },
     {
       "storeId": "boxfituk",
@@ -64,7 +64,7 @@
       "totalGloves": 225,
       "inStockGloves": 166,
       "participatesInComparisons": 79,
-      "uniqueComparisonsEnabled": 39,
+      "uniqueComparisonsEnabled": 38,
       "bestPriceCount": 30
     },
     {
@@ -75,10 +75,10 @@
       "currency": "AUD",
       "type": "retailer",
       "totalGloves": 419,
-      "inStockGloves": 308,
-      "participatesInComparisons": 67,
-      "uniqueComparisonsEnabled": 23,
-      "bestPriceCount": 27
+      "inStockGloves": 304,
+      "participatesInComparisons": 66,
+      "uniqueComparisonsEnabled": 22,
+      "bestPriceCount": 26
     },
     {
       "storeId": "muaythailand",
@@ -101,7 +101,7 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 221,
-      "inStockGloves": 218,
+      "inStockGloves": 217,
       "participatesInComparisons": 51,
       "uniqueComparisonsEnabled": 14,
       "bestPriceCount": 17
@@ -113,11 +113,11 @@
       "country": "TH",
       "currency": "THB",
       "type": "retailer",
-      "totalGloves": 344,
-      "inStockGloves": 318,
-      "participatesInComparisons": 44,
+      "totalGloves": 349,
+      "inStockGloves": 324,
+      "participatesInComparisons": 45,
       "uniqueComparisonsEnabled": 11,
-      "bestPriceCount": 44
+      "bestPriceCount": 45
     },
     {
       "storeId": "venum-us",
@@ -155,8 +155,8 @@
       "totalGloves": 160,
       "inStockGloves": 94,
       "participatesInComparisons": 42,
-      "uniqueComparisonsEnabled": 6,
-      "bestPriceCount": 12
+      "uniqueComparisonsEnabled": 5,
+      "bestPriceCount": 11
     },
     {
       "storeId": "rival-au",
@@ -179,7 +179,7 @@
       "currency": "GBP",
       "type": "brand",
       "totalGloves": 542,
-      "inStockGloves": 241,
+      "inStockGloves": 234,
       "participatesInComparisons": 36,
       "uniqueComparisonsEnabled": 14,
       "bestPriceCount": 7
@@ -198,6 +198,19 @@
       "bestPriceCount": 3
     },
     {
+      "storeId": "boxupnation",
+      "name": "Box-Up Nation",
+      "domain": "boxupnation.com",
+      "country": "US",
+      "currency": "USD",
+      "type": "retailer",
+      "totalGloves": 101,
+      "inStockGloves": 47,
+      "participatesInComparisons": 34,
+      "uniqueComparisonsEnabled": 6,
+      "bestPriceCount": 9
+    },
+    {
       "storeId": "rival-ca",
       "name": "Rival Boxing Canada",
       "domain": "rivalboxing.ca",
@@ -209,19 +222,6 @@
       "participatesInComparisons": 33,
       "uniqueComparisonsEnabled": 6,
       "bestPriceCount": 33
-    },
-    {
-      "storeId": "boxupnation",
-      "name": "Box-Up Nation",
-      "domain": "boxupnation.com",
-      "country": "US",
-      "currency": "USD",
-      "type": "retailer",
-      "totalGloves": 100,
-      "inStockGloves": 46,
-      "participatesInComparisons": 33,
-      "uniqueComparisonsEnabled": 6,
-      "bestPriceCount": 9
     },
     {
       "storeId": "fairtex-us",
@@ -258,9 +258,9 @@
       "type": "retailer",
       "totalGloves": 104,
       "inStockGloves": 45,
-      "participatesInComparisons": 30,
-      "uniqueComparisonsEnabled": 10,
-      "bestPriceCount": 23
+      "participatesInComparisons": 29,
+      "uniqueComparisonsEnabled": 9,
+      "bestPriceCount": 22
     },
     {
       "storeId": "titleboxing",
@@ -270,7 +270,7 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 165,
-      "inStockGloves": 154,
+      "inStockGloves": 152,
       "participatesInComparisons": 28,
       "uniqueComparisonsEnabled": 8,
       "bestPriceCount": 7
@@ -283,7 +283,7 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 228,
-      "inStockGloves": 178,
+      "inStockGloves": 175,
       "participatesInComparisons": 28,
       "uniqueComparisonsEnabled": 8,
       "bestPriceCount": 5
@@ -322,7 +322,7 @@
       "currency": "EUR",
       "type": "retailer",
       "totalGloves": 266,
-      "inStockGloves": 192,
+      "inStockGloves": 193,
       "participatesInComparisons": 23,
       "uniqueComparisonsEnabled": 7,
       "bestPriceCount": 4
@@ -339,19 +339,6 @@
       "participatesInComparisons": 18,
       "uniqueComparisonsEnabled": 16,
       "bestPriceCount": 10
-    },
-    {
-      "storeId": "fairtex-eu",
-      "name": "Fairtex Europe",
-      "domain": "eu.fairtex.com",
-      "country": "EU",
-      "currency": "EUR",
-      "type": "brand",
-      "totalGloves": 33,
-      "inStockGloves": 32,
-      "participatesInComparisons": 17,
-      "uniqueComparisonsEnabled": 0,
-      "bestPriceCount": 0
     },
     {
       "storeId": "superareshop",
@@ -374,7 +361,7 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 93,
-      "inStockGloves": 73,
+      "inStockGloves": 72,
       "participatesInComparisons": 14,
       "uniqueComparisonsEnabled": 7,
       "bestPriceCount": 0
@@ -491,7 +478,7 @@
       "currency": "USD",
       "type": "brand",
       "totalGloves": 62,
-      "inStockGloves": 60,
+      "inStockGloves": 59,
       "participatesInComparisons": 4,
       "uniqueComparisonsEnabled": 4,
       "bestPriceCount": 4
@@ -545,6 +532,19 @@
       "totalGloves": 154,
       "inStockGloves": 144,
       "participatesInComparisons": 1,
+      "uniqueComparisonsEnabled": 0,
+      "bestPriceCount": 0
+    },
+    {
+      "storeId": "fairtex-eu",
+      "name": "Fairtex Europe",
+      "domain": "eu.fairtex.com",
+      "country": "EU",
+      "currency": "EUR",
+      "type": "brand",
+      "totalGloves": 33,
+      "inStockGloves": 0,
+      "participatesInComparisons": 0,
       "uniqueComparisonsEnabled": 0,
       "bestPriceCount": 0
     }
