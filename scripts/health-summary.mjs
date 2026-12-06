@@ -3,7 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readJsonUtf8 } from './lib/fs-utf8.mjs';
 import { getTodayUtcDateStr } from './lib/history.mjs';
-import { extractCartCurrencyFromCookies } from './lib/download.mjs';
+import { extractSetCookieHeaders, extractCartCurrencyFromCookies } from './lib/download.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, '..');
@@ -148,7 +148,7 @@ export async function runLiveOfferSampleCheck({
         }
       });
 
-      const cookieCur = extractCartCurrencyFromCookies(res.headers);
+      const cookieCur = extractCartCurrencyFromCookies(extractSetCookieHeaders(res.headers));
       if (cookieCur && cookieCur !== expectedCur) {
         currencyMismatches++;
         rows.push({

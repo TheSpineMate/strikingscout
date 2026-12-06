@@ -74,6 +74,7 @@ jobs:
 
       - name: Save 72h store backup cache
         if: steps.mode.outputs.mode == 'fetch'
+        continue-on-error: true
         uses: actions/cache/save@v4
         with:
           path: .cache/stores
@@ -92,6 +93,7 @@ jobs:
           fromJSON(steps.summary.outputs.problems || '99') < 4 &&
           steps.summary.outputs.zero_without_copy == '' &&
           fromJSON(steps.summary.outputs.products || '0') >= 1000
+        continue-on-error: true
         uses: actions/cache/save@v4
         with:
           path: data/catalog.json
