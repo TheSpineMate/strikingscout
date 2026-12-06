@@ -588,17 +588,20 @@ async function runTests() {
   const otherHtml = fs.readFileSync(path.join(tempDist, 'p', otherProd.slug, 'index.html'), 'utf8');
   assert.ok(!otherHtml.includes('/brands/other/'), 'Product page with brandSlug === other must NEVER link to /brands/other/');
 
-  // 7c. Organization JSON-LD, /about/ 24-hour guarantee + contactEmail, and default /privacy/ (no analytics)
+  // 7c. Organization JSON-LD, /about/ 24-hour guarantee + contactEmail, active Cloudflare Web Analytics & honest /privacy/
   assert.ok(homeHtml.includes('"@type":"Organization"') && homeHtml.includes('"email":"sunspineia@gmail.com"'), 'Organization JSON-LD must include contactEmail');
   assert.ok(!homeHtml.includes('impact-site-verification'), 'Empty impactVerification must not render meta tag');
-  assert.ok(!homeHtml.includes('cloudflareinsights.com'), 'Empty cfAnalyticsToken must not render beacon script');
+  assert.ok(
+    homeHtml.includes(`<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bdcafe1e88af4219aa1ca7efa9eb9597"}'></script><!-- End Cloudflare Web Analytics -->`),
+    'Live pages must inject the exact official type=module Cloudflare Web Analytics beacon snippet'
+  );
 
   const aboutHtml = fs.readFileSync(path.join(tempDist, 'about', 'index.html'), 'utf8');
   assert.ok(aboutHtml.includes('id="who-we-are"') && aboutHtml.includes('id="corrections"') && aboutHtml.includes('id="contact"'), '/about/ must include #who-we-are, #corrections, and #contact');
   assert.ok(aboutHtml.includes('24 hours') && aboutHtml.includes('mailto:sunspineia@gmail.com'), '/about/ must promise 24-hour corrections and link to sunspineia@gmail.com');
 
-  const privacyDefaultHtml = fs.readFileSync(path.join(tempDist, 'privacy', 'index.html'), 'utf8');
-  assert.ok(privacyDefaultHtml.includes('No Analytics Scripts') && !privacyDefaultHtml.includes('Cloudflare Web Analytics'), 'Default /privacy/ without token must state No Analytics Scripts');
+  const privacyActiveHtml = fs.readFileSync(path.join(tempDist, 'privacy', 'index.html'), 'utf8');
+  assert.ok(privacyActiveHtml.includes('Cloudflare Web Analytics') && !privacyActiveHtml.includes('No Analytics Scripts'), 'Active /privacy/ must honestly disclose cookie-free Cloudflare Web Analytics');
 
   // 7d. Zero em-dash (`\u2014`) & zero `.answer-first` across source files & generated HTML + Bundle size `< 16 KB` gzipped!
   for (const relEditFile of ['site.config.json', 'scripts/lib/collections.mjs', 'scripts/lib/guides.mjs', 'src/app.js', 'scripts/build.mjs', 'scripts/health-summary.mjs']) {
@@ -674,15 +677,28 @@ async function runTests() {
       cfAnalyticsToken: '0123456789abcdef0123456789abcdef'
     }
   });
-  assert.equal(buildStats2.changedUrlCount, 0, 'Daily FX shifts + analytics/impact token config must NOT trigger sitemap lastmod churn!');
+  assert.equal(buildStats2.changedUrlCount, 0, 'Daily FX shifts + impact/rotated token config must NOT trigger sitemap lastmod churn!');
 
   const homeHtml2 = fs.readFileSync(path.join(tempDist, 'index.html'), 'utf8');
   const aboutHtml2 = fs.readFileSync(path.join(tempDist, 'about', 'index.html'), 'utf8');
-  const privacyHtml2 = fs.readFileSync(path.join(tempDist, 'privacy', 'index.html'), 'utf8');
   assert.ok(homeHtml2.includes('<meta name="impact-site-verification" value="IMPACT-VERIFY-999">'), 'Homepage must inject impact-site-verification meta when configured');
   assert.ok(!aboutHtml2.includes('impact-site-verification'), 'Non-homepage routes must NOT inject impact-site-verification');
-  assert.ok(homeHtml2.includes('https://static.cloudflareinsights.com/beacon.min.js') && homeHtml2.includes('0123456789abcdef0123456789abcdef'), 'Pages must inject Cloudflare Web Analytics beacon before </body> when token is valid hex');
-  assert.ok(privacyHtml2.includes('Cloudflare Web Analytics'), '/privacy/ must disclose cookie-free Cloudflare Web Analytics when token is active');
+  assert.ok(homeHtml2.includes(`type='module' src='https://static.cloudflareinsights.com/beacon.min.js'`) && homeHtml2.includes('0123456789abcdef0123456789abcdef'), 'Pages must inject type=module Cloudflare Web Analytics beacon before </body>');
+
+  // Verify disabling cfAnalyticsToken updates ONLY `/privacy/` in lastmod.json (changedUrlCount === 1) and removes beacon!
+  const buildStats3 = buildSite({
+    rootDir: ROOT_DIR,
+    dataDir: tempData,
+    outDir: tempDist,
+    cacheDir: path.join(tempRoot, 'cache'),
+    todayDateStr: '2026-12-14',
+    configOverrides: { cfAnalyticsToken: '' }
+  });
+  assert.equal(buildStats3.changedUrlCount, 1, 'Toggling cfAnalyticsToken must update ONLY /privacy/ in lastmod.json and zero other pages!');
+  const homeHtml3 = fs.readFileSync(path.join(tempDist, 'index.html'), 'utf8');
+  const privacyHtml3 = fs.readFileSync(path.join(tempDist, 'privacy', 'index.html'), 'utf8');
+  assert.ok(!homeHtml3.includes('cloudflareinsights.com'), 'Empty cfAnalyticsToken must remove beacon script');
+  assert.ok(privacyHtml3.includes('No Analytics Scripts'), 'Empty cfAnalyticsToken must switch /privacy/ back to No Analytics Scripts');
 
   // 8. Verify 6-Store Multi-Currency Live Variant Spot-Check (`health-summary.mjs`)
   const mockStatusData = {

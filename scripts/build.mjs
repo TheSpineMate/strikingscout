@@ -487,7 +487,7 @@ function renderLayout({
   const cfTokenClean = String(config.cfAnalyticsToken || '').trim();
   const hasValidCfToken = Boolean(cfTokenClean && /^[0-9a-f]+$/i.test(cfTokenClean));
   const cfAnalyticsScript = hasValidCfToken
-    ? `\n  <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${cfTokenClean}"}'></script><!-- End Cloudflare Web Analytics -->`
+    ? `\n  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "${cfTokenClean}"}'></script><!-- End Cloudflare Web Analytics -->`
     : '';
   const ogUrlMeta = isIndexable ? `\n  <meta property="og:url" content="${escapeHtml(canonicalUrl)}">` : '';
   const resolvedOgImage = ogImage || `${config.siteUrl.replace(/\/+$/, '')}/logo.png`;
@@ -1849,7 +1849,7 @@ export function buildSite(options = {}) {
     todayDateStr,
     jsonLdBlocks: [renderBreadcrumbJsonLd(config.siteUrl, privacyCrumbs)],
     bodyHtml: privacyBody
-  }), true, 'privacy-v3');
+  }), true, `privacy-v3-${hasCfAnalytics ? 'cf' : 'none'}`);
 
   // =========================================================================
   // 11. Custom 404 Page `/404.html`
