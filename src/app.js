@@ -1,6 +1,6 @@
 (function () {
   'use strict';
-  const CUR_KEY = 'strikingscout_currency', TAPE_KEY = 'strikingscout_tape';
+  const CUR_KEY = 'strikingscout_currency', TAPE_KEY = 'strikingscout_tape', PREF_SZ = 'strikingscout_pref_size';
   const CURS = ['USD', 'EUR', 'GBP', 'CAD', 'AUD'];
   const SYM = { USD: '$', EUR: '€', GBP: '£', CAD: 'CA$', AUD: 'A$', THB: '฿' };
   const REGIONS = { all: null, usca: ['US', 'CA'], uk: ['GB'], eu: ['EU', 'NL', 'IT', 'ES', 'AT', 'DE', 'FR', 'PL', 'BE', 'PT', 'SE', 'NO', 'CH'], au: ['AU', 'NZ'], th: ['TH'] };
@@ -12,6 +12,8 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const ga = (el, k) => (el ? el.getAttribute(k) : '');
+  const sa = (el, k, v) => { if (el) el.setAttribute(k, String(v)); };
+  const jp = (s, d) => { try { return s ? JSON.parse(s) : d; } catch (_) { return d; } };
   const mk = (t, c, tx) => { const e = document.createElement(t); if (c) e.className = c; if (tx != null) e.textContent = tx; return e; };
 
   let cur = 'USD';
@@ -31,6 +33,7 @@
     return cd === 'THB' ? sy + Math.round(n).toLocaleString('en-US') : sy + (Math.round(n * 100) / 100).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   };
   const fmtUsd = (u) => fmt(conv(u, 'USD', cur), cur);
+  const setPriceAttrs = (el, amt, c) => { sa(el, 'data-price-amount', amt); sa(el, 'data-price-currency', c); };
 
   function syncPrices() {
     $$('[data-currency-select]').forEach((s) => { if (s.value !== cur) s.value = cur; });
@@ -68,39 +71,55 @@
     let sc = 'all', ss = 'all', sr = 'all';
     const mainImg = $('#product-main-image'), defSrc = ga(mainImg, 'data-default-src');
     const stEl = $('#pdp-filter-status'), emptyRow = $('#offers-empty-row');
-    const bLbl = $('#best-price-label'), bVal = $('#best-price-value'), bCta = $('#best-price-cta');
+    const bLbl = $('#best-price-label'), bVal = $('#best-price-value'), bSub = $('#best-price-sub'), bCta = $('#best-price-cta');
 
     const applyPdp = () => {
       const rows = $$('tr[data-offer-row]', tbody), allow = REGIONS[sr] || null;
       let vis = 0;
       rows.forEach((r) => {
-        if (allow && !allow.includes(ga(r, 'data-store-country'))) { r.style.display = 'none'; r.dataset.sortStock = '-1'; return; }
+        const hide = () => { r.style.display = 'none'; r.dataset.sortStock = '-1'; };
+        if (allow && !allow.includes(ga(r, 'data-store-country'))) return hide();
         const rCur = ga(r, 'data-store-currency');
-        let nat = parseFloat(ga(r, 'data-default-native')), usd = parseFloat(ga(r, 'data-default-usd'));
-        let stk = ga(r, 'data-default-instock') === '1', szs = ga(r, 'data-default-sizes').split('|').filter(Boolean), url = ga(r, 'data-default-url');
+        let nat = parseFloat(ga(r, 'data-default-native')), maxNat = parseFloat(ga(r, 'data-default-max-native') || nat), usd = parseFloat(ga(r, 'data-default-usd'));
+        let stk = ga(r, 'data-default-instock') === '1', szs = ga(r, 'data-default-sizes').split('|').filter(Boolean);
+        let otherSzs = ga(r, 'data-default-other-sizes').split('|').filter(Boolean), cLbl = ga(r, 'data-default-color-label') || '', url = ga(r, 'data-default-url');
 
-        if (sc !== 'all') {
-          let cl = []; try { cl = JSON.parse(ga(r, 'data-color-offers') || '[]'); } catch (_) {}
-          const co = cl.find((c) => c.colorKey === sc);
-          if (!co || (ss !== 'all' && !(co.sizes || []).includes(ss))) { r.style.display = 'none'; r.dataset.sortStock = '-1'; return; }
-          nat = co.minPriceNative; usd = co.minPriceUsd; stk = Boolean(co.inStock); szs = ss !== 'all' ? [ss] : (co.sizes || []); url = co.url || url;
+        if (sc !== 'all' && ss !== 'all') {
+          const cell = jp(ga(r, 'data-variant-matrix'), {})[sc]?.[ss];
+          if (!cell) return hide();
+          nat = maxNat = cell[0]; usd = cell[1]; stk = true; szs = [ss]; otherSzs = []; url = cell[2] || url; cLbl = cell[3] || '';
+        } else if (sc !== 'all') {
+          const co = jp(ga(r, 'data-color-offers'), []).find((c) => c.colorKey === sc);
+          if (!co) return hide();
+          nat = co.minPriceNative; maxNat = co.maxPriceNative ?? nat; usd = co.minPriceUsd; stk = Boolean(co.inStock);
+          szs = stk ? (co.bestPriceSizes?.length ? co.bestPriceSizes : (co.sizes || [])) : [];
+          otherSzs = stk ? (co.sizes || []).filter((z) => !szs.includes(z)) : [];
+          url = co.url || url; cLbl = co.colorLabel || '';
         } else if (ss !== 'all') {
-          let sl = []; try { sl = JSON.parse(ga(r, 'data-size-offers') || '[]'); } catch (_) {}
-          const so = sl.find((s) => s.size === ss);
-          if (!so) { r.style.display = 'none'; r.dataset.sortStock = '-1'; return; }
-          nat = so.minPriceNative; usd = so.minPriceUsd; stk = true; szs = [ss]; url = so.url || url;
+          const so = jp(ga(r, 'data-size-offers'), []).find((s) => s.size === ss);
+          if (!so) return hide();
+          nat = maxNat = so.minPriceNative; usd = so.minPriceUsd; stk = true; szs = [ss]; otherSzs = []; url = so.url || url; cLbl = so.colorLabel || '';
         }
 
+        const hasSpread = stk && maxNat > nat + 0.02;
         r.style.display = ''; vis++;
-        r.dataset.sortUsd = String(usd); r.dataset.sortStock = stk ? '1' : '0'; r.dataset.activeNative = String(nat); r.dataset.activeUrl = url;
+        Object.assign(r.dataset, { sortUsd: usd, sortStock: stk ? '1' : '0', activeNative: nat, activeMaxNative: maxNat, activeUrl: url, activeSizes: szs.join(', '), activeColor: cLbl });
         r.classList.toggle('is-oos', !stk);
-        const pEl = $('[data-row-price]', r), nEl = $('[data-native-note]', r), dBtn = $('[data-row-deal]', r), zCell = $('[data-row-sizes]', r);
-        if (pEl) { pEl.setAttribute('data-price-amount', String(nat)); pEl.setAttribute('data-price-currency', rCur); }
-        if (nEl) nEl.setAttribute('data-native-amount', String(nat));
+        const fEl = $('[data-row-from]', r), dBtn = $('[data-row-deal]', r), zCell = $('[data-row-sizes]', r);
+        if (fEl) fEl.style.display = hasSpread ? '' : 'none';
+        setPriceAttrs($('[data-row-price]', r), nat, rCur);
+        sa($('[data-native-note]', r), 'data-native-amount', nat);
         if (zCell) {
           zCell.textContent = '';
-          if (!szs.length) zCell.appendChild(mk('span', 'offer-price-native', stk ? 'In stock' : 'Sold out'));
-          else { const w = mk('div', 'size-tags'); szs.forEach((z) => w.appendChild(mk('span', 'size-tag', z))); zCell.appendChild(w); }
+          if (!stk || !szs.length) zCell.appendChild(mk('span', 'offer-price-native', stk ? 'In stock' : 'Sold out'));
+          else {
+            const w = mk('div', 'size-tags'); szs.forEach((z) => w.appendChild(mk('span', 'size-tag', z))); zCell.appendChild(w);
+            if (otherSzs.length) {
+              const nt = mk('div', 'other-sizes-note', '+ ' + otherSzs.join(', '));
+              if (hasSpread) { const up = mk('span'); setPriceAttrs(up, maxNat, rCur); nt.append(' (up to ', up, ')'); }
+              zCell.appendChild(nt);
+            }
+          }
         }
         if (dBtn) { dBtn.href = url; dBtn.textContent = stk ? 'View deal →' : 'Out of stock'; dBtn.classList.toggle('oos', !stk); }
       });
@@ -120,11 +139,22 @@
         const sn = ga(win, 'data-store-name') || 'Shop', sCur = ga(win, 'data-store-currency') || 'USD';
         const iv = rows.filter((r) => r.style.display !== 'none' && r.dataset.sortStock === '1').length;
         bLbl.textContent = iv >= 2 ? 'Lowest across ' + iv + ' matching shops' : 'In stock at ' + sn;
-        bVal.setAttribute('data-price-amount', win.dataset.activeNative || ga(win, 'data-default-native'));
-        bVal.setAttribute('data-price-currency', sCur);
+        setPriceAttrs(bVal, win.dataset.activeNative || ga(win, 'data-default-native'), sCur);
         bCta.href = win.dataset.activeUrl || ga(win, 'data-default-url');
         bCta.textContent = 'Best deal at ' + sn + ' →'; bCta.classList.remove('oos');
-      } else if (bLbl && vis === 0) bLbl.textContent = 'No shops match those exact filters';
+        if (bSub) {
+          let tx = ga(bSub, 'data-default-sub') || '';
+          if (sc !== 'all' || ss !== 'all' || sr !== 'all') {
+            const wSzs = win.dataset.activeSizes || '', wSpr = parseFloat(win.dataset.activeMaxNative) > parseFloat(win.dataset.activeNative) + 0.02;
+            const pts = [win.dataset.activeColor || '', ss !== 'all' ? ss : (wSzs && !wSzs.includes(',') ? wSzs + ' only' : (wSpr ? wSzs : ''))].filter(Boolean);
+            tx = pts.length ? 'This price: ' + pts.join(' · ') : '';
+          }
+          bSub.textContent = tx; bSub.style.display = tx ? '' : 'none';
+        }
+      } else if (bLbl && vis === 0) {
+        bLbl.textContent = 'No shops match those exact filters';
+        if (bSub) bSub.style.display = 'none';
+      }
 
       if (stEl) {
         const pts = [sc !== 'all' ? sc : '', ss !== 'all' ? ss : '', sr !== 'all' ? sr.toUpperCase() : ''].filter(Boolean);
@@ -144,6 +174,14 @@
       $$('[data-color-select],[data-size-select],[data-region-select]').forEach((b) => b.classList.toggle('active', (ga(b, 'data-color-select') || ga(b, 'data-size-select') || ga(b, 'data-region-select')) === 'all'));
       applyPdp();
     });
+    try {
+      const pref = sessionStorage.getItem(PREF_SZ);
+      if (pref) {
+        sessionStorage.removeItem(PREF_SZ);
+        const btn = $$('[data-size-select]').find((b) => ga(b, 'data-size-select') === pref);
+        if (btn) { $$('[data-size-select]').forEach((x) => x.classList.remove('active')); btn.classList.add('active'); ss = pref; applyPdp(); }
+      }
+    } catch (_) {}
   }
 
   const adv = $('[data-glove-advisor]');
@@ -176,24 +214,52 @@
     const cards = $$('[data-product-card]', grid);
     let shown = 0;
     cards.forEach((c) => {
-      const cm = ga(c, 'data-material'), pc = conv(parseFloat(ga(c, 'data-price-usd') || '0'), 'USD', cur);
-      const ok = (!q || ga(c, 'data-title').includes(q)) && (!oc || ga(c, 'data-compared') === '1') && (!sz || ga(c, 'data-sizes').split('|').includes(sz)) &&
+      let pUsd = parseFloat(ga(c, 'data-def-usd') || ga(c, 'data-price-usd') || '0');
+      let pAmt = parseFloat(ga(c, 'data-def-amt') || pUsd), pCur = ga(c, 'data-def-cur') || 'USD';
+      let stCnt = parseInt(ga(c, 'data-def-stores') || ga(c, 'data-stores') || '0', 10);
+      let isComp = ga(c, 'data-def-compared') || ga(c, 'data-compared') || '0', showFrom = ga(c, 'data-def-from') === '1', hasSz = true;
+
+      if (sz) {
+        const hit = jp(ga(c, 'data-size-offers'), {})[sz];
+        if (!hit) hasSz = false;
+        else { pUsd = hit[0]; stCnt = hit[3]; pAmt = stCnt === 1 ? hit[1] : hit[0]; pCur = stCnt === 1 ? hit[2] : 'USD'; isComp = hit[4] ? '1' : (stCnt >= 2 ? '1' : '0'); showFrom = stCnt >= 2; }
+      }
+      sa(c, 'data-price-usd', pUsd); sa(c, 'data-stores', stCnt); sa(c, 'data-compared', isComp);
+      setPriceAttrs($('.card-price [data-price-amount]', c), pAmt, pCur);
+      const frEl = $('.card-price small', c), stBadge = $('.card-stores', c);
+      if (frEl) frEl.style.display = showFrom ? '' : 'none';
+      if (stBadge) { stBadge.textContent = stCnt >= 2 ? stCnt + ' shops' : stCnt === 1 ? '1 shop' : 'Sold out'; stBadge.classList.toggle('single', stCnt < 2); }
+
+      const cm = ga(c, 'data-material'), pc = conv(pUsd, 'USD', cur);
+      const ok = hasSz && (!q || ga(c, 'data-title').includes(q)) && (!oc || isComp === '1') &&
         (!cl || ga(c, 'data-colors').split(',').includes(cl)) && (!br || ga(c, 'data-brand') === br) && (!cs || ga(c, 'data-closure') === cs) &&
         (!mt || (mt === 'synthetic' ? ['synthetic', 'microfiber'].includes(cm) : cm === mt)) && !(Number.isFinite(mx) && mx > 0 && pc > mx);
       c.style.display = ok ? '' : 'none'; if (ok) shown++;
     });
-    cards.sort((a, b) => so === 'price-asc' ? parseFloat(ga(a, 'data-price-usd')) - parseFloat(ga(b, 'data-price-usd')) : so === 'price-desc' ? parseFloat(ga(b, 'data-price-usd')) - parseFloat(ga(a, 'data-price-usd')) : so === 'saving' ? (parseInt(ga(b, 'data-compared'), 10) - parseInt(ga(a, 'data-compared'), 10)) || (parseFloat(ga(b, 'data-saving')) - parseFloat(ga(a, 'data-saving'))) : (parseInt(ga(b, 'data-compared'), 10) - parseInt(ga(a, 'data-compared'), 10)) || (parseInt(ga(b, 'data-stores'), 10) - parseInt(ga(a, 'data-stores'), 10)) || (parseFloat(ga(b, 'data-saving')) - parseFloat(ga(a, 'data-saving'))));
+    const gn = (e, k) => parseFloat(ga(e, k)) || 0;
+    cards.sort((a, b) => so === 'price-asc' ? gn(a, 'data-price-usd') - gn(b, 'data-price-usd') : so === 'price-desc' ? gn(b, 'data-price-usd') - gn(a, 'data-price-usd') : so === 'saving' ? (gn(b, 'data-compared') - gn(a, 'data-compared')) || (gn(b, 'data-saving') - gn(a, 'data-saving')) : (gn(b, 'data-compared') - gn(a, 'data-compared')) || (gn(b, 'data-stores') - gn(a, 'data-stores')) || (gn(b, 'data-saving') - gn(a, 'data-saving')));
     cards.forEach((c) => grid.appendChild(c));
     const cnt = $('[data-filter-count]', fBar); if (cnt) cnt.textContent = shown === cards.length ? cards.length + ' gloves' : shown + ' / ' + cards.length + ' gloves';
+    syncPrices();
+  }
+
+  if (grid) {
+    grid.addEventListener('click', (e) => {
+      if (!e.target.closest('a[href^="/p/"]')) return;
+      const szSel = fBar ? $('[data-f-size]', fBar) : null, actSz = szSel ? szSel.value : ga(grid, 'data-preset-size');
+      try { if (actSz) sessionStorage.setItem(PREF_SZ, actSz); else sessionStorage.removeItem(PREF_SZ); } catch (_) {}
+    });
   }
 
   if (fBar) {
     $$('input, select', fBar).forEach((el) => { el.addEventListener('input', applyGridFilters); el.addEventListener('change', applyGridFilters); });
+    const presetSz = ga(grid, 'data-preset-size');
     try {
       const sp = new URLSearchParams(window.location.search);
       if (sp.toString()) {
         const qi = $('[data-f-query]', fBar); if (qi && sp.get('q')) qi.value = sp.get('q');
-        [['size', 'size'], ['color', 'color'], ['brand', 'brand'], ['closure', 'closure'], ['material', 'material'], ['maxprice', 'maxprice'], ['sort', 'sort']].forEach(([p, a]) => setSel($(`[data-f-${a}]`, fBar), sp.get(p)));
+        if (presetSz && !sp.get('size')) setSel($('[data-f-size]', fBar), presetSz);
+        ['size', 'color', 'brand', 'closure', 'material', 'maxprice', 'sort'].forEach((k) => setSel($(`[data-f-${k}]`, fBar), sp.get(k)));
         const cc = $('[data-f-compared]', fBar); if (cc && sp.get('compared') === '1') cc.checked = true;
         if (advBan && sp.get('advisor') === '1') {
           advBan.classList.add('show');
@@ -203,7 +269,7 @@
           });
         }
         applyGridFilters();
-      }
+      } else if (presetSz) setSel($('[data-f-size]', fBar), presetSz);
     } catch (_) {}
   }
 
@@ -215,7 +281,7 @@
     material: String(x.material || 'unknown').toLowerCase(), sizes: x.sizes || '', img: x.img || ''
   });
 
-  const getTape = () => { try { const a = JSON.parse(sessionStorage.getItem(TAPE_KEY) || '[]'); return Array.isArray(a) ? a.slice(0, 3).map(normItem) : []; } catch (_) { return []; } };
+  const getTape = () => { const a = jp(sessionStorage.getItem(TAPE_KEY), []); return Array.isArray(a) ? a.slice(0, 3).map(normItem) : []; };
   const setTape = (a) => { try { sessionStorage.setItem(TAPE_KEY, JSON.stringify(a.slice(0, 3))); } catch (_) {} };
   const cBar = $('#compare-bar'), cChips = $('#compare-chips'), oBtn = $('#btn-open-tape'), tBack = $('#tape-backdrop'), tGrid = $('#tape-grid'), tVerd = $('#tape-verdict');
   const dropSlug = (sl) => { setTape(getTape().filter((x) => x.slug !== sl)); syncTape(); renderTapeModal(); };
@@ -227,7 +293,7 @@
     if (!items.length) { cBar.classList.remove('open'); tBack?.classList.remove('open'); return; }
     cBar.classList.add('open'); cChips.textContent = '';
     items.forEach((it) => {
-      const ch = mk('span', 'compare-chip'), rm = mk('button', '', '×'); rm.type = 'button'; rm.setAttribute('aria-label', 'Remove ' + it.title);
+      const ch = mk('span', 'compare-chip'), rm = mk('button', '', '×'); rm.type = 'button'; sa(rm, 'aria-label', 'Remove ' + it.title);
       rm.addEventListener('click', () => dropSlug(it.slug));
       ch.append(mk('span', '', it.title.length > 26 ? it.title.slice(0, 25) + '…' : it.title), rm); cChips.appendChild(ch);
     });

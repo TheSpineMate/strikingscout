@@ -26,6 +26,13 @@ const COLOR_CONTEXT = {
   navy: 'Clean dark navy finish if you want a break from plain black.'
 };
 
+function hasOfferColorAndSizeInStock(offer, cKey, sz) {
+  if (!offer?.inStock || !offer.variantMatrix) return false;
+  return Object.entries(offer.variantMatrix).some(
+    ([ck, szMap]) => (ck === cKey || ck.split('-').includes(cKey)) && Boolean(szMap?.[sz])
+  );
+}
+
 export function buildCollections(catalogProducts, config) {
   const categories = config.categories || [];
   const minTotal = config.collectionMinTotal ?? 6;
@@ -37,7 +44,7 @@ export function buildCollections(catalogProducts, config) {
     const cid = cat.id;
     const cname = cat.name;
 
-    // 1. Weight-based collections tailored to each category
+    // 1. Weight-based collections tailored to each category (strictly in-stock oz weights!)
     const weightsForCat = cid === 'mma-gloves'
       ? ['4 oz', '7 oz']
       : cid === 'bag-gloves'
@@ -53,7 +60,8 @@ export function buildCollections(catalogProducts, config) {
         shortLabel: w,
         h1Base: `${w} ${cname}`,
         contextNote: WEIGHT_CONTEXT[w],
-        predicate: (p) => p.category === cid && p.allSizes.includes(w)
+        targetSize: w,
+        predicate: (p) => p.category === cid && (p.inStockSizes || []).includes(w)
       });
     }
 
@@ -172,11 +180,11 @@ export function buildCollections(catalogProducts, config) {
         shortLabel: capColor,
         h1Base: `${capColor} ${cname}`,
         contextNote: COLOR_CONTEXT[colorKey],
-        predicate: (p) => p.category === cid && p.filterColors.includes(colorKey)
+        predicate: (p) => p.category === cid && (p.filterColors || []).includes(colorKey)
       });
     }
 
-    // 7. High-intent 2-attribute long-tail combinations
+    // 7. High-intent 2-attribute long-tail combinations (verified in-stock on exact size / color+size!)
     if (cid === 'boxing-gloves' || cid === 'muay-thai-gloves' || cid === 'sparring-gloves') {
       for (const cKey of ['black', 'white', 'red']) {
         const capC = cKey.charAt(0).toUpperCase() + cKey.slice(1);
@@ -187,7 +195,9 @@ export function buildCollections(catalogProducts, config) {
           shortLabel: `${capC} 16 oz`,
           h1Base: `${capC} 16 oz ${cname}`,
           contextNote: `Live stock and real prices on ${cKey} 16 oz ${cname.toLowerCase()}, the #1 gym sparring setup.`,
-          predicate: (p) => p.category === cid && p.filterColors.includes(cKey) && p.allSizes.includes('16 oz')
+          targetSize: '16 oz',
+          targetColor: cKey,
+          predicate: (p) => p.category === cid && (p.offers || []).some((o) => hasOfferColorAndSizeInStock(o, cKey, '16 oz'))
         });
       }
 
@@ -198,7 +208,8 @@ export function buildCollections(catalogProducts, config) {
         shortLabel: '16 oz Leather',
         h1Base: `16 oz Genuine Leather ${cname}`,
         contextNote: `Real leather 16 oz ${cname.toLowerCase()} built to survive years of weekly sparring.`,
-        predicate: (p) => p.category === cid && p.material === 'leather' && p.allSizes.includes('16 oz')
+        targetSize: '16 oz',
+        predicate: (p) => p.category === cid && p.material === 'leather' && (p.inStockSizes || []).includes('16 oz')
       });
 
       specs.push({
@@ -208,7 +219,8 @@ export function buildCollections(catalogProducts, config) {
         shortLabel: '12 oz Leather',
         h1Base: `12 oz Genuine Leather ${cname}`,
         contextNote: `Compact 12 oz leather ${cname.toLowerCase()} for sharp pad rounds and heavy bag work.`,
-        predicate: (p) => p.category === cid && p.material === 'leather' && p.allSizes.includes('12 oz')
+        targetSize: '12 oz',
+        predicate: (p) => p.category === cid && p.material === 'leather' && (p.inStockSizes || []).includes('12 oz')
       });
 
       specs.push({
@@ -218,7 +230,8 @@ export function buildCollections(catalogProducts, config) {
         shortLabel: '16 oz Lace-Up',
         h1Base: `16 oz Lace-Up ${cname}`,
         contextNote: `Locked-in 16 oz lace-up ${cname.toLowerCase()} for hard sparring rounds.`,
-        predicate: (p) => p.category === cid && p.closure === 'lace-up' && p.allSizes.includes('16 oz')
+        targetSize: '16 oz',
+        predicate: (p) => p.category === cid && p.closure === 'lace-up' && (p.inStockSizes || []).includes('16 oz')
       });
 
       specs.push({
@@ -228,7 +241,8 @@ export function buildCollections(catalogProducts, config) {
         shortLabel: '16 oz Velcro',
         h1Base: `16 oz Velcro ${cname}`,
         contextNote: `Easy-on 16 oz Velcro ${cname.toLowerCase()} for partner drills and live sparring.`,
-        predicate: (p) => p.category === cid && p.closure === 'velcro' && p.allSizes.includes('16 oz')
+        targetSize: '16 oz',
+        predicate: (p) => p.category === cid && p.closure === 'velcro' && (p.inStockSizes || []).includes('16 oz')
       });
     }
   }
@@ -272,34 +286,61 @@ export function buildCollections(catalogProducts, config) {
   const evaluated = [];
   const brandMinTotal = config.brandMinTotal ?? 6;
   for (const spec of specs) {
-    const matching = catalogProducts.filter(spec.predicate);
+    const tSize = spec.targetSize || null;
+    let matching = catalogProducts.filter((p) => spec.predicate(p) && (!tSize || Boolean(p.sizeOffers?.[tSize])));
     if (matching.length === 0) continue;
 
-    const compared = matching.filter((p) => p.isCompared);
-    const inStock = matching.filter((p) => p.inStock);
     const storeIds = new Set();
     const merchantGroups = new Set();
-    for (const p of matching) {
-      for (const o of p.offers) {
-        if (o.inStock) {
+    let comparedCount = 0;
+    let minPriceUsd = 0;
+
+    if (tSize) {
+      for (const p of matching) {
+        for (const o of p.offers || []) {
+          if (!o.inStock || !(o.inStockSizes || []).includes(tSize)) continue;
+          if (spec.targetColor && !hasOfferColorAndSizeInStock(o, spec.targetColor, tSize)) continue;
           storeIds.add(o.storeId);
           merchantGroups.add(o.merchantGroup || o.storeId);
         }
       }
-    }
-    if (storeIds.size === 0) {
+      comparedCount = matching.filter((p) => (p.sizeOffers?.[tSize]?.inStockMerchantGroupCount || 0) >= 2).length;
+      minPriceUsd = Math.min(...matching.map((p) => p.sizeOffers[tSize].minPriceUsd));
+      matching = [...matching].sort((a, b) => {
+        const sa = a.sizeOffers[tSize];
+        const sb = b.sizeOffers[tSize];
+        const ca = Number((sa?.inStockMerchantGroupCount || 0) >= 2);
+        const cb = Number((sb?.inStockMerchantGroupCount || 0) >= 2);
+        return cb - ca
+          || (sb?.inStockStoreCount || 0) - (sa?.inStockStoreCount || 0)
+          || (sa?.minPriceUsd || 999999) - (sb?.minPriceUsd || 999999)
+          || a.title.localeCompare(b.title);
+      });
+    } else {
+      const compared = matching.filter((p) => p.isCompared);
+      const inStock = matching.filter((p) => p.inStock);
       for (const p of matching) {
-        for (const o of p.offers) storeIds.add(o.storeId);
+        for (const o of p.offers || []) {
+          if (o.inStock) {
+            storeIds.add(o.storeId);
+            merchantGroups.add(o.merchantGroup || o.storeId);
+          }
+        }
       }
+      if (storeIds.size === 0) {
+        for (const p of matching) {
+          for (const o of p.offers || []) storeIds.add(o.storeId);
+        }
+      }
+      const priceSource = inStock.length > 0 ? inStock : matching;
+      minPriceUsd = Math.min(...priceSource.map((p) => p.minPriceUsd));
+      comparedCount = compared.length;
     }
 
-    const priceSource = inStock.length > 0 ? inStock : matching;
-    const minPriceUsd = Math.min(...priceSource.map((p) => p.minPriceUsd));
     const totalCount = matching.length;
-    const comparedCount = compared.length;
     let isIndexable = totalCount >= minTotal && comparedCount >= minCompared && merchantGroups.size >= 2;
 
-    // Prevent Brand vs Category×Brand SEO cannibalization when >= 80% of the brand's catalog is in this single category
+    // Prevent Brand vs Category x Brand SEO cannibalization when >= 80% of the brand's catalog is in this single category
     if (isIndexable && spec.isBrandCat) {
       const bTotal = brandTotals.get(spec.brandSlug) || 0;
       if (bTotal >= brandMinTotal && totalCount / bTotal >= 0.8) {
@@ -314,6 +355,7 @@ export function buildCollections(catalogProducts, config) {
       shortLabel: spec.shortLabel,
       h1Base: spec.h1Base,
       contextNote: spec.contextNote,
+      targetSize: tSize,
       products: matching,
       totalCount,
       comparedCount,
