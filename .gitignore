@@ -1,6 +1,8 @@
 dist/
 .cache/
 node_modules/
+data/catalog.json
+data/merge-audit.json
 .DS_Store
 Thumbs.db
 *.log

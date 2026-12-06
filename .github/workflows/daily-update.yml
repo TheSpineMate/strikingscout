@@ -2,7 +2,7 @@ name: Daily Price Update & Deploy
 
 on:
   schedule:
-    # Two staggered off-hour UTC schedules so GitHub Actions never drops top-of-hour crons (§ 13)
+    # Two staggered off-hour UTC schedules + external Cloudflare Worker dispatch (§ 13)
     - cron: '17 4 * * *'
     - cron: '17 16 * * *'
   workflow_dispatch:
@@ -22,6 +22,9 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    outputs:
+      mode: ${{ steps.mode.outputs.mode }}
+      date: ${{ steps.summary.outputs.date }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -31,34 +34,78 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Restore cached catalog on push
+        if: github.event_name == 'push'
+        id: restore-catalog
+        uses: actions/cache/restore@v4
+        with:
+          path: data/catalog.json
+          key: catalog-v2-${{ github.sha }}
+          restore-keys: |
+            catalog-v2-
+
+      - name: Determine pipeline mode (build vs fetch)
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            if node --input-type=module -e "import fs from 'node:fs'; const c=JSON.parse(fs.readFileSync('data/catalog.json','utf8')); process.exit((c&&Array.isArray(c.products)&&c.products.length>0)?0:1)" 2>/dev/null; then
+              echo "mode=build" >> "$GITHUB_OUTPUT"
+              echo "::notice::Push event with cached catalog-v2 hit -> fast build mode (0 store requests)."
+            else
+              echo "mode=fetch" >> "$GITHUB_OUTPUT"
+              echo "::notice::Push event without cached catalog-v2 -> initial fetch mode."
+            fi
+          else
+            echo "mode=fetch" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Restore 72h store backup cache
-        uses: actions/cache@v4
+        if: steps.mode.outputs.mode == 'fetch'
+        uses: actions/cache/restore@v4
         with:
           path: .cache/stores
-          key: stores-cache-v1-${{ github.run_id }}
+          key: stores-cache-v1-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
             stores-cache-v1-
 
       - name: Fetch live store prices & ECB rates
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        if: steps.mode.outputs.mode == 'fetch'
         run: node scripts/fetch-prices.mjs
 
-      - name: Fetch initial prices if catalog is empty on push
-        if: github.event_name == 'push'
-        run: |
-          node --input-type=module -e "import fs from 'node:fs'; const c=JSON.parse(fs.readFileSync('data/catalog.json','utf8')); process.exit((c.products&&c.products.length>0)?0:1)" || node scripts/fetch-prices.mjs
+      - name: Save 72h store backup cache
+        if: steps.mode.outputs.mode == 'fetch'
+        uses: actions/cache/save@v4
+        with:
+          path: .cache/stores
+          key: stores-cache-v1-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Build static site
         run: node scripts/build.mjs
 
       - name: Write collection summary
+        id: summary
         run: node scripts/health-summary.mjs --summary
+
+      - name: Save healthy catalog to Actions cache
+        if: >-
+          steps.mode.outputs.mode == 'fetch' &&
+          fromJSON(steps.summary.outputs.problems || '99') < 4 &&
+          steps.summary.outputs.zero_without_copy == '' &&
+          fromJSON(steps.summary.outputs.products || '0') >= 1000
+        uses: actions/cache/save@v4
+        with:
+          path: data/catalog.json
+          key: catalog-v2-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Commit updated data & history
         run: |
           git config user.name "StrikingScout Bot"
           git config user.email "bot@strikingscout.com"
-          git add data/rates.json data/catalog.json data/price-history.json data/store-status.json data/store-overlap-report.json data/merge-audit.json data/lastmod.json
+          if [ "${{ steps.mode.outputs.mode }}" = "fetch" ]; then
+            git add data/rates.json data/price-history.json data/store-status.json data/store-overlap-report.json data/lastmod.json
+          else
+            git add data/lastmod.json
+          fi
           if ! git diff --cached --quiet; then
             git commit -m "chore(data): automated price refresh $(date -u +'%Y-%m-%d %H:%M UTC') [skip ci]"
             git pull --rebase -X theirs origin main
@@ -110,7 +157,7 @@ jobs:
         run: node scripts/indexnow.mjs
 
   check:
-    needs: deploy
+    needs: [update, deploy]
     if: always()
     runs-on: ubuntu-latest
     steps:
@@ -124,5 +171,13 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Run non-blocking daily health & currency/freshness check
-        run: node scripts/health-summary.mjs --check --verify-live "${{ needs.deploy.outputs.page_url || 'https://strikingscout.com' }}"
+      - name: Restore cached catalog for live variant spot-check
+        uses: actions/cache/restore@v4
+        with:
+          path: data/catalog.json
+          key: catalog-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            catalog-v2-
+
+      - name: Run non-blocking daily health & live multi-currency check
+        run: node scripts/health-summary.mjs --check --mode "${{ needs.update.outputs.mode || 'fetch' }}" --expected-date "${{ needs.update.outputs.date }}" --verify-live "https://strikingscout.com"

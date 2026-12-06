@@ -480,6 +480,15 @@ function renderLayout({
 
   const robotsMeta = isIndexable ? '' : '\n  <meta name="robots" content="noindex,follow">';
   const canonicalLink = isIndexable ? `\n  <link rel="canonical" href="${escapeHtml(canonicalUrl)}">` : '';
+  const impactClean = String(config.impactVerification || '').trim();
+  const impactMeta = cleanPath === '/' && impactClean
+    ? `\n  <meta name="impact-site-verification" value="${escapeHtml(impactClean)}">`
+    : '';
+  const cfTokenClean = String(config.cfAnalyticsToken || '').trim();
+  const hasValidCfToken = Boolean(cfTokenClean && /^[0-9a-f]+$/i.test(cfTokenClean));
+  const cfAnalyticsScript = hasValidCfToken
+    ? `\n  <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${cfTokenClean}"}'></script><!-- End Cloudflare Web Analytics -->`
+    : '';
   const ogUrlMeta = isIndexable ? `\n  <meta property="og:url" content="${escapeHtml(canonicalUrl)}">` : '';
   const resolvedOgImage = ogImage || `${config.siteUrl.replace(/\/+$/, '')}/logo.png`;
   const fontsUrl = 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap';
@@ -511,7 +520,7 @@ function renderLayout({
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${escapeHtml(title)}</title>
-  <meta name="description" content="${escapeHtml(description)}">${robotsMeta}${canonicalLink}
+  <meta name="description" content="${escapeHtml(description)}">${robotsMeta}${canonicalLink}${impactMeta}
   <meta property="og:site_name" content="${escapeHtml(config.siteName)}">
   <meta property="og:title" content="${escapeHtml(title)}">
   <meta property="og:description" content="${escapeHtml(description)}">
@@ -609,7 +618,7 @@ function renderLayout({
       </div>
     </div>
   </footer>
-  <script src="/assets/app.js" defer></script>
+  <script src="/assets/app.js" defer></script>${cfAnalyticsScript}
 </body>
 </html>
 `;
@@ -620,14 +629,17 @@ export function buildSite(options = {}) {
   const dataDir = options.dataDir || path.join(rootDir, 'data');
   const outDir = options.outDir || path.join(rootDir, 'dist');
   const cacheDir = options.cacheDir || path.join(rootDir, '.cache');
-  const todayDateStr = options.todayDateStr || getTodayUtcDateStr();
 
-  const config = readJsonUtf8(path.join(rootDir, 'site.config.json'));
+  const config = {
+    ...readJsonUtf8(path.join(rootDir, 'site.config.json')),
+    ...(options.configOverrides || {})
+  };
+  const catalog = readJsonUtf8(path.join(dataDir, 'catalog.json'), { generatedAt: null, stats: {}, products: [] });
+  const todayDateStr = options.todayDateStr || (catalog?.generatedAt ? String(catalog.generatedAt).slice(0, 10) : getTodayUtcDateStr());
   const stores = readJsonUtf8(path.join(dataDir, 'stores.json'), []);
   const affiliatesList = readJsonUtf8(path.join(dataDir, 'affiliates.json'), []);
   const affiliatesMap = indexAffiliates(affiliatesList);
   const ratesData = readJsonUtf8(path.join(dataDir, 'rates.json'), { base: 'EUR', date: todayDateStr, rates: { EUR: 1, USD: 1.058, GBP: 0.832, CAD: 1.482, AUD: 1.628, THB: 36.45 } });
-  const catalog = readJsonUtf8(path.join(dataDir, 'catalog.json'), { generatedAt: null, stats: {}, products: [] });
   const historyData = readJsonUtf8(path.join(dataDir, 'price-history.json'), { floorDate: config.historyFloorDate, products: {} });
   const storeStatusData = readJsonUtf8(path.join(dataDir, 'store-status.json'), { updatedAt: null, stores: {} });
   const prevLastmod = readJsonUtf8(path.join(dataDir, 'lastmod.json'), {});
@@ -865,7 +877,9 @@ export function buildSite(options = {}) {
       '@context': 'https://schema.org',
       '@type': 'Organization',
       name: config.siteName,
+      description: config.tagline,
       url: `${config.siteUrl}/`,
+      ...(config.contactEmail ? { email: config.contactEmail } : {}),
       logo: {
         '@type': 'ImageObject',
         url: `${config.siteUrl}/logo.png`,
@@ -1739,6 +1753,7 @@ export function buildSite(options = {}) {
   // =========================================================================
   // 9. About & How We Make Money `/about/`
   // =========================================================================
+  const contactEmail = String(config.contactEmail || 'sunspineia@gmail.com').trim();
   const aboutCrumbs = [
     { name: 'Home', path: '/' },
     { name: 'About', path: '/about/' }
@@ -1750,18 +1765,28 @@ export function buildSite(options = {}) {
         <h1 style="margin-top:0">About ${escapeHtml(config.siteName)}</h1>
         <p class="guide-lead">${escapeHtml(config.siteName)} compares real prices on boxing, Muay Thai, sparring, heavy bag, and MMA gloves. Launched in ${escapeHtml(config.launchMonthYear)}, we check ${totalStoresCount} fight shops and official brand stores across the US, Canada, the UK, Europe, Thailand, and Australia.</p>
 
+        <h2 id="who-we-are">Who We Are</h2>
+        <p>${escapeHtml(config.siteName)} is an independent combat sports price comparison tool built for boxers, Nak Muay, and MMA practitioners. Instead of generic top-10 listicles with outdated MSRP numbers, we track live variant-level stock and real checkout prices by exact ounce weight (<code>4 oz</code> to <code>24 oz</code>) and colorway.</p>
+
         <h2>How We Check Prices</h2>
         <ul>
-          <li><strong>Twice a Day, Straight From Each Shop:</strong> We pull live stock and prices directly from each shop's catalog twice daily. No fake list prices and zero guesswork.</li>
+          <li><strong>Twice a Day, Straight From Each Shop:</strong> We pull live stock and variant prices directly from each shop's catalog twice daily. No fake list prices and zero guesswork.</li>
+          <li><strong>Exact Variant Links:</strong> Every "View deal" button links directly to the verified colorway and ounce weight in stock at that price.</li>
           <li><strong>Real Checkout Currencies:</strong> Every shop is checked in its native checkout currency (USD, GBP, EUR, CAD, AUD, or THB) so regional redirects never mess up a price.</li>
           <li><strong>Same-Color Rule:</strong> When a badge says "Up to X% cheaper", both shops have the exact same color in stock right now. We never compare a clearance colorway against classic black.</li>
-          <li><strong>No Thin Search Pages:</strong> Single-shop products stay browsable on the site, and we mark them <code>noindex</code> until at least two shops have them in stock.</li>
+          <li><strong>No Thin Search Pages:</strong> Single-shop products stay browsable on the site, and we mark them <code>noindex</code> until at least two independent merchants have them in stock.</li>
         </ul>
 
         <h2 id="how-we-make-money">How We Make Money</h2>
         <p>${escapeHtml(config.siteName)} is free to use. There are no banner ads, pop-ups, or paid spots.</p>
         <p>When you click a <strong>"View deal"</strong> link and buy from a partner shop, we may earn a small referral commission (usually 5% to 12%) at <strong>zero extra cost to you</strong>. Plenty of shops on ${escapeHtml(config.siteName)} don't pay us anything, and we list them anyway whenever they have real stock.</p>
         <p><strong>Ranking Rule:</strong> Every price table is sorted strictly from lowest in-stock price to highest. Commissions never bump a shop higher.</p>
+
+        <h2 id="corrections">Corrections &amp; 24-Hour Accuracy Guarantee</h2>
+        <p>Spot a mismatched ounce weight, colorway, or store link? Email us at <a href="mailto:${escapeHtml(contactEmail)}" style="color:var(--emerald);font-weight:800;text-decoration:underline">${escapeHtml(contactEmail)}</a> and we verify and fix confirmed catalog or pricing issues within <strong>24 hours</strong>.</p>
+
+        <h2 id="contact">Contact</h2>
+        <p>For store additions, affiliate partnerships, press questions, or catalog corrections, reach our team directly at <a href="mailto:${escapeHtml(contactEmail)}" style="color:var(--emerald);font-weight:800;text-decoration:underline">${escapeHtml(contactEmail)}</a>.</p>
       </article>
     </div>`;
 
@@ -1775,11 +1800,12 @@ export function buildSite(options = {}) {
     todayDateStr,
     jsonLdBlocks: [renderBreadcrumbJsonLd(config.siteUrl, aboutCrumbs)],
     bodyHtml: aboutBody
-  }), true, `about-v3-${totalStoresCount}`);
+  }), true, `about-v4-${totalStoresCount}`);
 
   // =========================================================================
   // 10. Privacy Policy `/privacy/`
   // =========================================================================
+  const hasCfAnalytics = Boolean(config.cfAnalyticsToken && /^[0-9a-f]+$/i.test(String(config.cfAnalyticsToken).trim()));
   const privacyCrumbs = [
     { name: 'Home', path: '/' },
     { name: 'Privacy Policy', path: '/privacy/' }
@@ -1789,18 +1815,25 @@ export function buildSite(options = {}) {
       ${renderBreadcrumbsHtml(privacyCrumbs)}
       <article class="prose-card" style="margin-top:0.75rem">
         <h1 style="margin-top:0">Privacy Policy</h1>
-        <p class="guide-lead">${escapeHtml(config.siteName)} runs without tracking cookies, ad pixels, or analytics scripts.</p>
+        <p class="guide-lead">${hasCfAnalytics
+          ? `${escapeHtml(config.siteName)} runs without tracking cookies, ad pixels, or cross-site profiling.`
+          : `${escapeHtml(config.siteName)} runs without tracking cookies, ad pixels, or analytics scripts.`}</p>
 
-        <h2>Zero Cookies &amp; Zero Tracking</h2>
+        <h2>Zero Cookies &amp; Minimal Data</h2>
         <ul>
           <li><strong>No Cookies Set by ${escapeHtml(config.siteName)}:</strong> Browsing, searching, filtering, or comparing gloves on ${escapeHtml(config.siteName)} sets zero tracking or session cookies.</li>
-          <li><strong>No Analytics Scripts:</strong> We don't load Google Analytics, Meta pixels, heatmaps, or ad networks.</li>
-          <li><strong>Saved Only on Your Device:</strong> Your currency pick (<code>strikingscout_currency</code> in <code>localStorage</code>) and your Head-to-Head comparison list (<code>strikingscout_tape</code> in <code>sessionStorage</code>) stay in your own browser and are never sent to a server.</li>
+          ${hasCfAnalytics
+            ? '<li><strong>Cookie-Free Aggregate Traffic Counts:</strong> We use Cloudflare Web Analytics to count aggregate page views and load speed. It sets zero cookies, performs zero cross-site tracking or fingerprinting, and collects no personal profiles.</li>'
+            : '<li><strong>No Analytics Scripts:</strong> We do not load Google Analytics, Meta pixels, heatmaps, or ad networks.</li>'}
+          <li><strong>Saved Only on Your Device:</strong> Your currency pick (<code>strikingscout_currency</code> in <code>localStorage</code>) and your comparison or weight selections (<code>strikingscout_tape</code> and <code>strikingscout_pref_size</code> in <code>sessionStorage</code>) stay in your own browser and are never sent to a server.</li>
           <li><strong>Hosting &amp; Product Photos:</strong> Pages are hosted on GitHub Pages, and glove photos load from each shop's Shopify CDN using standard web requests.</li>
         </ul>
 
         <h2>When You Click Out to a Shop</h2>
         <p>Clicking "View deal" takes you to that retailer's website under their own privacy and cookie policy. If the link carries an affiliate tag, the shop or its network may set a referral cookie on their domain to credit ${escapeHtml(config.siteName)} if you buy.</p>
+
+        <h2 id="contact">Privacy Questions</h2>
+        <p>Questions about this policy? Email <a href="mailto:${escapeHtml(contactEmail)}" style="color:var(--emerald);font-weight:800;text-decoration:underline">${escapeHtml(contactEmail)}</a>.</p>
       </article>
     </div>`;
 
@@ -1809,12 +1842,14 @@ export function buildSite(options = {}) {
     ratesData,
     urlPath: '/privacy/',
     title: `Privacy Policy (Zero Cookies) | ${config.siteName}`,
-    description: `${config.siteName} sets zero tracking cookies, runs no third-party analytics scripts, and stores your currency choice solely in browser localStorage.`,
+    description: hasCfAnalytics
+      ? `${config.siteName} sets zero tracking cookies, uses cookie-free Cloudflare Web Analytics for aggregate page views only, and stores your currency choice locally.`
+      : `${config.siteName} sets zero tracking cookies, runs no third-party analytics scripts, and stores your currency choice solely in browser localStorage.`,
     isIndexable: true,
     todayDateStr,
     jsonLdBlocks: [renderBreadcrumbJsonLd(config.siteUrl, privacyCrumbs)],
     bodyHtml: privacyBody
-  }), true, 'privacy-v2');
+  }), true, 'privacy-v3');
 
   // =========================================================================
   // 11. Custom 404 Page `/404.html`

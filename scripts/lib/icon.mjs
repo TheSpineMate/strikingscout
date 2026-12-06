@@ -1,3 +1,5 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import zlib from 'node:zlib';
 import { writeBinary } from './fs-utf8.mjs';
 
@@ -134,6 +136,32 @@ export function renderLogoRgba(size) {
   return rgba;
 }
 
+/**
+ * Renders a 100% opaque (`alpha = 255` everywhere) square avatar composited over `#0B1120`
+ * for affiliate network profiles (Impact, Awin, Superfiliate, Shopify Collabs).
+ */
+export function renderOpaqueAvatarRgba(size) {
+  const rgba = Buffer.alloc(size * size * 4);
+  const aaWidth = 2.2 / size;
+  const bgR = 11;
+  const bgG = 17;
+  const bgB = 32;
+  for (let y = 0; y < size; y++) {
+    const v = ((y + 0.5) / size) * 2 - 1;
+    for (let x = 0; x < size; x++) {
+      const u = ((x + 0.5) / size) * 2 - 1;
+      const [r, g, b, a] = sampleLogoPixel(u, v, aaWidth);
+      const mix = a / 255;
+      const idx = (y * size + x) * 4;
+      rgba[idx] = Math.round(bgR * (1 - mix) + r * mix);
+      rgba[idx + 1] = Math.round(bgG * (1 - mix) + g * mix);
+      rgba[idx + 2] = Math.round(bgB * (1 - mix) + b * mix);
+      rgba[idx + 3] = 255;
+    }
+  }
+  return rgba;
+}
+
 export function encodePngRgba(width, height, rgbaBuf) {
   const signature = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]);
   const ihdr = Buffer.alloc(13);
@@ -218,14 +246,24 @@ export function encodeFaviconIco32(rgba32) {
 }
 
 /**
- * Generates `logo.png` (512x512) and `favicon.ico` (32x32) into `outDir`.
+ * Generates `logo.png` (512x512), `avatar-512.png` (512x512 opaque), and `favicon.ico` (32x32) into `outDir`.
  */
 export function generateBrandIcons(outDir) {
   const rgba512 = renderLogoRgba(512);
   const logoPng = encodePngRgba(512, 512, rgba512);
-  writeBinary(`${outDir}/logo.png`, logoPng);
+  writeBinary(path.join(outDir, 'logo.png'), logoPng);
+
+  const avatarRgba512 = renderOpaqueAvatarRgba(512);
+  const avatarPng = encodePngRgba(512, 512, avatarRgba512);
+  writeBinary(path.join(outDir, 'avatar-512.png'), avatarPng);
+
+  const siteRootCandidate = path.resolve(outDir, '..');
+  const parentProjectDir = path.resolve(siteRootCandidate, '..');
+  if (fs.existsSync(path.join(siteRootCandidate, 'site.config.json')) && fs.existsSync(parentProjectDir)) {
+    writeBinary(path.join(parentProjectDir, 'strikingscout-avatar-512.png'), avatarPng);
+  }
 
   const rgba32 = renderLogoRgba(32);
   const faviconIco = encodeFaviconIco32(rgba32);
-  writeBinary(`${outDir}/favicon.ico`, faviconIco);
+  writeBinary(path.join(outDir, 'favicon.ico'), faviconIco);
 }

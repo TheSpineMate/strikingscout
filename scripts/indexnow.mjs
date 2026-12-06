@@ -34,11 +34,11 @@ async function main() {
   }
 
   if (!config.indexNowKey) {
-    console.log('[IndexNow] No indexNowKey configured — skipping.');
+    console.log('[IndexNow] No indexNowKey configured - skipping.');
     return;
   }
   if (urls.length === 0) {
-    console.log(`[IndexNow] 0 ${submitAll ? 'sitemap' : 'changed'} indexable URLs found — nothing to submit.`);
+    console.log(`[IndexNow] 0 ${submitAll ? 'sitemap' : 'changed'} indexable URLs found - nothing to submit.`);
     return;
   }
 
