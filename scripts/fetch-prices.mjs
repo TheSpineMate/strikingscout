@@ -2,7 +2,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readJsonUtf8, writeJsonUtf8 } from './lib/fs-utf8.mjs';
 import { updateEcbRates } from './lib/rates.mjs';
-import { downloadStoreCatalog, runWithConcurrency, MAX_CONCURRENT_STORES } from './lib/download.mjs';
+import { downloadStoreCatalog, runWithConcurrency, MAX_CONCURRENT_STORES, compileSkipMatcher } from './lib/download.mjs';
 import { normalizeCatalog } from './lib/normalize.mjs';
 import { updatePriceHistory, getTodayUtcDateStr } from './lib/history.mjs';
 
@@ -31,9 +31,9 @@ async function main() {
       const cacheFile = path.join(CACHE_STORES_DIR, `${store.id}.json`);
       const cached = readJsonUtf8(cacheFile, null);
       const expectedCur = String(store.currency).toUpperCase();
-      const skipSet = new Set((store.skipHandles || []).map((h) => String(h).toLowerCase()));
+      const isSkippedHandle = compileSkipMatcher(store.skipHandles);
       if (cached && String(cached.currency || '').toUpperCase() === expectedCur && Array.isArray(cached.products)) {
-        const products = cached.products.filter((p) => !skipSet.has(String(p?.handle || '').toLowerCase()));
+        const products = cached.products.filter((p) => !isSkippedHandle(p?.handle));
         return {
           ok: true,
           status: 'ok',
@@ -70,7 +70,7 @@ async function main() {
     if (ratesResult.updated) {
       console.log(`[Rates] Updated ECB rates (${ratesResult.data.date}).`);
     } else {
-      console.warn(`[Rates] Kept existing rates.json (${ratesResult.data.date}) — reason: ${ratesResult.error}`);
+      console.warn(`[Rates] Kept existing rates.json (${ratesResult.data.date}) - reason: ${ratesResult.error}`);
     }
     ratesData = ratesResult.data;
 
@@ -83,7 +83,7 @@ async function main() {
         const badge = res.status === 'ok'
           ? `OK (${res.products.length} raw, ${res.pagesFetched}p)`
           : res.status === 'cached'
-            ? `BACKUP-72H (${res.products.length} raw — ${res.error})`
+            ? `BACKUP-72H (${res.products.length} raw - ${res.error})`
             : `FAILED (${res.error})`;
         console.log(`  [${store.id}] ${store.domain} (${store.currency}) -> ${badge}`);
         return res;
@@ -137,6 +137,7 @@ async function main() {
     const gCounts = storeGloveCounts.get(store.id) || { gloveProductCount: 0, inStockGloveCount: 0 };
     const ov = overlapByStore.get(store.id) || { participatesInComparisons: 0, bestPriceCount: 0 };
 
+    const keepNewer = (a, b) => (a && b ? (a >= b ? a : b) : a || b || null);
     updatedStoresStatus[store.id] = {
       id: store.id,
       name: store.name,
@@ -146,8 +147,8 @@ async function main() {
       type: store.type,
       status: r?.status || 'failed',
       usingBackup: Boolean(r?.usingBackup),
-      lastSuccessAt: r?.lastSuccessAt || prev.lastSuccessAt || null,
-      fetchedAt: r?.fetchedAt || new Date().toISOString(),
+      lastSuccessAt: fromCacheOnly ? keepNewer(prev.lastSuccessAt, r?.lastSuccessAt) : (r?.lastSuccessAt || prev.lastSuccessAt || null),
+      fetchedAt: fromCacheOnly ? keepNewer(prev.fetchedAt, r?.fetchedAt) : (r?.fetchedAt || new Date().toISOString()),
       pagesFetched: r?.pagesFetched || 0,
       rawProductCount: r?.products?.length || 0,
       gloveProductCount: gCounts.gloveProductCount,
@@ -159,21 +160,23 @@ async function main() {
   }
 
   writeJsonUtf8(path.join(DATA_DIR, 'store-status.json'), {
-    updatedAt: new Date().toISOString(),
+    updatedAt: fromCacheOnly && existingStatus?.updatedAt ? existingStatus.updatedAt : new Date().toISOString(),
     stores: updatedStoresStatus
   });
 
-  // 5. Update price-history.json (enforcing historyFloorDate & 120-day cleanup)
-  const historyPath = path.join(DATA_DIR, 'price-history.json');
-  const existingHistory = readJsonUtf8(historyPath, { floorDate: config.historyFloorDate, products: {} });
-  const updatedHistory = updatePriceHistory({
-    historyData: existingHistory,
-    catalogProducts: catalog.products,
-    floorDate: config.historyFloorDate,
-    maxInactiveDays: config.historyMaxInactiveDays || 120,
-    todayDateStr: getTodayUtcDateStr()
-  });
-  writeJsonUtf8(historyPath, updatedHistory);
+  // 5. Update price-history.json ONLY on real live fetches (never overwrite GitHub history during offline --from-cache rebuilds)
+  if (!fromCacheOnly) {
+    const historyPath = path.join(DATA_DIR, 'price-history.json');
+    const existingHistory = readJsonUtf8(historyPath, { floorDate: config.historyFloorDate, products: {} });
+    const updatedHistory = updatePriceHistory({
+      historyData: existingHistory,
+      catalogProducts: catalog.products,
+      floorDate: config.historyFloorDate,
+      maxInactiveDays: config.historyMaxInactiveDays || 120,
+      todayDateStr: getTodayUtcDateStr()
+    });
+    writeJsonUtf8(historyPath, updatedHistory);
+  }
 
   // 6. Print Golden Rule #4 Overlap Report Summary
   const okCount = fetchResults.filter((r) => r.status === 'ok').length;
@@ -186,7 +189,7 @@ async function main() {
   console.log(`Stores: ${okCount} OK | ${cachedCount} 72h-Backup | ${failedCount} Failed (of ${enabledStores.length} enabled)`);
   console.log(`Catalog: ${catalog.stats.totalProducts} glove models | ${catalog.stats.comparedProducts} truly compared (2+ stores in stock) | ${catalog.stats.totalOffers} total store offers`);
   console.log('------------------------------------------------------------------------');
-  console.log('Golden Rule #4 — Multi-Store Overlap per Store:');
+  console.log('Golden Rule #4 - Multi-Store Overlap per Store:');
   console.log('Store ID             | Cur | InStock | Compared (2+) | Unique Pair | Best Price');
   console.log('---------------------+-----+---------+---------------+-------------+-----------');
   for (const row of overlapReport.stores) {

@@ -38,7 +38,7 @@ export function stripHtmlToText(html, maxLen = 1500) {
     .replace(/&lt;/gi, '<')
     .replace(/&gt;/gi, '>')
     .replace(/&ndash;|&#8211;/gi, '-')
-    .replace(/&mdash;|&#8212;/gi, '—')
+    .replace(/&mdash;|&#8212;/gi, '-')
     .replace(/&#(\d+);/g, (_, code) => {
       const n = Number(code);
       return Number.isFinite(n) && n > 31 && n < 65535 ? String.fromCharCode(n) : ' ';
@@ -77,6 +77,49 @@ export function extractCartCurrencyFromCookies(setCookieHeaders) {
     }
   }
   return detected;
+}
+
+/**
+ * Cleans residual inline HTML tags (such as `<br>`) and entities from product titles.
+ */
+export function cleanInlineTitle(title) {
+  return String(title || '')
+    .replace(/<br\s*\/?>/gi, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;/gi, ' ')
+    .replace(/&amp;/gi, '&')
+    .replace(/&quot;/gi, '"')
+    .replace(/&#39;|&apos;/gi, "'")
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/**
+ * Compiles `store.skipHandles` supporting both exact lowercase handles and RegExp patterns
+ * (`^...`, `...$`, or `re:...`, evaluated case-insensitively).
+ */
+export function compileSkipMatcher(skipHandles) {
+  const exact = new Set();
+  const regexes = [];
+  if (Array.isArray(skipHandles)) {
+    for (const raw of skipHandles) {
+      const pat = String(raw || '').trim();
+      if (!pat) continue;
+      if (pat.toLowerCase().startsWith('re:')) {
+        regexes.push(new RegExp(pat.slice(3), 'i'));
+      } else if (pat.startsWith('^') || pat.endsWith('$')) {
+        regexes.push(new RegExp(pat, 'i'));
+      } else {
+        exact.add(pat.toLowerCase());
+      }
+    }
+  }
+  return (handle) => {
+    const h = String(handle || '').trim();
+    if (!h) return false;
+    if (exact.has(h.toLowerCase())) return true;
+    return regexes.some((re) => re.test(h));
+  };
 }
 
 /**
@@ -169,7 +212,7 @@ export function slimShopifyProduct(raw) {
 
   return {
     id: raw.id,
-    title: String(raw.title || '').trim(),
+    title: cleanInlineTitle(raw.title),
     handle: String(raw.handle || '').trim(),
     vendor: String(raw.vendor || '').trim(),
     product_type: String(raw.product_type || '').trim(),
@@ -277,11 +320,7 @@ export async function downloadStoreCatalog(store, options = {}) {
   } = options;
 
   const expectedCurrency = String(store.currency).toUpperCase();
-  const skipSet = new Set(
-    Array.isArray(store.skipHandles)
-      ? store.skipHandles.map((h) => String(h).trim().toLowerCase()).filter(Boolean)
-      : []
-  );
+  const isSkippedHandle = compileSkipMatcher(store.skipHandles);
   const cacheFile = cacheDir ? path.join(cacheDir, `${store.id}.json`) : null;
 
   try {
@@ -329,8 +368,8 @@ export async function downloadStoreCatalog(store, options = {}) {
         if (pid != null && seenIds.has(pid)) continue;
         if (pid != null) seenIds.add(pid);
 
-        const handleLower = String(rawProd?.handle || '').trim().toLowerCase();
-        if (handleLower && skipSet.has(handleLower)) continue;
+        const rawHandle = String(rawProd?.handle || '').trim();
+        if (rawHandle && isSkippedHandle(rawHandle)) continue;
 
         const slim = slimShopifyProduct(rawProd);
         if (slim && slim.handle && slim.title) {
@@ -389,7 +428,7 @@ export async function downloadStoreCatalog(store, options = {}) {
         const ageMs = nowMs - Date.parse(cached.fetchedAt);
         if (Number.isFinite(ageMs) && ageMs >= 0 && ageMs <= backupMaxAgeMs) {
           const filteredCached = cached.products.filter(
-            (p) => !skipSet.has(String(p?.handle || '').toLowerCase())
+            (p) => !isSkippedHandle(p?.handle)
           );
           return {
             ok: true,

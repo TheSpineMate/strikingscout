@@ -1,5 +1,6 @@
 import { convertCurrency, roundUsd } from './rates.mjs';
-import { buildStoreProductUrl, indexAffiliates } from './affiliates.mjs';
+import { buildStoreVariantUrl } from './affiliates.mjs';
+import { cleanInlineTitle, compileSkipMatcher } from './download.mjs';
 
 export const CATEGORY_FLOORS_USD = {
   'boxing-gloves': 28,
@@ -198,9 +199,12 @@ function escapeRegex(str) {
  * Strict Exclusion Check on title, handle, and product_type (multilingual EN, NL, IT, DE, ES, FR, PT).
  */
 export function checkGloveExclusion(raw) {
-  const titleNorm = foldAccents(raw.title || '').toLowerCase();
-  const handleNorm = foldAccents(raw.handle || '').toLowerCase().replace(/-/g, ' ');
+  const cleanTitle = cleanInlineTitle(raw.title);
+  const titleNorm = foldAccents(cleanTitle).toLowerCase();
+  const rawHandleLower = String(raw.handle || '').trim().toLowerCase();
+  const handleNorm = foldAccents(rawHandleLower).replace(/-/g, ' ');
   const typeNorm = foldAccents(raw.product_type || '').toLowerCase().replace(/^product-type_/, '');
+  const vendorNorm = foldAccents(raw.vendor || '').toLowerCase();
   const combined = `${titleNorm} | ${handleNorm} | ${typeNorm}`;
   const titleAndType = `${titleNorm} | ${typeNorm}`;
 
@@ -234,7 +238,7 @@ export function checkGloveExclusion(raw) {
 
   // 4. Apparel, base layers, BJJ Gis, Shorts, Rashguards, Footwear
   if (
-    /\b(t\s*shirts?|tshirts?|tees?|tank\s*tops?|singlets?|base\s*layers?|rash\s*vests?|compression\s*tops?|compression\s*shirts?|track\s*tops?|vests?|hoodies?|hoody|sweatshirts?|sweaters?|jackets?|windbreakers?|tracksuits?|tut[ae]|magli[ae]|joggers?|sweatpants?|pants|trousers|broek(?:en)?|hosen?|pantaloncini|shorts?|trunks?|rashguards?|rash\s*guards?|spats|leggings|tights|sports?\s*bra|crop\s*tops?|robes?|gi|kimonos?|belts?|hats?|caps?|beanies?|snapbacks?|headbands?|socks?|shoes?|boots?|slides|sandals|flip\s*flops?|towels?)\b/.test(combined)
+    /\b(t\s*shirts?|tshirts?|tees?|tank\s*tops?|singlets?|base\s*layers?|rash\s*vests?|compression\s*tops?|compression\s*shirts?|track\s*tops?|vests?|gilets?|hoodies?|hoody|sweatshirts?|sweaters?|jackets?|windbreakers?|tracksuits?|tut[ae]|magli[ae]|joggers?|sweatpants?|pants|trousers|broek(?:en)?|hosen?|pantaloncini|shorts?|trunks?|rashguards?|rash\s*guards?|spats|leggings|tights|sports?\s*bra|crop\s*tops?|robes?|gi|kimonos?|belts?|hats?|caps?|beanies?|snapbacks?|headbands?|socks?|shoes?|boots?|boxschuhe?|boxstiefel|slides|sandals|flip\s*flops?|towels?)\b/.test(combined)
   ) {
     return { excluded: true, reason: 'apparel_or_footwear' };
   }
@@ -248,11 +252,15 @@ export function checkGloveExclusion(raw) {
     return { excluded: true, reason: 'bags_or_equipment' };
   }
 
-  // 6. Deodorizers, cleaners, keychains, mini gloves, converters, attachments, gift cards, medical/nitrile gloves
+  // 6. Deodorizers, cleaners, keychains, mini/jumbo gloves, wallets, clocks, converters, gift cards, medical/nitrile gloves
   if (
-    /\b(deodorizers?|deodorisers?|fresheners?|glove\s*dogs?|dryers?|sprays?|disinfectants?|sanitizers?|cleaners?|verzorging|verzorgingspakket(?:ten)?|pflegesets?|balms?|liniments?|thai\s*oil|namman|ointments?|keychains?|key\s*chains?|key\s*rings?|keyrings?|sleutelhangers?|portachiavi|schlusselanhanger|mini\s*gloves?|mini\s*boxing|miniatures?|autographs?|signed|jumbo\s*gloves?|giant\s*gloves?|displays?|ornaments?|souvenirs?|troph(?:y|ies)|pendants?|necklaces?|mugs?|bottles?|shakers?|stickers?|decals?|patches|posters?|banners?|flags?|gift\s*cards?|vouchers?|e\s*gifts?|converters?|lace\s*n\s*loop|attachments?|replacement\s*laces?|mystery\s*box|nitrile|latex|surgical|cutman)\b/.test(combined)
+    /\b(deodorizers?|deodorisers?|fresheners?|glove\s*dogs?|dryers?|sprays?|disinfectants?|sanitizers?|cleaners?|verzorging|verzorgingspakket(?:ten)?|pflegesets?|balms?|liniments?|thai\s*oil|namman|ointments?|keychains?|key\s*chains?|key\s*rings?|keyrings?|sleutelhangers?|portachiavi|schlusselanhanger|wallets?|portefeuilles?|clocks?|mini\s*gloves?|mini\s*boxing|miniatures?|autographs?|signed|displays?|ornaments?|souvenirs?|troph(?:y|ies)|pendants?|necklaces?|mugs?|bottles?|shakers?|stickers?|decals?|patches|posters?|banners?|flags?|gift\s*cards?|vouchers?|e\s*gifts?|converters?|lace\s*n\s*loop|attachments?|replacement\s*laces?|mystery\s*box|nitrile|latex|surgical|cutman)\b/.test(combined)
   ) {
     return { excluded: true, reason: 'accessory_or_novelty' };
+  }
+  // Decorative jumbo / giant gloves (keep Venum Giant, which is a genuine pro boxing glove line!)
+  if (/\b(jumbo|giant)\b/.test(combined) && !/\bvenum\b/.test(`${combined} | ${vendorNorm}`)) {
+    return { excluded: true, reason: 'jumbo_or_giant_novelty' };
   }
 
   // 7. Wholesale cartons, custom gym bulk orders/configurators & multi-equipment kits/sets/bundles
@@ -264,9 +272,31 @@ export function checkGloveExclusion(raw) {
     return { excluded: true, reason: 'bundle_or_wholesale' };
   }
 
-  // 8. Non-combat / semi-contact karate, TKD pointfighter & receiver football gloves
-  if (/\b(weightlifting|lifting\s+gloves?|cycling\s+gloves?|winter\s+gloves?|golf\s+gloves?|work\s+gloves?|baseball\s+gloves?|goalie\s+gloves?|goalkeeper\s+gloves?|football\s+gloves?|karate\s+(?:mitts?|gloves?)|taekwon[\s-]*do|wtf\s+approved|point[\s-]*fighters?|point\s+gloves?|semi[\s-]*contact)\b/.test(combined)) {
+  // 8. Non-combat / semi-contact karate, TKD pointfighter, moto/MX, lifting & receiver football gloves
+  if (/\b(weightlifting|lifting\s+gloves?|hyperlift|cycling\s+gloves?|motorbike|motorcycle|mx|motocross|winter\s+gloves?|golf\s+gloves?|work\s+gloves?|baseball\s+gloves?|goalie\s+gloves?|goalkeeper\s+gloves?|football\s+gloves?|karate\s+(?:mitts?|gloves?)|taekwon[\s-]*do|wtf\s+approved|point[\s-]*fighters?|point\s+gloves?|semi[\s-]*contact)\b/.test(combined)) {
     return { excluded: true, reason: 'non_combat_gloves' };
+  }
+
+  // 8b. Custom glove configurators without any real ounce or S-XL variant size (`custom-hmit-boxing-gloves`)
+  if (/\bcustom\b/.test(titleNorm)) {
+    const titleSz = extractSizesFromVariant(cleanTitle, false);
+    const anyVarSz = Array.isArray(raw.variants) && raw.variants.some((v) => {
+      const txt = [v?.title, v?.option1, v?.option2, v?.option3].filter(Boolean).join(' / ');
+      return extractSizesFromVariant(txt, true).length > 0;
+    });
+    if (titleSz.length === 0 && !anyVarSz) {
+      return { excluded: true, reason: 'custom_configurator_without_sizes' };
+    }
+  }
+
+  // 8c. Cloned contradictory handles (`-copy` / `copy-of-` where handle code != title code, e.g. rs100-...-copy on RB10)
+  if (/(?:^|-)copy(?:-of-|-|$)/.test(rawHandleLower)) {
+    const codeRe = /\b(rs\d+v?|rb\d+|rmx\d*|bgv\d+|bgl\d+|fgv\d+|bgvl\d+)\b/g;
+    const handleCodes = [...handleNorm.matchAll(codeRe)].map((m) => m[1]);
+    const titleCodes = [...titleNorm.replace(/-/g, ' ').matchAll(codeRe)].map((m) => m[1]);
+    if (handleCodes.length > 0 && titleCodes.length > 0 && !handleCodes.some((hc) => titleCodes.includes(hc))) {
+      return { excluded: true, reason: 'cloned_contradictory_handle' };
+    }
   }
 
   // 9. Positive Combat Glove Verification
@@ -317,7 +347,7 @@ export function detectBrand(raw, store) {
       muayThaiCore: false,
       aliases: [store.brand.toLowerCase()]
     };
-    // Some brand stores (e.g. phantom-athletics.com) also stock Fairtex or Twins Special—honor explicit guest brand if vendor/title clearly names it
+    // Some brand stores (e.g. phantom-athletics.com) also stock Fairtex or Twins Special - honor explicit guest brand if vendor/title clearly names it
     const vendorGuest = vendorNorm && vendorNorm !== storeBrandDef.name.toLowerCase() ? matchInText(vendorNorm, false) : null;
     if (vendorGuest && vendorGuest.slug !== storeBrandDef.slug) return vendorGuest;
     if (titleBrand && titleBrand.slug !== storeBrandDef.slug && /\b(twins|fairtex|cleto\s+reyes|winning|rival)\b/i.test(titleNorm)) {
@@ -436,9 +466,14 @@ export function extractSizesFromVariant(variantText, allowLetterSizes = true) {
     } else {
       const tokens = norm.split(/[\/,|()-]+/).map((s) => s.trim());
       for (const tok of tokens) {
-        if (/^(xs|s|m|l|xl|xxl|2xl|xlarge|xxlarge|small|medium|large|x-large|xx-large|regular|youth)$/i.test(tok)) {
+        if (/^(xxs|2xs|xxsmall|xx-small|xs|s|m|l|xl|xxl|2xl|xxxl|3xl|xlarge|xxlarge|xxxlarge|small|medium|large|x-large|xx-large|xxx-large|regular|youth)$/i.test(tok)) {
           const map = {
-            small: 'S', medium: 'M', large: 'L', xlarge: 'XL', 'x-large': 'XL', xxlarge: 'XXL', 'xx-large': 'XXL', '2xl': 'XXL', regular: 'Reg', youth: 'Youth'
+            '2xs': 'XXS', xxsmall: 'XXS', 'xx-small': 'XXS',
+            small: 'S', medium: 'M', large: 'L',
+            xlarge: 'XL', 'x-large': 'XL',
+            xxlarge: 'XXL', 'xx-large': 'XXL', '2xl': 'XXL',
+            xxxl: '3XL', xxxlarge: '3XL', 'xxx-large': '3XL',
+            regular: 'Reg', youth: 'Youth'
           };
           const clean = map[tok.toLowerCase()] || tok.toUpperCase();
           if (!sizes.includes(clean)) sizes.push(clean);
@@ -915,15 +950,15 @@ function buildDisplayModelName(brand, modelTokens, closure, audience, category, 
     let prev = '';
     while (cleaned && cleaned !== prev) {
       prev = cleaned;
-      cleaned = cleaned.replace(/[\s/–—|:,.-]+$/g, '').trim();
+      cleaned = cleaned.replace(/[\s/\u2013\u2014|:,.-]+$/g, '').trim();
       const lowerCheck = foldAccents(cleaned).toLowerCase();
       const endsWithProtected = PROTECTED_MODEL_PHRASES.some(([p]) => lowerCheck.endsWith(p));
       if (!endsWithProtected && lowerCheck !== foldAccents(brandPrefix).toLowerCase()) {
         for (const c of COLOR_DEFS) {
           for (const term of c.terms) {
-            const trailRe = new RegExp(`(?:[\\s/–—|&:-]+)${escapeRegex(term)}$`, 'i');
+            const trailRe = new RegExp(`(?:[\\s/\\u2013\\u2014|&:-]+)${escapeRegex(term)}$`, 'i');
             if (trailRe.test(cleaned)) {
-              const candidate = cleaned.replace(trailRe, '').replace(/[\s/–—|:,.-]+$/g, '').trim();
+              const candidate = cleaned.replace(trailRe, '').replace(/[\s/\u2013\u2014|:,.-]+$/g, '').trim();
               if (candidate.length >= 2) {
                 cleaned = candidate;
               }
@@ -961,7 +996,7 @@ function buildDisplayModelName(brand, modelTokens, closure, audience, category, 
       cleaned = cleaned.replace(trailBrandRe, '$1').trim();
     }
 
-    cleaned = cleaned.replace(/[\s/–—|:,.-]+$/g, '').trim();
+    cleaned = cleaned.replace(/[\s/\u2013\u2014|:,.-]+$/g, '').trim();
 
     if (!/\b(gloves?|mitts?)\b/i.test(cleaned)) {
       const catSuffix = category === 'mma-gloves' ? 'MMA Gloves'
@@ -977,7 +1012,7 @@ function buildDisplayModelName(brand, modelTokens, closure, audience, category, 
     if (closure === 'lace-up' && !/\blace/i.test(cleaned)) {
       cleaned = `${cleaned} (Lace-Up)`;
     }
-    return cleaned.replace(/[\s/–—|:,.-]+$/g, '').replace(/\s+/g, ' ').trim();
+    return cleaned.replace(/[\s/\u2013\u2014|:,.-]+$/g, '').replace(/\u2014/g, '-').replace(/\s+/g, ' ').trim();
   }
 
   return `${brandPrefix} ${modelTokens.map((t) => t.toUpperCase()).join(' ')} Gloves`;
@@ -989,13 +1024,23 @@ function isExcludedVariantTitle(variantTitle) {
   return /\b(deodorizer|wraps?\s+only|hand\s*wraps?|keychain|cleaner|spray|bag\s+only|no\s+gloves|converter|tape)\b/.test(v);
 }
 
+function detectExplicitTitleShell(cleanTitle) {
+  const t = foldAccents(cleanTitle || '').toLowerCase();
+  if (/\b(pu|synthetic|faux[\s-]*leather|artificial[\s-]*leather|vegan[\s-]*leather|semi[\s-]*leather|maya[\s-]*hide|vinyl|kunstleder|kunstleer|ecopelle|pelle\s+sintetica|similicuir|cuero\s+sintetico|rexion|rexene)\b/.test(t)) {
+    return 'pu';
+  }
+  if (/\b(genuine\s+leather|cowhide|buffalo\s+leather|real\s+leather|full[\s-]*grain|nappa|steerhide|goatskin|italian\s+leather|thai\s+leather|leather|echtleder|rindleder|vera\s+pelle|cuir|leer)\b/.test(t)) {
+    return 'leather';
+  }
+  return '';
+}
+
 /**
  * Extracts normalized offers from all stores, merges identical models, applies USD price floors,
  * computes strict same-color % savings, Rule #4 overlap stats, and merge audit data.
  */
-export function normalizeCatalog({ storePayloads, stores, ratesData, affiliatesList }) {
+export function normalizeCatalog({ storePayloads, stores, ratesData }) {
   const storeMap = new Map(stores.map((s) => [s.id, s]));
-  const affiliatesMap = indexAffiliates(affiliatesList);
 
   const normalizedListings = [];
   const storeGloveCounts = new Map();
@@ -1003,11 +1048,16 @@ export function normalizeCatalog({ storePayloads, stores, ratesData, affiliatesL
   for (const payload of storePayloads) {
     const store = storeMap.get(payload.storeId);
     if (!store || store.enabled === false) continue;
+    const isSkippedHandle = compileSkipMatcher(store.skipHandles);
 
     let storeGloveTotal = 0;
     let storeInStockTotal = 0;
 
-    for (const raw of payload.products || []) {
+    for (const rawInput of payload.products || []) {
+      if (!rawInput || isSkippedHandle(rawInput.handle)) continue;
+      const cleanedTitle = cleanInlineTitle(rawInput.title);
+      const raw = cleanedTitle !== rawInput.title ? { ...rawInput, title: cleanedTitle } : rawInput;
+
       const excl = checkGloveExclusion(raw);
       if (excl.excluded) continue;
 
@@ -1017,6 +1067,7 @@ export function normalizeCatalog({ storePayloads, stores, ratesData, affiliatesL
       const audience = detectAudience(raw);
       const closure = detectClosure(raw);
       const material = detectMaterial(raw);
+      const titleShell = detectExplicitTitleShell(raw.title);
       const modelTokens = extractModelSignature(raw.title, brand, physicalGroup, audience);
 
       let colorOptIdx = -1;
@@ -1042,6 +1093,8 @@ export function normalizeCatalog({ storePayloads, stores, ratesData, affiliatesL
         }
       }
 
+      const hasMultiVariants = Array.isArray(raw.variants) && raw.variants.length > 1;
+      const productUrl = buildStoreVariantUrl(store, raw.handle, null);
       const validVariants = [];
       for (const v of raw.variants || []) {
         if (isExcludedVariantTitle(v.title)) continue;
@@ -1070,9 +1123,12 @@ export function normalizeCatalog({ storePayloads, stores, ratesData, affiliatesL
         if (vSizes.length === 0) vSizes = titleSizes;
 
         const varImage = v.image_src || (v.id ? imageByVariantId.get(v.id) : null) || primaryImage;
+        const varUrl = buildStoreVariantUrl(store, raw.handle, hasMultiVariants && v.id != null ? v.id : null);
 
         validVariants.push({
-          id: v.id,
+          id: v.id ?? null,
+          handle: raw.handle,
+          url: varUrl,
           available: Boolean(v.available),
           priceNative: Math.round(priceNative * 100) / 100,
           priceUsd: roundUsd(priceUsd),
@@ -1092,8 +1148,6 @@ export function normalizeCatalog({ storePayloads, stores, ratesData, affiliatesL
       storeGloveTotal++;
       if (anyInStock) storeInStockTotal++;
 
-      const productUrl = buildStoreProductUrl(store, raw.handle, affiliatesMap);
-
       normalizedListings.push({
         store,
         rawTitle: raw.title,
@@ -1105,6 +1159,7 @@ export function normalizeCatalog({ storePayloads, stores, ratesData, affiliatesL
         audience,
         closure,
         material,
+        titleShell,
         modelTokens,
         primaryImage,
         allImages: (raw.images || []).map((i) => i.src).filter(Boolean),
@@ -1145,9 +1200,23 @@ export function normalizeCatalog({ storePayloads, stores, ratesData, affiliatesL
     }
   }
 
+  // Sibling PU vs Genuine Leather Guard: never merge an explicit PU/synthetic listing into a genuine leather listing!
+  const shellBuckets = new Map();
+  for (const item of normalizedListings) {
+    const sKey = `${item.brand.slug}|${item.physicalGroup}|${item.audience}|${item.effectiveClosure}|${item.modelTokens.join('-')}`;
+    if (!shellBuckets.has(sKey)) shellBuckets.set(sKey, []);
+    shellBuckets.get(sKey).push(item);
+  }
+
   const groups = new Map();
   for (const item of normalizedListings) {
-    const groupKey = `${item.brand.slug}|${item.physicalGroup}|${item.audience}|${item.effectiveClosure}|${item.modelTokens.join('-')}`;
+    const sKey = `${item.brand.slug}|${item.physicalGroup}|${item.audience}|${item.effectiveClosure}|${item.modelTokens.join('-')}`;
+    const peers = shellBuckets.get(sKey) || [];
+    const hasPu = peers.some((x) => x.titleShell === 'pu');
+    const hasLeather = peers.some((x) => x.titleShell === 'leather' || (x.titleShell !== 'pu' && x.material === 'leather'));
+    const isPuSplit = hasPu && hasLeather && (item.titleShell === 'pu' || (item.titleShell !== 'leather' && item.material === 'synthetic'));
+    const groupKey = isPuSplit ? `${sKey}|pu` : sKey;
+
     if (!groups.has(groupKey)) {
       groups.set(groupKey, {
         groupKey,
@@ -1155,6 +1224,7 @@ export function normalizeCatalog({ storePayloads, stores, ratesData, affiliatesL
         physicalGroup: item.physicalGroup,
         audience: item.audience,
         closure: item.effectiveClosure,
+        shellSplit: isPuSplit ? 'pu' : '',
         modelTokens: item.modelTokens,
         listings: [],
         rawTitles: [],
@@ -1177,6 +1247,7 @@ export function normalizeCatalog({ storePayloads, stores, ratesData, affiliatesL
     const byStore = new Map();
     const colorSummaryMap = new Map();
     const baseColorSet = new Set();
+    const inStockBaseColorSet = new Set();
     const allSizesSet = new Set();
     const inStockSizesSet = new Set();
     const materialsVotes = new Map();
@@ -1211,10 +1282,14 @@ export function normalizeCatalog({ storePayloads, stores, ratesData, affiliatesL
       for (const v of catVariants) {
         storeAcc.variants.push({
           ...v,
-          url: listing.productUrl
+          handle: v.handle || listing.handle,
+          url: v.url || listing.productUrl
         });
 
-        for (const bc of v.baseColors) baseColorSet.add(bc);
+        for (const bc of v.baseColors) {
+          baseColorSet.add(bc);
+          if (v.available) inStockBaseColorSet.add(bc);
+        }
         for (const sz of v.sizes) {
           allSizesSet.add(sz);
           if (v.available) inStockSizesSet.add(sz);
@@ -1241,9 +1316,43 @@ export function normalizeCatalog({ storePayloads, stores, ratesData, affiliatesL
     const offers = [];
     for (const storeAcc of byStore.values()) {
       const inStockVars = storeAcc.variants.filter((v) => v.available);
-      const activePool = inStockVars.length > 0 ? inStockVars : storeAcc.variants;
-      activePool.sort((a, b) => a.priceUsd - b.priceUsd);
+      const activePool = inStockVars.length > 0 ? [...inStockVars] : [...storeAcc.variants];
+
+      // At equal priceUsd (±$0.02), prefer the handle with the most in-stock sizes at that price (and core 12/14/16 oz)
+      const handleScoreCache = new Map();
+      const scoreHandleAtPrice = (v) => {
+        const k = `${v.handle}|${v.priceNative}`;
+        if (handleScoreCache.has(k)) return handleScoreCache.get(k);
+        const peers = inStockVars.filter((x) => x.handle === v.handle && Math.abs(x.priceNative - v.priceNative) <= 0.02);
+        const szSet = new Set(peers.flatMap((x) => x.sizes));
+        const coreHits = ['12 oz', '14 oz', '16 oz'].filter((w) => szSet.has(w)).length;
+        const val = { sizeCount: szSet.size, coreHits };
+        handleScoreCache.set(k, val);
+        return val;
+      };
+
+      activePool.sort((a, b) => {
+        if (Math.abs(a.priceUsd - b.priceUsd) > 0.02) return a.priceUsd - b.priceUsd;
+        const sa = scoreHandleAtPrice(a);
+        const sb = scoreHandleAtPrice(b);
+        if (sb.coreHits !== sa.coreHits) return sb.coreHits - sa.coreHits;
+        if (sb.sizeCount !== sa.sizeCount) return sb.sizeCount - sa.sizeCount;
+        return a.priceUsd - b.priceUsd;
+      });
       const bestVar = activePool[0];
+      const maxPriceNative = Math.max(...activePool.map((v) => v.priceNative));
+      const maxOfferPriceUsd = Math.max(...activePool.map((v) => v.priceUsd));
+
+      // Sizes guaranteed in stock on `bestVar.handle` at `bestVar.priceNative` (±0.02)
+      const bestPriceSizes = inStockVars.length > 0
+        ? sortSizes(Array.from(new Set(
+            inStockVars
+              .filter((v) => v.handle === bestVar.handle && Math.abs(v.priceNative - bestVar.priceNative) <= 0.02)
+              .flatMap((v) => v.sizes)
+          )))
+        : [];
+      const bestPriceColorKey = bestVar.colorKey || 'unknown';
+      const bestPriceColorLabel = bestVar.colorLabel && bestVar.colorLabel !== 'Standard' ? bestVar.colorLabel : '';
 
       let maxRetailSalePct = 0;
       let bestCompareNative = null;
@@ -1254,6 +1363,19 @@ export function normalizeCatalog({ storePayloads, stores, ratesData, affiliatesL
 
       const storeInStockSizes = sortSizes(Array.from(new Set(inStockVars.flatMap((v) => v.sizes))));
       const storeAllSizes = sortSizes(Array.from(new Set(storeAcc.variants.flatMap((v) => v.sizes))));
+
+      // Compact in-stock `(colorKey, size)` matrix -> `[priceNative, priceUsd, url, colorLabel]`
+      const variantMatrix = {};
+      for (const v of inStockVars) {
+        const ck = v.colorKey || 'unknown';
+        if (!variantMatrix[ck]) variantMatrix[ck] = {};
+        for (const sz of v.sizes) {
+          const prev = variantMatrix[ck][sz];
+          if (!prev || v.priceUsd < prev[1]) {
+            variantMatrix[ck][sz] = [v.priceNative, v.priceUsd, v.url, v.colorLabel || ''];
+          }
+        }
+      }
 
       const byColor = new Map();
       for (const v of storeAcc.variants) {
@@ -1266,32 +1388,43 @@ export function normalizeCatalog({ storePayloads, stores, ratesData, affiliatesL
       const colorOffers = [];
       for (const [cKey, cVars] of byColor.entries()) {
         const cInStock = cVars.filter((v) => v.available);
-        const cPool = cInStock.length > 0 ? cInStock : cVars;
+        const cPool = cInStock.length > 0 ? [...cInStock] : [...cVars];
         cPool.sort((a, b) => a.priceUsd - b.priceUsd);
         const cBest = cPool[0];
+        const cMaxNative = Math.max(...cPool.map((v) => v.priceNative));
+        const cBestPriceSizes = cInStock.length > 0
+          ? sortSizes(Array.from(new Set(
+              cInStock
+                .filter((v) => v.handle === cBest.handle && Math.abs(v.priceNative - cBest.priceNative) <= 0.02)
+                .flatMap((v) => v.sizes)
+            )))
+          : [];
         colorOffers.push({
           colorKey: cKey,
           colorLabel: cBest.colorLabel,
           inStock: cInStock.length > 0,
           minPriceNative: cBest.priceNative,
+          maxPriceNative: cMaxNative,
           minPriceUsd: cBest.priceUsd,
           compareNative: cBest.compareNative,
           sizes: sortSizes(Array.from(new Set(cInStock.flatMap((v) => v.sizes)))),
+          bestPriceSizes: cBestPriceSizes,
           url: cBest.url,
           image: cBest.image || null
         });
       }
 
-      // Also build per-size best in-stock prices at this store so size filter on /p/<slug>/ shows accurate size stock & price!
+      // Per-size cheapest in-stock variant at this store (with exact ?variant=ID url)
       const sizeOffers = [];
       for (const sz of storeAllSizes) {
-        const szInStock = storeAcc.variants.filter((v) => v.available && v.sizes.includes(sz));
+        const szInStock = inStockVars.filter((v) => v.sizes.includes(sz));
         if (szInStock.length > 0) {
           szInStock.sort((a, b) => a.priceUsd - b.priceUsd);
           sizeOffers.push({
             size: sz,
             minPriceNative: szInStock[0].priceNative,
             minPriceUsd: szInStock[0].priceUsd,
+            colorLabel: szInStock[0].colorLabel && szInStock[0].colorLabel !== 'Standard' ? szInStock[0].colorLabel : '',
             url: szInStock[0].url
           });
         }
@@ -1307,14 +1440,20 @@ export function normalizeCatalog({ storePayloads, stores, ratesData, affiliatesL
         currency: storeAcc.currency,
         inStock: inStockVars.length > 0,
         minPriceNative: bestVar.priceNative,
+        maxPriceNative,
         minPriceUsd: bestVar.priceUsd,
+        maxPriceUsd: maxOfferPriceUsd,
         compareNative: bestCompareNative,
         retailSalePct: maxRetailSalePct >= 5 && maxRetailSalePct <= 80 ? maxRetailSalePct : 0,
+        bestPriceSizes,
+        bestPriceColorKey,
+        bestPriceColorLabel,
         inStockSizes: storeInStockSizes,
         allSizes: storeAllSizes,
         url: bestVar.url,
         colorOffers,
-        sizeOffers
+        sizeOffers,
+        variantMatrix
       });
     }
 
@@ -1381,7 +1520,7 @@ export function normalizeCatalog({ storePayloads, stores, ratesData, affiliatesL
       }
     }
 
-    const title = buildDisplayModelName(
+    let title = buildDisplayModelName(
       group.brandDef,
       group.modelTokens,
       group.closure,
@@ -1389,8 +1528,11 @@ export function normalizeCatalog({ storePayloads, stores, ratesData, affiliatesL
       category,
       group.rawTitles
     );
+    if (group.shellSplit === 'pu' && !/\b(pu|synthetic|maya\s+hide|vinyl)\b/i.test(title)) {
+      title = `${title} (PU)`;
+    }
 
-    let baseSlug = slugify(`${group.brandDef.name}-${group.modelTokens.join('-')}-${group.audience !== 'unisex' ? group.audience : ''}-${group.closure === 'lace-up' ? 'lace-up' : ''}`);
+    let baseSlug = slugify(`${group.brandDef.name}-${group.modelTokens.join('-')}-${group.shellSplit || ''}-${group.audience !== 'unisex' ? group.audience : ''}-${group.closure === 'lace-up' ? 'lace-up' : ''}`);
     if (!baseSlug) baseSlug = slugify(title);
     if (group.physicalGroup === 'mma' && !/(?:^|-)mma(?:-|$)/.test(baseSlug)) {
       baseSlug = `${baseSlug}-mma`;
@@ -1407,10 +1549,53 @@ export function normalizeCatalog({ storePayloads, stores, ratesData, affiliatesL
     const colors = Array.from(colorSummaryMap.values());
     const mainImage = colors.find((c) => c.image)?.image || fallbackImage || null;
 
-    const bestDescription = group.listings
+    const bestDescription = (group.listings
       .map((l) => l.bodyText)
       .filter((t) => t && t.length > 40)
-      .sort((a, b) => b.length - a.length)[0] || '';
+      .sort((a, b) => b.length - a.length)[0] || '')
+      .replace(/\u2014/g, '-');
+
+    const productInStockSizes = sortSizes(Array.from(inStockSizesSet));
+    const productAllSizes = sortSizes(Array.from(allSizesSet));
+
+    // Precompute product-level per-size best offers & merchant diversity across in-stock stores
+    const productSizeOffers = {};
+    for (const sz of productInStockSizes) {
+      const matchingSz = [];
+      for (const o of inStockOffers) {
+        const so = o.sizeOffers.find((s) => s.size === sz);
+        if (so) {
+          matchingSz.push({
+            storeId: o.storeId,
+            storeName: o.storeName,
+            merchantGroup: o.merchantGroup || o.storeId,
+            currency: o.currency,
+            minPriceNative: so.minPriceNative,
+            minPriceUsd: so.minPriceUsd,
+            url: so.url
+          });
+        }
+      }
+      if (matchingSz.length > 0) {
+        matchingSz.sort((a, b) => a.minPriceUsd - b.minPriceUsd || a.storeName.localeCompare(b.storeName));
+        const bestSz = matchingSz[0];
+        productSizeOffers[sz] = {
+          minPriceUsd: bestSz.minPriceUsd,
+          minPriceNative: bestSz.minPriceNative,
+          currency: bestSz.currency,
+          storeId: bestSz.storeId,
+          storeName: bestSz.storeName,
+          url: bestSz.url,
+          inStockStoreCount: matchingSz.length,
+          inStockMerchantGroupCount: new Set(matchingSz.map((x) => x.merchantGroup)).size
+        };
+      }
+    }
+
+    const bestPriceSizes = inStockStoreCount > 0 ? (bestOffer.bestPriceSizes || []) : [];
+    const bestPriceColorLabel = inStockStoreCount > 0 ? (bestOffer.bestPriceColorLabel || '') : '';
+    const oneSizeDeal = inStockStoreCount > 0 && bestPriceSizes.length === 1;
+    const fewSizes = inStockStoreCount > 0 && bestPriceSizes.length >= 1 && bestPriceSizes.length <= 2;
 
     catalogProducts.push({
       slug,
@@ -1424,21 +1609,27 @@ export function normalizeCatalog({ storePayloads, stores, ratesData, affiliatesL
       material,
       image: mainImage,
       colors,
-      filterColors: Array.from(baseColorSet).sort(),
-      inStockSizes: sortSizes(Array.from(inStockSizesSet)),
-      allSizes: sortSizes(Array.from(allSizesSet)),
+      filterColors: Array.from(inStockStoreCount > 0 ? inStockBaseColorSet : baseColorSet).sort(),
+      inStockSizes: productInStockSizes,
+      allSizes: productAllSizes,
+      bestPriceSizes,
+      bestPriceColorLabel,
+      oneSizeDeal,
+      fewSizes,
+      sizeOffers: productSizeOffers,
       inStock: inStockStoreCount > 0,
       isCompared,
       inStockStoreCount,
       inStockMerchantGroupCount,
       totalStoreCount,
       minPriceUsd,
-      maxPriceUsd,
+      maxPriceUsd: Math.max(...pricePool.map((o) => o.maxPriceUsd ?? o.minPriceUsd)),
       bestOffer: {
         storeId: bestOffer.storeId,
         storeName: bestOffer.storeName,
         currency: bestOffer.currency,
         priceNative: bestOffer.minPriceNative,
+        maxPriceNative: bestOffer.maxPriceNative ?? bestOffer.minPriceNative,
         priceUsd: bestOffer.minPriceUsd,
         url: bestOffer.url
       },
@@ -1491,7 +1682,7 @@ export function normalizeCatalog({ storePayloads, stores, ratesData, affiliatesL
 export function sortSizes(sizes) {
   const order = [
     '4 oz', '6 oz', '7 oz', '8 oz', '10 oz', '12 oz', '14 oz', '16 oz', '18 oz', '20 oz', '22 oz', '24 oz',
-    'Youth', 'XS', 'XS/S', 'S', 'S/M', 'M', 'M/L', 'Reg', 'L', 'L/XL', 'XL', 'XXL'
+    'Youth', 'XXS', 'XS', 'XS/S', 'S', 'S/M', 'M', 'M/L', 'Reg', 'L', 'L/XL', 'XL', 'XXL', '3XL'
   ];
   return [...sizes].sort((a, b) => {
     const ia = order.indexOf(a);

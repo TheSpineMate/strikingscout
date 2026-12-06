@@ -1,13 +1,22 @@
 /**
- * Builds an outbound product URL for a given store domain & handle,
- * applying the store's exact affiliate linkTemplate when active.
+ * Builds outbound store & variant URLs and dynamically applies affiliate templates at build time.
  *
  * Rules (§ 14.6):
  * - Supports `{url}` and `{url_encoded}` placeholders.
- * - Smartly flips `?` to `&` if `{url}` already contains `?` and template appends `?param=...`
+ * - Smartly flips `?` to `&` if `{url}` already contains `?` (e.g. `?variant=ID`) and template appends `?param=...`
  *   (and flips `&` to `?` if template wrote `{url}&param=...` when `{url}` has no `?`).
+ * - Encodes non-ASCII characters (e.g. `®`, `™`) in handles via `encodeURI` without double-encoding existing `%` sequences.
  * - Strictly isolated by `storeId` so one store's code never leaks to another store.
  */
+export function encodeHandleSafe(handle) {
+  const clean = String(handle || '').replace(/^\/+/, '').trim();
+  if (!clean) return '';
+  if (/%[0-9A-Fa-f]{2}/.test(clean)) {
+    return clean.replace(/[^\x21-\x7E]/g, (ch) => encodeURIComponent(ch));
+  }
+  return encodeURI(clean);
+}
+
 export function applyAffiliateTemplate(rawUrl, template) {
   const cleanUrl = String(rawUrl || '').trim();
   const tpl = String(template || '').trim();
@@ -48,16 +57,34 @@ export function indexAffiliates(affiliatesList) {
 }
 
 /**
- * Builds the final store product link (`https://DOMAIN/products/HANDLE` + affiliate tracking if active).
+ * Builds the clean merchant URL (`https://DOMAIN/products/HANDLE` + optional `?variant=ID`),
+ * WITHOUT applying affiliate tracking (stored cleanly in `catalog.json`).
  */
-export function buildStoreProductUrl(store, handle, affiliatesMap) {
-  const cleanDomain = String(store.domain).replace(/^https?:\/\//, '').replace(/\/+$/, '');
-  const cleanHandle = String(handle).replace(/^\/+/, '');
-  const rawUrl = `https://${cleanDomain}/products/${cleanHandle}`;
+export function buildStoreVariantUrl(store, handle, variantId = null) {
+  const cleanDomain = String(store?.domain || '').replace(/^https?:\/\//, '').replace(/\/+$/, '');
+  const safeHandle = encodeHandleSafe(handle);
+  const hasVar = variantId != null && String(variantId).trim() !== '';
+  const query = hasVar ? `?variant=${encodeURIComponent(String(variantId).trim())}` : '';
+  return `https://${cleanDomain}/products/${safeHandle}${query}`;
+}
 
-  const aff = affiliatesMap instanceof Map ? affiliatesMap.get(store.id) : null;
+/**
+ * Dynamically wraps a clean merchant URL with the store's active affiliate template (if any).
+ */
+export function applyStoreAffiliate(rawUrl, storeId, affiliatesMap) {
+  const cleanUrl = String(rawUrl || '').trim();
+  if (!cleanUrl) return '';
+  const aff = affiliatesMap instanceof Map ? affiliatesMap.get(storeId) : null;
   if (aff && aff.status === 'active' && aff.linkTemplate) {
-    return applyAffiliateTemplate(rawUrl, aff.linkTemplate);
+    return applyAffiliateTemplate(cleanUrl, aff.linkTemplate);
   }
-  return rawUrl;
+  return cleanUrl;
+}
+
+/**
+ * Builds the final store product/variant link (`https://DOMAIN/products/HANDLE[?variant=ID]` + affiliate tracking if active).
+ */
+export function buildStoreProductUrl(store, handle, affiliatesMap, variantId = null) {
+  const rawUrl = buildStoreVariantUrl(store, handle, variantId);
+  return applyStoreAffiliate(rawUrl, store?.id, affiliatesMap);
 }
