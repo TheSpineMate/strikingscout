@@ -1,5 +1,10866 @@
 {
   "floorDate": "2026-12-06",
-  "updatedAt": "2026-12-05T00:13:01.294Z",
-  "products": {}
+  "updatedAt": "2026-12-06T18:51:28.577Z",
+  "products": {
+    "fairtex-bgv1": [
+      {
+        "d": "2026-12-06",
+        "p": 69.77
+      }
+    ],
+    "fairtex-bgv14": [
+      {
+        "d": "2026-12-06",
+        "p": 58.14
+      }
+    ],
+    "fairtex-bgv19": [
+      {
+        "d": "2026-12-06",
+        "p": 74.13
+      }
+    ],
+    "fairtex-bgv9": [
+      {
+        "d": "2026-12-06",
+        "p": 81.4
+      }
+    ],
+    "twins-special-bgvl3": [
+      {
+        "d": "2026-12-06",
+        "p": 93.67
+      }
+    ],
+    "rival-professional-rs100-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 182.21
+      }
+    ],
+    "rival-evolution-rs11v": [
+      {
+        "d": "2026-12-06",
+        "p": 140.16
+      }
+    ],
+    "fairtex-bgl6-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 65.41
+      }
+    ],
+    "fairtex-fgv18-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 61.05
+      }
+    ],
+    "rival-intelli-shock-rb10-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 185.71
+      }
+    ],
+    "fairtex-bgv22": [
+      {
+        "d": "2026-12-06",
+        "p": 74.13
+      }
+    ],
+    "fairtex-bgv20": [
+      {
+        "d": "2026-12-06",
+        "p": 79.94
+      }
+    ],
+    "fairtex-bgv21": [
+      {
+        "d": "2026-12-06",
+        "p": 71.22
+      }
+    ],
+    "rival-guerrero-hde-f-rfx": [
+      {
+        "d": "2026-12-06",
+        "p": 203.23
+      }
+    ],
+    "rival-evolution-rb11-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 140.16
+      }
+    ],
+    "fairtex-bgv16": [
+      {
+        "d": "2026-12-06",
+        "p": 68.32
+      }
+    ],
+    "fairtex-fgv12-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 59.59
+      }
+    ],
+    "rival-rb100-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 185.71
+      }
+    ],
+    "rival-2-0-rs1-ultra-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 140.16
+      }
+    ],
+    "fairtex-bgl7-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 90.12
+      }
+    ],
+    "twins-special-bgll1-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 90.44
+      }
+    ],
+    "fairtex-bgv11": [
+      {
+        "d": "2026-12-06",
+        "p": 123
+      }
+    ],
+    "rival-2-0-rs2v-super": [
+      {
+        "d": "2026-12-06",
+        "p": 108.62
+      }
+    ],
+    "rival-guerrero-hde-f-rfx-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 154.17
+      }
+    ],
+    "rival-rb5-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 35.03
+      }
+    ],
+    "rival-impulse-rs80v": [
+      {
+        "d": "2026-12-06",
+        "p": 77.08
+      }
+    ],
+    "fairtex-bgv6": [
+      {
+        "d": "2026-12-06",
+        "p": 77.04
+      }
+    ],
+    "fairtex-fgv17-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 59.59
+      }
+    ],
+    "cleto-reyes-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 229.99
+      }
+    ],
+    "hayabusa-t3": [
+      {
+        "d": "2026-12-06",
+        "p": 140.16
+      }
+    ],
+    "twins-special-bgvl4": [
+      {
+        "d": "2026-12-06",
+        "p": 150.19
+      }
+    ],
+    "fairtex-fgv15-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 85
+      }
+    ],
+    "fairtex-bgv25": [
+      {
+        "d": "2026-12-06",
+        "p": 79.94
+      }
+    ],
+    "rival-guerrero-hde-f-pro-rfx": [
+      {
+        "d": "2026-12-06",
+        "p": 154.17
+      }
+    ],
+    "rival-intelli-shock-rb50-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 84.09
+      }
+    ],
+    "rival-rs1-ultra-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 157.68
+      }
+    ],
+    "rival-guerrero-pro-rfx-sf-h": [
+      {
+        "d": "2026-12-06",
+        "p": 154.17
+      }
+    ],
+    "rival-impulse-rb80-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 77.08
+      }
+    ],
+    "rival-edition-guerrero-p4p-rfx": [
+      {
+        "d": "2026-12-06",
+        "p": 217.25
+      }
+    ],
+    "rival-professional-rs100v": [
+      {
+        "d": "2026-12-06",
+        "p": 196.22
+      }
+    ],
+    "venum-challenger-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 39.4
+      }
+    ],
+    "venum-elite": [
+      {
+        "d": "2026-12-06",
+        "p": 87.99
+      }
+    ],
+    "twins-special-bgvl4p-pastel": [
+      {
+        "d": "2026-12-06",
+        "p": 100.13
+      }
+    ],
+    "twins-special-fbgvl4-52": [
+      {
+        "d": "2026-12-06",
+        "p": 109.82
+      }
+    ],
+    "primo-2-0-emblem": [
+      {
+        "d": "2026-12-06",
+        "p": 125
+      }
+    ],
+    "primo-mamba": [
+      {
+        "d": "2026-12-06",
+        "p": 125
+      }
+    ],
+    "hayabusa-hybrid-t3-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 109
+      }
+    ],
+    "fairtex-bgv1c-plus": [
+      {
+        "d": "2026-12-06",
+        "p": 115
+      }
+    ],
+    "top-king-super-air-tkbgsa": [
+      {
+        "d": "2026-12-06",
+        "p": 129
+      }
+    ],
+    "fairtex-bgv26-harmony-six": [
+      {
+        "d": "2026-12-06",
+        "p": 149
+      }
+    ],
+    "rival-2-0-rb1-ultra-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 80.59
+      }
+    ],
+    "rival-plus-rb7-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 49.05
+      }
+    ],
+    "rival-rb1-ultra-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 80.59
+      }
+    ],
+    "venum-4-0-challenger": [
+      {
+        "d": "2026-12-06",
+        "p": 31.99
+      }
+    ],
+    "venum-4-0-challenger-scales": [
+      {
+        "d": "2026-12-06",
+        "p": 31.99
+      }
+    ],
+    "venum-1-5-3d-contender-xt": [
+      {
+        "d": "2026-12-06",
+        "p": 38.49
+      }
+    ],
+    "venum-2-0-giant-mike-pro-tyson": [
+      {
+        "d": "2026-12-06",
+        "p": 151.11
+      }
+    ],
+    "venum-1-5-contender-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 36.24
+      }
+    ],
+    "venum-evo-impact-scales": [
+      {
+        "d": "2026-12-06",
+        "p": 99.69
+      }
+    ],
+    "venum-1-5-contender": [
+      {
+        "d": "2026-12-06",
+        "p": 44.99
+      }
+    ],
+    "venum-2-5-challenger": [
+      {
+        "d": "2026-12-06",
+        "p": 59.99
+      }
+    ],
+    "venum-elite-evo": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "venum-3-0-giant-nappa": [
+      {
+        "d": "2026-12-06",
+        "p": 149.99
+      }
+    ],
+    "venum-evo-impact-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 41.99
+      }
+    ],
+    "yuth-line": [
+      {
+        "d": "2026-12-06",
+        "p": 65.03
+      }
+    ],
+    "fairtex-bgv14pt-painter": [
+      {
+        "d": "2026-12-06",
+        "p": 110
+      }
+    ],
+    "sting-armaplus": [
+      {
+        "d": "2026-12-06",
+        "p": 59.08
+      }
+    ],
+    "adidas-50": [
+      {
+        "d": "2026-12-06",
+        "p": 32.84
+      }
+    ],
+    "hayabusa-kanpeki-t3": [
+      {
+        "d": "2026-12-06",
+        "p": 161.18
+      }
+    ],
+    "fairtex-bgv1-falcon": [
+      {
+        "d": "2026-12-06",
+        "p": 133
+      }
+    ],
+    "cleto-reyes-classic-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 269
+      }
+    ],
+    "engage-e-series": [
+      {
+        "d": "2026-12-06",
+        "p": 49.05
+      }
+    ],
+    "sting-armalite": [
+      {
+        "d": "2026-12-06",
+        "p": 39.38
+      }
+    ],
+    "sting-viper-x-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 197.02
+      }
+    ],
+    "sting-arma-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 32.81
+      }
+    ],
+    "sting-viper-x": [
+      {
+        "d": "2026-12-06",
+        "p": 197.02
+      }
+    ],
+    "fly-2-pro-superlace-x-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 219.99
+      }
+    ],
+    "sting-armapro": [
+      {
+        "d": "2026-12-06",
+        "p": 72
+      }
+    ],
+    "fairtex-jubilee": [
+      {
+        "d": "2026-12-06",
+        "p": 172.82
+      }
+    ],
+    "fairtex-edition-limited-yamantaka": [
+      {
+        "d": "2026-12-06",
+        "p": 245
+      }
+    ],
+    "fairtex-beauty-bgv24-edition-limited-survival": [
+      {
+        "d": "2026-12-06",
+        "p": 149
+      }
+    ],
+    "fairtex-yamantaka": [
+      {
+        "d": "2026-12-06",
+        "p": 202.96
+      }
+    ],
+    "twins-special-fbgvl4-66": [
+      {
+        "d": "2026-12-06",
+        "p": 109.82
+      }
+    ],
+    "twins-special-fbgvl4-54": [
+      {
+        "d": "2026-12-06",
+        "p": 116.28
+      }
+    ],
+    "twins-special-fbgvl4-53": [
+      {
+        "d": "2026-12-06",
+        "p": 109.82
+      }
+    ],
+    "twins-special-fbgvl4-55": [
+      {
+        "d": "2026-12-06",
+        "p": 119.51
+      }
+    ],
+    "twins-special-fbgvl4-58": [
+      {
+        "d": "2026-12-06",
+        "p": 113.05
+      }
+    ],
+    "twins-special-fbgvl4-59": [
+      {
+        "d": "2026-12-06",
+        "p": 119.51
+      }
+    ],
+    "rival-2-0-rs60v": [
+      {
+        "d": "2026-12-06",
+        "p": 52.55
+      }
+    ],
+    "rival-aero-rb4-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 35.03
+      }
+    ],
+    "rival-guerrero-rfx-sf-h": [
+      {
+        "d": "2026-12-06",
+        "p": 203.23
+      }
+    ],
+    "rival-guerrero-rfx-sf-h-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 154.17
+      }
+    ],
+    "rival-cyber-edition-guerrero-intelli-shock-rfx-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 161.18
+      }
+    ],
+    "rival-2-0-rb60-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 42.04
+      }
+    ],
+    "venum-classic-impact": [
+      {
+        "d": "2026-12-06",
+        "p": 84.15
+      }
+    ],
+    "venum-evo-impact": [
+      {
+        "d": "2026-12-06",
+        "p": 65.99
+      }
+    ],
+    "venum-2-0-power": [
+      {
+        "d": "2026-12-06",
+        "p": 145.01
+      }
+    ],
+    "venum-1-5-contender-xt": [
+      {
+        "d": "2026-12-06",
+        "p": 44.99
+      }
+    ],
+    "venum-3-0-edition-giant-special": [
+      {
+        "d": "2026-12-06",
+        "p": 179.99
+      }
+    ],
+    "venum-3-0-giant": [
+      {
+        "d": "2026-12-06",
+        "p": 116.54
+      }
+    ],
+    "rival-2-0-aero-rs4": [
+      {
+        "d": "2026-12-06",
+        "p": 94.95
+      }
+    ],
+    "venum-2-0-challenger-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 54.99
+      }
+    ],
+    "twins-special-fbgvl3-63": [
+      {
+        "d": "2026-12-06",
+        "p": 96.9
+      }
+    ],
+    "venum-adrenaline": [
+      {
+        "d": "2026-12-06",
+        "p": 36
+      }
+    ],
+    "venum-hurricane": [
+      {
+        "d": "2026-12-06",
+        "p": 38
+      }
+    ],
+    "fairtex-bgv1-edition-falcon-limited": [
+      {
+        "d": "2026-12-06",
+        "p": 84.3
+      }
+    ],
+    "revgear-ms1-pro-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 59.99
+      }
+    ],
+    "twins-special-fbgvl4-61": [
+      {
+        "d": "2026-12-06",
+        "p": 109.82
+      }
+    ],
+    "pro-box-essential": [
+      {
+        "d": "2026-12-06",
+        "p": 38.83
+      }
+    ],
+    "rival-rs60v": [
+      {
+        "d": "2026-12-06",
+        "p": 52.55
+      }
+    ],
+    "phenom-sg-202s": [
+      {
+        "d": "2026-12-06",
+        "p": 166.79
+      }
+    ],
+    "sks-empire-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 78.82
+      }
+    ],
+    "phenom-sg-210s": [
+      {
+        "d": "2026-12-06",
+        "p": 178.01
+      }
+    ],
+    "leone-1947-classico-orlando-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 375.5
+      }
+    ],
+    "leone-1947-greatest": [
+      {
+        "d": "2026-12-06",
+        "p": 135.98
+      }
+    ],
+    "yokkao-flames": [
+      {
+        "d": "2026-12-06",
+        "p": 139
+      }
+    ],
+    "yuth-supportive": [
+      {
+        "d": "2026-12-06",
+        "p": 93.22
+      }
+    ],
+    "sting-approved-competition-world": [
+      {
+        "d": "2026-12-06",
+        "p": 118.22
+      }
+    ],
+    "sting-taipan-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 60
+      }
+    ],
+    "adidas-350-speed-tilt": [
+      {
+        "d": "2026-12-06",
+        "p": 129.48
+      }
+    ],
+    "venum-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 45
+      }
+    ],
+    "rival-future-rb-ftr1-kids-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 45.32
+      }
+    ],
+    "pro-box-speed": [
+      {
+        "d": "2026-12-06",
+        "p": 51.78
+      }
+    ],
+    "rival-guerrero-rfx-sf-h-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 269.99
+      }
+    ],
+    "hayabusa-s4": [
+      {
+        "d": "2026-12-06",
+        "p": 90.63
+      }
+    ],
+    "everlast-og-powerlock-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 149.99
+      }
+    ],
+    "leone-1947-classico-orlando": [
+      {
+        "d": "2026-12-06",
+        "p": 367.13
+      }
+    ],
+    "adidas-250-hybrid": [
+      {
+        "d": "2026-12-06",
+        "p": 63.44
+      }
+    ],
+    "sting-aurora-women": [
+      {
+        "d": "2026-12-06",
+        "p": 49
+      }
+    ],
+    "venum-2-0-challenger-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 38.87
+      }
+    ],
+    "venum-3-0-challenger-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 53.99
+      }
+    ],
+    "cleto-reyes-bag-core": [
+      {
+        "d": "2026-12-06",
+        "p": 137.38
+      }
+    ],
+    "fairtex-bgv14blu-wave": [
+      {
+        "d": "2026-12-06",
+        "p": 135
+      }
+    ],
+    "top-king-super-star-tkbgss01": [
+      {
+        "d": "2026-12-06",
+        "p": 125
+      }
+    ],
+    "rival-future-rs-ftr-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 58.46
+      }
+    ],
+    "yokkao-power": [
+      {
+        "d": "2026-12-06",
+        "p": 139
+      }
+    ],
+    "fairtex-bgv18": [
+      {
+        "d": "2026-12-06",
+        "p": 129
+      }
+    ],
+    "hayabusa-t3-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 111.63
+      }
+    ],
+    "fairtex-bgvg3-glory-x": [
+      {
+        "d": "2026-12-06",
+        "p": 137.28
+      }
+    ],
+    "leone-1947-2-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 102.5
+      }
+    ],
+    "fly-2-0-shadow-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 97.12
+      }
+    ],
+    "cleto-reyes-blackmamba-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 139.99
+      }
+    ],
+    "fly-superloop-x": [
+      {
+        "d": "2026-12-06",
+        "p": 220
+      }
+    ],
+    "8-weapons-8-big-premium": [
+      {
+        "d": "2026-12-06",
+        "p": 145.71
+      }
+    ],
+    "adidas-50-speed": [
+      {
+        "d": "2026-12-06",
+        "p": 34.95
+      }
+    ],
+    "yokkao-khalifa-kush": [
+      {
+        "d": "2026-12-06",
+        "p": 179
+      }
+    ],
+    "yokkao-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 164.18
+      }
+    ],
+    "hit-n-move-24oz-conditioning": [
+      {
+        "d": "2026-12-06",
+        "p": 249
+      }
+    ],
+    "hit-n-move-all-day-balance-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 249.59
+      }
+    ],
+    "hit-n-move-all-day-balance": [
+      {
+        "d": "2026-12-06",
+        "p": 249
+      }
+    ],
+    "engage-w-i-p": [
+      {
+        "d": "2026-12-06",
+        "p": 105.06
+      }
+    ],
+    "engage-w-i-p-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 105.06
+      }
+    ],
+    "engage-grappling-w-i-p-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 78.79
+      }
+    ],
+    "fairtex-bgv1c-plus-microfibre": [
+      {
+        "d": "2026-12-06",
+        "p": 129.48
+      }
+    ],
+    "fairtex-bgv1c-plus-gun-metallic-microfibre": [
+      {
+        "d": "2026-12-06",
+        "p": 129.48
+      }
+    ],
+    "fairtex-beauty-bgv24-survival": [
+      {
+        "d": "2026-12-06",
+        "p": 187.76
+      }
+    ],
+    "fairtex-art-bgv14y-grunge": [
+      {
+        "d": "2026-12-06",
+        "p": 110
+      }
+    ],
+    "fairtex-heart-warrior": [
+      {
+        "d": "2026-12-06",
+        "p": 202.96
+      }
+    ],
+    "fairtex-resurrection": [
+      {
+        "d": "2026-12-06",
+        "p": 202.96
+      }
+    ],
+    "fairtex-urface-x": [
+      {
+        "d": "2026-12-06",
+        "p": 202.96
+      }
+    ],
+    "fly-team-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 90.63
+      }
+    ],
+    "fly-2-superlace-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 464
+      }
+    ],
+    "fly-2-pro-superloop-x": [
+      {
+        "d": "2026-12-06",
+        "p": 246.01
+      }
+    ],
+    "fly-2-pro-space-superloop-x": [
+      {
+        "d": "2026-12-06",
+        "p": 246.01
+      }
+    ],
+    "fly-superloop-team": [
+      {
+        "d": "2026-12-06",
+        "p": 123
+      }
+    ],
+    "hit-n-move-suvari-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 256.16
+      }
+    ],
+    "ringside-club": [
+      {
+        "d": "2026-12-06",
+        "p": 103.53
+      }
+    ],
+    "ringside-g1-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 142.37
+      }
+    ],
+    "ringside-g2-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 155.32
+      }
+    ],
+    "sting-evolution-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 144
+      }
+    ],
+    "sting-python-kids-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 32
+      }
+    ],
+    "sting-python-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 48
+      }
+    ],
+    "title-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 45.97
+      }
+    ],
+    "top-king-tkbgss02": [
+      {
+        "d": "2026-12-06",
+        "p": 125
+      }
+    ],
+    "twins-special-air-bgvla2-2t-flow": [
+      {
+        "d": "2026-12-06",
+        "p": 194.22
+      }
+    ],
+    "twins-special-bgvl15": [
+      {
+        "d": "2026-12-06",
+        "p": 106.59
+      }
+    ],
+    "twins-special-fbgvl4-67": [
+      {
+        "d": "2026-12-06",
+        "p": 109.82
+      }
+    ],
+    "twins-special-fbgvl4-68": [
+      {
+        "d": "2026-12-06",
+        "p": 109.82
+      }
+    ],
+    "twins-special-fbgvl3-54": [
+      {
+        "d": "2026-12-06",
+        "p": 77.52
+      }
+    ],
+    "twins-special-fbgvl4-49": [
+      {
+        "d": "2026-12-06",
+        "p": 109.82
+      }
+    ],
+    "twins-special-fbgvl4-57": [
+      {
+        "d": "2026-12-06",
+        "p": 200.69
+      }
+    ],
+    "twins-special-fbgvl4-63": [
+      {
+        "d": "2026-12-06",
+        "p": 109.82
+      }
+    ],
+    "twins-special-fbgvl4-65": [
+      {
+        "d": "2026-12-06",
+        "p": 200.69
+      }
+    ],
+    "yuth-classic-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 71.21
+      }
+    ],
+    "rival-2-0-rb2-super-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 66.57
+      }
+    ],
+    "rival-edition-guerrero-intelli-shock-rfx-rjj-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 175.2
+      }
+    ],
+    "rival-future-rb-ftr2-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 24.52
+      }
+    ],
+    "rival-2-0-compact-rb60c-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 31.53
+      }
+    ],
+    "rival-amateur-competition-rfx-ac": [
+      {
+        "d": "2026-12-06",
+        "p": 112.12
+      }
+    ],
+    "rival-rb2-super-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 84.09
+      }
+    ],
+    "venum-3-0-galactic-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 44.99
+      }
+    ],
+    "venum-1-5-3d-contender-xt-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 34.99
+      }
+    ],
+    "venum-3-0-challenger": [
+      {
+        "d": "2026-12-06",
+        "p": 46.74
+      }
+    ],
+    "venum-pro-shield": [
+      {
+        "d": "2026-12-06",
+        "p": 226.59
+      }
+    ],
+    "venum-pro-shield-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 226.59
+      }
+    ],
+    "venum-amazonia-reborn-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 64.99
+      }
+    ],
+    "venum-1-5-3d-contender-storm-xt": [
+      {
+        "d": "2026-12-06",
+        "p": 54.99
+      }
+    ],
+    "venum-amazonia-impact-reborn": [
+      {
+        "d": "2026-12-06",
+        "p": 79.99
+      }
+    ],
+    "rival-croc-edition-guerrero-intelli-shock-rfx-skin-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 209.95
+      }
+    ],
+    "rival-edition-guerrero-intelli-shock-rfx-skin-snake-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 209.95
+      }
+    ],
+    "venum-1-5-contender-xt-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 39.99
+      }
+    ],
+    "venum-impact": [
+      {
+        "d": "2026-12-06",
+        "p": 79.99
+      }
+    ],
+    "venum-2-0-giant-mike-pro-tyson-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 226.59
+      }
+    ],
+    "venum-reverso": [
+      {
+        "d": "2026-12-06",
+        "p": 60
+      }
+    ],
+    "fly-superloop-x-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 64.74
+      }
+    ],
+    "venum-streamline": [
+      {
+        "d": "2026-12-06",
+        "p": 53.99
+      }
+    ],
+    "twins-special-bgvl6-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 79.85
+      }
+    ],
+    "twins-special-bgvl14": [
+      {
+        "d": "2026-12-06",
+        "p": 96.9
+      }
+    ],
+    "venum-demon": [
+      {
+        "d": "2026-12-06",
+        "p": 53.99
+      }
+    ],
+    "venum-demon-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 38.99
+      }
+    ],
+    "venum-3-0-galactic": [
+      {
+        "d": "2026-12-06",
+        "p": 53.99
+      }
+    ],
+    "rival-jumbo": [
+      {
+        "d": "2026-12-06",
+        "p": 84.09
+      }
+    ],
+    "rival-guerrero-hde-f-pro-rfx-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 154.17
+      }
+    ],
+    "venum-mike-replica-tyson": [
+      {
+        "d": "2026-12-06",
+        "p": 69.99
+      }
+    ],
+    "cleto-reyes-classic-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 131.33
+      }
+    ],
+    "fairtex-bgv14sb-super": [
+      {
+        "d": "2026-12-06",
+        "p": 110
+      }
+    ],
+    "primo-2-0-emblem-semi": [
+      {
+        "d": "2026-12-06",
+        "p": 87.5
+      }
+    ],
+    "fairtex-bgvg2-glory-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 116.28
+      }
+    ],
+    "pro-mex-edge-professional": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "adidas-350-speed-tilt-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 90.63
+      }
+    ],
+    "fumetsu-ghost-s3": [
+      {
+        "d": "2026-12-06",
+        "p": 45.31
+      }
+    ],
+    "fumetsu-ghost-s3-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 40.78
+      }
+    ],
+    "fumetsu-ghost-s3-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 40.78
+      }
+    ],
+    "fumetsu-oni": [
+      {
+        "d": "2026-12-06",
+        "p": 63.44
+      }
+    ],
+    "8-weapons-2-0-blade-cut-like": [
+      {
+        "d": "2026-12-06",
+        "p": 135.95
+      }
+    ],
+    "leone-1947-greatest-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 136
+      }
+    ],
+    "adidas-200-tilt": [
+      {
+        "d": "2026-12-06",
+        "p": 40.79
+      }
+    ],
+    "windy-bgl-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 121
+      }
+    ],
+    "everlast-1910-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 164.18
+      }
+    ],
+    "rdx-ego-f7": [
+      {
+        "d": "2026-12-06",
+        "p": 52.54
+      }
+    ],
+    "leone-1947-orlando-tricolore-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 388.73
+      }
+    ],
+    "top-ten-hand-itf-open-superfight": [
+      {
+        "d": "2026-12-06",
+        "p": 64.73
+      }
+    ],
+    "leone-1947-edition-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 46.56
+      }
+    ],
+    "combat-corner-hmit": [
+      {
+        "d": "2026-12-06",
+        "p": 105.12
+      }
+    ],
+    "venum-amazonia": [
+      {
+        "d": "2026-12-06",
+        "p": 36
+      }
+    ],
+    "windy-bgvh": [
+      {
+        "d": "2026-12-06",
+        "p": 118
+      }
+    ],
+    "adidas-250-speed-tilt": [
+      {
+        "d": "2026-12-06",
+        "p": 51.78
+      }
+    ],
+    "revgear-pinnacle": [
+      {
+        "d": "2026-12-06",
+        "p": 59.99
+      }
+    ],
+    "leone-1947-dna-premium": [
+      {
+        "d": "2026-12-06",
+        "p": 97.11
+      }
+    ],
+    "leone-1947-pro-shock": [
+      {
+        "d": "2026-12-06",
+        "p": 87.39
+      }
+    ],
+    "leone-1947-pro-shock-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 87.39
+      }
+    ],
+    "windy-bgp-proline": [
+      {
+        "d": "2026-12-06",
+        "p": 142.42
+      }
+    ],
+    "yokkao-essential": [
+      {
+        "d": "2026-12-06",
+        "p": 89
+      }
+    ],
+    "fairtex-bgv14w-graffiti": [
+      {
+        "d": "2026-12-06",
+        "p": 110
+      }
+    ],
+    "fairtex-art-bgv14b-prism": [
+      {
+        "d": "2026-12-06",
+        "p": 110
+      }
+    ],
+    "fairtex-bgv14p-dot-polka": [
+      {
+        "d": "2026-12-06",
+        "p": 110
+      }
+    ],
+    "venum-2-0-giant-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 164.2
+      }
+    ],
+    "boon-bag-core": [
+      {
+        "d": "2026-12-06",
+        "p": 80
+      }
+    ],
+    "fairtex-bgv13-coach": [
+      {
+        "d": "2026-12-06",
+        "p": 150
+      }
+    ],
+    "fairtex-bgvg1-competition-glory-x": [
+      {
+        "d": "2026-12-06",
+        "p": 124.14
+      }
+    ],
+    "leone-1947-shock-x": [
+      {
+        "d": "2026-12-06",
+        "p": 87.39
+      }
+    ],
+    "hayabusa-t360": [
+      {
+        "d": "2026-12-06",
+        "p": 160.49
+      }
+    ],
+    "top-king-tkbgkn01": [
+      {
+        "d": "2026-12-06",
+        "p": 125
+      }
+    ],
+    "venum-tactical-xt": [
+      {
+        "d": "2026-12-06",
+        "p": 81.56
+      }
+    ],
+    "8-weapons-2-0-unlimited": [
+      {
+        "d": "2026-12-06",
+        "p": 77.68
+      }
+    ],
+    "fairtex-bgv1-one-x": [
+      {
+        "d": "2026-12-06",
+        "p": 137.28
+      }
+    ],
+    "venum-2-0-undisputed-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 72.5
+      }
+    ],
+    "yibuko-mma-core-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 85
+      }
+    ],
+    "boon-compact": [
+      {
+        "d": "2026-12-06",
+        "p": 115
+      }
+    ],
+    "hayabusa-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 210.24
+      }
+    ],
+    "hayabusa-s4-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 78.79
+      }
+    ],
+    "boon-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 115
+      }
+    ],
+    "fairtex-bgvg2-glory-x": [
+      {
+        "d": "2026-12-06",
+        "p": 130.71
+      }
+    ],
+    "hayabusa-arcane-cagefighter-vi": [
+      {
+        "d": "2026-12-06",
+        "p": 258.6
+      }
+    ],
+    "pro-box-champ": [
+      {
+        "d": "2026-12-06",
+        "p": 34.95
+      }
+    ],
+    "pro-box-club-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 28.47
+      }
+    ],
+    "punch-equipment-bag-core": [
+      {
+        "d": "2026-12-06",
+        "p": 28.9
+      }
+    ],
+    "yokkao-legacy": [
+      {
+        "d": "2026-12-06",
+        "p": 185
+      }
+    ],
+    "boon-classic-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 110
+      }
+    ],
+    "phenom-sg-300-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 440.26
+      }
+    ],
+    "phenom-sg-300s": [
+      {
+        "d": "2026-12-06",
+        "p": 440.26
+      }
+    ],
+    "phenom-xdt-200s": [
+      {
+        "d": "2026-12-06",
+        "p": 161.86
+      }
+    ],
+    "adidas-100-hybrid": [
+      {
+        "d": "2026-12-06",
+        "p": 40.78
+      }
+    ],
+    "fairtex-bgv1-nation": [
+      {
+        "d": "2026-12-06",
+        "p": 130
+      }
+    ],
+    "nyt-smoke": [
+      {
+        "d": "2026-12-06",
+        "p": 124.77
+      }
+    ],
+    "venum-reverso-storm": [
+      {
+        "d": "2026-12-06",
+        "p": 135.06
+      }
+    ],
+    "yokkao-sak-yant": [
+      {
+        "d": "2026-12-06",
+        "p": 139
+      }
+    ],
+    "pro-box-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 88.04
+      }
+    ],
+    "techniques-dst2": [
+      {
+        "d": "2026-12-06",
+        "p": 77.09
+      }
+    ],
+    "cleto-reyes-mexican": [
+      {
+        "d": "2026-12-06",
+        "p": 394.93
+      }
+    ],
+    "fly-lightning-superloop": [
+      {
+        "d": "2026-12-06",
+        "p": 517.94
+      }
+    ],
+    "cimac-safety-super": [
+      {
+        "d": "2026-12-06",
+        "p": 39.03
+      }
+    ],
+    "fumetsu-eyes-snake": [
+      {
+        "d": "2026-12-06",
+        "p": 63.44
+      }
+    ],
+    "bytomic-carbon-evo-performer": [
+      {
+        "d": "2026-12-06",
+        "p": 49.19
+      }
+    ],
+    "leone-1947-plus-shock-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 164.16
+      }
+    ],
+    "tuff-tiger": [
+      {
+        "d": "2026-12-06",
+        "p": 111.01
+      }
+    ],
+    "8-weapons-shift": [
+      {
+        "d": "2026-12-06",
+        "p": 124.77
+      }
+    ],
+    "hit-n-move-24oz-conditioning-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 249.59
+      }
+    ],
+    "hit-n-move-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 249
+      }
+    ],
+    "yokkao-thaicamo": [
+      {
+        "d": "2026-12-06",
+        "p": 139
+      }
+    ],
+    "sting-orion": [
+      {
+        "d": "2026-12-06",
+        "p": 108
+      }
+    ],
+    "8-weapons-cyber-shift": [
+      {
+        "d": "2026-12-06",
+        "p": 124.77
+      }
+    ],
+    "8-weapons-big-sak-tiger-yant": [
+      {
+        "d": "2026-12-06",
+        "p": 129.48
+      }
+    ],
+    "adidas-500-adispeed-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 190.45
+      }
+    ],
+    "adidas-adispeed": [
+      {
+        "d": "2026-12-06",
+        "p": 131.36
+      }
+    ],
+    "adidas-adispeed-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 131.36
+      }
+    ],
+    "adidas-50-gel-speed": [
+      {
+        "d": "2026-12-06",
+        "p": 45.95
+      }
+    ],
+    "adidas-50-alumina-gel-speed": [
+      {
+        "d": "2026-12-06",
+        "p": 45.95
+      }
+    ],
+    "adidas-50-ash-gel-speed": [
+      {
+        "d": "2026-12-06",
+        "p": 45.95
+      }
+    ],
+    "arwut-ascent-bg5": [
+      {
+        "d": "2026-12-06",
+        "p": 114.29
+      }
+    ],
+    "booster-bglv3": [
+      {
+        "d": "2026-12-06",
+        "p": 54.91
+      }
+    ],
+    "cimac-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 33.65
+      }
+    ],
+    "cleto-reyes-extra-padding": [
+      {
+        "d": "2026-12-06",
+        "p": 325.1
+      }
+    ],
+    "cleto-reyes-wbc": [
+      {
+        "d": "2026-12-06",
+        "p": 380.93
+      }
+    ],
+    "engage-e-series-grappling-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 52.51
+      }
+    ],
+    "engage-grappling-iceman-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 52.51
+      }
+    ],
+    "engage-pro-tech-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 194.39
+      }
+    ],
+    "engage-pro-tech": [
+      {
+        "d": "2026-12-06",
+        "p": 194.39
+      }
+    ],
+    "everlast-elite-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 164.18
+      }
+    ],
+    "everlast-og-powerlock-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 164.18
+      }
+    ],
+    "everlast-protex-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 65.68
+      }
+    ],
+    "fairtex-bgv1-nation-print": [
+      {
+        "d": "2026-12-06",
+        "p": 143.85
+      }
+    ],
+    "fairtex-bgv14-microfibre-trim": [
+      {
+        "d": "2026-12-06",
+        "p": 161.85
+      }
+    ],
+    "fairtex-art-bgv14-street": [
+      {
+        "d": "2026-12-06",
+        "p": 58.14
+      }
+    ],
+    "fairtex-bgv14pt-microfibre-painter": [
+      {
+        "d": "2026-12-06",
+        "p": 161.85
+      }
+    ],
+    "fairtex-bgv9c-mexican-plus": [
+      {
+        "d": "2026-12-06",
+        "p": 163.55
+      }
+    ],
+    "fairtex-collection-fiore-premium": [
+      {
+        "d": "2026-12-06",
+        "p": 202.96
+      }
+    ],
+    "fairtex-mr-one-sabotage-x": [
+      {
+        "d": "2026-12-06",
+        "p": 130
+      }
+    ],
+    "fairtex-bgv14wr-wave": [
+      {
+        "d": "2026-12-06",
+        "p": 135
+      }
+    ],
+    "fairtex-microfibre-solid": [
+      {
+        "d": "2026-12-06",
+        "p": 143.85
+      }
+    ],
+    "fairtex-super-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 81.45
+      }
+    ],
+    "fairtex-championship-fgv12-one-x-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 69.45
+      }
+    ],
+    "fairtex-premium-rajadamnern-x": [
+      {
+        "d": "2026-12-06",
+        "p": 258.96
+      }
+    ],
+    "fairtex-atencio-resurrection-tom-x": [
+      {
+        "d": "2026-12-06",
+        "p": 210
+      }
+    ],
+    "fairtex-edition-limited-urface-x": [
+      {
+        "d": "2026-12-06",
+        "p": 233.07
+      }
+    ],
+    "fighting-force": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "fly-2-pro-space-superlace-x-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 246.01
+      }
+    ],
+    "fly-2-neon-pro-superlace-x-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 246.01
+      }
+    ],
+    "fly-2-superloop": [
+      {
+        "d": "2026-12-06",
+        "p": 429.25
+      }
+    ],
+    "fly-2-neon-pro-superloop-x": [
+      {
+        "d": "2026-12-06",
+        "p": 246.01
+      }
+    ],
+    "fumetsu-alpha-mk2-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 90.63
+      }
+    ],
+    "fumetsu-dragon-slayer": [
+      {
+        "d": "2026-12-06",
+        "p": 63.44
+      }
+    ],
+    "hayabusa-e1": [
+      {
+        "d": "2026-12-06",
+        "p": 116.53
+      }
+    ],
+    "hayabusa-lx-t3": [
+      {
+        "d": "2026-12-06",
+        "p": 199
+      }
+    ],
+    "hit-n-move-agility-all-day": [
+      {
+        "d": "2026-12-06",
+        "p": 246.69
+      }
+    ],
+    "hit-n-move-agility-all-day-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 249.59
+      }
+    ],
+    "hit-n-move-suvari": [
+      {
+        "d": "2026-12-06",
+        "p": 259
+      }
+    ],
+    "hit-n-move-vector": [
+      {
+        "d": "2026-12-06",
+        "p": 266.75
+      }
+    ],
+    "king-pro-boxing-bgvl3": [
+      {
+        "d": "2026-12-06",
+        "p": 70.42
+      }
+    ],
+    "leone-1947-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 63.32
+      }
+    ],
+    "leone-1947-dna": [
+      {
+        "d": "2026-12-06",
+        "p": 73.34
+      }
+    ],
+    "leone-1947-orlando-tricolore": [
+      {
+        "d": "2026-12-06",
+        "p": 453.53
+      }
+    ],
+    "morgan-aventus": [
+      {
+        "d": "2026-12-06",
+        "p": 65.65
+      }
+    ],
+    "phenom-bm-100-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 161.85
+      }
+    ],
+    "phenom-bm-15-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 54.37
+      }
+    ],
+    "phenom-hsf-300-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 543.84
+      }
+    ],
+    "phenom-microfibre-msg-205-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 239.54
+      }
+    ],
+    "phenom-msg-205s": [
+      {
+        "d": "2026-12-06",
+        "p": 239.54
+      }
+    ],
+    "phenom-rsf-210": [
+      {
+        "d": "2026-12-06",
+        "p": 207.17
+      }
+    ],
+    "phenom-sb-150-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 194.22
+      }
+    ],
+    "phenom-sg-202-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 246.01
+      }
+    ],
+    "phenom-sg-210-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 252.49
+      }
+    ],
+    "phenom-sg-222d": [
+      {
+        "d": "2026-12-06",
+        "p": 271.91
+      }
+    ],
+    "phenom-contest-xdt-200-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 181.27
+      }
+    ],
+    "phenom-ultimate-xrt-220-lace-up-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 239.54
+      }
+    ],
+    "phenom-xrt-220s-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 239.54
+      }
+    ],
+    "pro-box-club": [
+      {
+        "d": "2026-12-06",
+        "p": 36.24
+      }
+    ],
+    "punch-equipment-siam": [
+      {
+        "d": "2026-12-06",
+        "p": 117.57
+      }
+    ],
+    "punch-equipment-blackdiamond": [
+      {
+        "d": "2026-12-06",
+        "p": 130.71
+      }
+    ],
+    "punch-equipment-mil-spec-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 52.54
+      }
+    ],
+    "punch-equipment-classic-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 39.4
+      }
+    ],
+    "rdx-f6-kara": [
+      {
+        "d": "2026-12-06",
+        "p": 36.12
+      }
+    ],
+    "rdx-l2-mark-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 203.61
+      }
+    ],
+    "rdx-mma-core": [
+      {
+        "d": "2026-12-06",
+        "p": 39.4
+      }
+    ],
+    "rdx-open-thumb-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 52.54
+      }
+    ],
+    "rdx-s4": [
+      {
+        "d": "2026-12-06",
+        "p": 118.22
+      }
+    ],
+    "rdx-bazooka-s7": [
+      {
+        "d": "2026-12-06",
+        "p": 147.78
+      }
+    ],
+    "rdx-aura-t17": [
+      {
+        "d": "2026-12-06",
+        "p": 78.81
+      }
+    ],
+    "rdx-aura-plus-t17": [
+      {
+        "d": "2026-12-06",
+        "p": 78.81
+      }
+    ],
+    "revgear-2-challenger-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 59.99
+      }
+    ],
+    "revgear-competitor-f1-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 49.99
+      }
+    ],
+    "ringside-classic-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 63.44
+      }
+    ],
+    "ringside-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 84.15
+      }
+    ],
+    "rival-future-rb-ftr2-kids-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 38.75
+      }
+    ],
+    "rival-guerrero-hde-f-rfx-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 333.75
+      }
+    ],
+    "sandee-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 142.42
+      }
+    ],
+    "sandee-bag-core": [
+      {
+        "d": "2026-12-06",
+        "p": 84.15
+      }
+    ],
+    "sandee-sport-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 71.21
+      }
+    ],
+    "sting-evolution-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 131.36
+      }
+    ],
+    "thaismai-flames": [
+      {
+        "d": "2026-12-06",
+        "p": 169
+      }
+    ],
+    "title-mexican-quatro": [
+      {
+        "d": "2026-12-06",
+        "p": 69.99
+      }
+    ],
+    "title-wbc": [
+      {
+        "d": "2026-12-06",
+        "p": 119.99
+      }
+    ],
+    "title-3-0-pro-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 25.99
+      }
+    ],
+    "title-duran-roberto-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 129.99
+      }
+    ],
+    "title-ko": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "top-king-tkbgem01": [
+      {
+        "d": "2026-12-06",
+        "p": 125
+      }
+    ],
+    "twins-special-fbgvl3-58": [
+      {
+        "d": "2026-12-06",
+        "p": 77.52
+      }
+    ],
+    "twins-special-bgvl3-retro": [
+      {
+        "d": "2026-12-06",
+        "p": 205.16
+      }
+    ],
+    "twins-special-bgvl8": [
+      {
+        "d": "2026-12-06",
+        "p": 210.57
+      }
+    ],
+    "twins-special-fbgvl3-57": [
+      {
+        "d": "2026-12-06",
+        "p": 77.52
+      }
+    ],
+    "twins-special-ggl14-grappling-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 90.44
+      }
+    ],
+    "twins-special-bgvl3-vanilla": [
+      {
+        "d": "2026-12-06",
+        "p": 146
+      }
+    ],
+    "twins-special-bgn-v2": [
+      {
+        "d": "2026-12-06",
+        "p": 205.16
+      }
+    ],
+    "twins-special-fbgvl3-59": [
+      {
+        "d": "2026-12-06",
+        "p": 77.52
+      }
+    ],
+    "venum-edition-elite-special": [
+      {
+        "d": "2026-12-06",
+        "p": 90.63
+      }
+    ],
+    "venum-matupa": [
+      {
+        "d": "2026-12-06",
+        "p": 56.06
+      }
+    ],
+    "venum-dragon-thunder": [
+      {
+        "d": "2026-12-06",
+        "p": 50
+      }
+    ],
+    "windy-classic-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 109
+      }
+    ],
+    "windy-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 97.1
+      }
+    ],
+    "yokkao-angry-tiger": [
+      {
+        "d": "2026-12-06",
+        "p": 139
+      }
+    ],
+    "yokkao-ground-pro-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 99
+      }
+    ],
+    "yokkao-ii-sharknado": [
+      {
+        "d": "2026-12-06",
+        "p": 138.95
+      }
+    ],
+    "rival-2-0-rs60": [
+      {
+        "d": "2026-12-06",
+        "p": 49.05
+      }
+    ],
+    "rival-mma-core": [
+      {
+        "d": "2026-12-06",
+        "p": 105.12
+      }
+    ],
+    "rival-future-rs-ftr": [
+      {
+        "d": "2026-12-06",
+        "p": 42.04
+      }
+    ],
+    "rival-neoprene-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 49.95
+      }
+    ],
+    "venum-2-0-attack": [
+      {
+        "d": "2026-12-06",
+        "p": 62.99
+      }
+    ],
+    "venum-coco-monogram-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 449.99
+      }
+    ],
+    "venum-coco-grizzly-monogram-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 449.99
+      }
+    ],
+    "venum-coco-intense-monogram-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 449.99
+      }
+    ],
+    "venum-coco-monogram-pro-state-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 449.99
+      }
+    ],
+    "venum-1-5-3d-contender-xt-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 49.99
+      }
+    ],
+    "venum-2-0-impact-viper": [
+      {
+        "d": "2026-12-06",
+        "p": 74.99
+      }
+    ],
+    "venum-custom-elite": [
+      {
+        "d": "2026-12-06",
+        "p": 128.99
+      }
+    ],
+    "venum-elite-exclusive-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 59.99
+      }
+    ],
+    "venum-elite-light": [
+      {
+        "d": "2026-12-06",
+        "p": 109.99
+      }
+    ],
+    "venum-elite-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 94.99
+      }
+    ],
+    "venum-elite-light-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 94.99
+      }
+    ],
+    "venum-g-core-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 45.49
+      }
+    ],
+    "venum-3-0-devil-giant-nappa": [
+      {
+        "d": "2026-12-06",
+        "p": 159.99
+      }
+    ],
+    "venum-hammer-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 226.59
+      }
+    ],
+    "venum-hammer-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 226.59
+      }
+    ],
+    "venum-evo-impact-jujutsu-kaisen-sukuna-x": [
+      {
+        "d": "2026-12-06",
+        "p": 89.99
+      }
+    ],
+    "venum-2-0-stone": [
+      {
+        "d": "2026-12-06",
+        "p": 65.99
+      }
+    ],
+    "venum-impact-rank-top-x": [
+      {
+        "d": "2026-12-06",
+        "p": 36
+      }
+    ],
+    "8-weapons-8-ways-yant": [
+      {
+        "d": "2026-12-06",
+        "p": 108.71
+      }
+    ],
+    "8-weapons-bangkok": [
+      {
+        "d": "2026-12-06",
+        "p": 194.22
+      }
+    ],
+    "8-weapons-bone-island": [
+      {
+        "d": "2026-12-06",
+        "p": 194.22
+      }
+    ],
+    "8-weapons-unlimited-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 45.95
+      }
+    ],
+    "8-weapons-ice-shift": [
+      {
+        "d": "2026-12-06",
+        "p": 124.77
+      }
+    ],
+    "8-weapons-hanuman-yant": [
+      {
+        "d": "2026-12-06",
+        "p": 131.33
+      }
+    ],
+    "8-weapons-joe-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 38.72
+      }
+    ],
+    "8-weapons-premium": [
+      {
+        "d": "2026-12-06",
+        "p": 181.27
+      }
+    ],
+    "8-weapons-big-sak-tiger-yant-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 60.43
+      }
+    ],
+    "8-weapons-competition-shift": [
+      {
+        "d": "2026-12-06",
+        "p": 76.1
+      }
+    ],
+    "8-weapons-2-0-elephants-three": [
+      {
+        "d": "2026-12-06",
+        "p": 194.22
+      }
+    ],
+    "ace-fight-gear-ace-fortune-ill": [
+      {
+        "d": "2026-12-06",
+        "p": 78.81
+      }
+    ],
+    "ace-fight-gear-ace-elite": [
+      {
+        "d": "2026-12-06",
+        "p": 78.81
+      }
+    ],
+    "ace-fight-gear-ace-legacy": [
+      {
+        "d": "2026-12-06",
+        "p": 65.68
+      }
+    ],
+    "ace-fight-gear-ace-pro-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 45.97
+      }
+    ],
+    "adidas-adi-start": [
+      {
+        "d": "2026-12-06",
+        "p": 33.48
+      }
+    ],
+    "adidas-500-adipower-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 131.36
+      }
+    ],
+    "adidas-501-adispeed-edition-limited-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 210.18
+      }
+    ],
+    "adidas-501-adispeed-edition-limited-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 213.44
+      }
+    ],
+    "adidas-501-adispeed-alumina-edition-limited-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 213.44
+      }
+    ],
+    "adidas-501-adispeed-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 190.48
+      }
+    ],
+    "adidas-501-adispeed-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 190.45
+      }
+    ],
+    "adidas-adispeed-alumina-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 168.06
+      }
+    ],
+    "adidas-adispeed-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 141.78
+      }
+    ],
+    "adidas-adispeed-alumina-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 168.06
+      }
+    ],
+    "adidas-adispeed-microfibre-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 90.63
+      }
+    ],
+    "adidas-adispeed-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 141.78
+      }
+    ],
+    "adidas-adispeed-alumina-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 168.06
+      }
+    ],
+    "adidas-adispeed-metallic-pro-speed": [
+      {
+        "d": "2026-12-06",
+        "p": 131.36
+      }
+    ],
+    "adidas-3-0-adistar-approved-bbbc-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 168.06
+      }
+    ],
+    "adidas-2024-3-0-adistar-approved-bbbc-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 155.37
+      }
+    ],
+    "adidas-2026-3-0-adistar-approved-bbbc-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 174.8
+      }
+    ],
+    "adidas-500-adistar-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 129.48
+      }
+    ],
+    "adidas-500-adistar-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 151.49
+      }
+    ],
+    "adidas-adistar-hair-horse-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 197.02
+      }
+    ],
+    "adidas-approved-world": [
+      {
+        "d": "2026-12-06",
+        "p": 106.93
+      }
+    ],
+    "adidas-coach": [
+      {
+        "d": "2026-12-06",
+        "p": 104.89
+      }
+    ],
+    "adidas-50-orbit": [
+      {
+        "d": "2026-12-06",
+        "p": 59.08
+      }
+    ],
+    "adidas-50-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 26.27
+      }
+    ],
+    "adidas-100-hybrid-women": [
+      {
+        "d": "2026-12-06",
+        "p": 38.83
+      }
+    ],
+    "adidas-300x-hybrid": [
+      {
+        "d": "2026-12-06",
+        "p": 90.63
+      }
+    ],
+    "adidas-350-hybrid": [
+      {
+        "d": "2026-12-06",
+        "p": 131.36
+      }
+    ],
+    "adidas-400-hybrid-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 64.73
+      }
+    ],
+    "adidas-500-against-hybrid-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 118.7
+      }
+    ],
+    "adidas-500-hybrid-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 129.48
+      }
+    ],
+    "adidas-500-hybrid-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 129.5
+      }
+    ],
+    "adidas-500-hybrid-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 107.9
+      }
+    ],
+    "adidas-500-cons-hybrid-pros": [
+      {
+        "d": "2026-12-06",
+        "p": 107.9
+      }
+    ],
+    "adidas-750-hybrid-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 131.36
+      }
+    ],
+    "adidas-approved-iba": [
+      {
+        "d": "2026-12-06",
+        "p": 131.33
+      }
+    ],
+    "adidas-grappling-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 22.98
+      }
+    ],
+    "adidas-100-power": [
+      {
+        "d": "2026-12-06",
+        "p": 39.49
+      }
+    ],
+    "adidas-25-power": [
+      {
+        "d": "2026-12-06",
+        "p": 31.06
+      }
+    ],
+    "adidas-50-power": [
+      {
+        "d": "2026-12-06",
+        "p": 55.67
+      }
+    ],
+    "adidas-50-dusky-power": [
+      {
+        "d": "2026-12-06",
+        "p": 55.67
+      }
+    ],
+    "adidas-25-50-speed": [
+      {
+        "d": "2026-12-06",
+        "p": 31.45
+      }
+    ],
+    "adidas-750-adistar-speed-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 197.02
+      }
+    ],
+    "adidas-gel-speed-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 26.27
+      }
+    ],
+    "adidas-150-speed-tilt": [
+      {
+        "d": "2026-12-06",
+        "p": 32.84
+      }
+    ],
+    "adidas-200-speed-tilt": [
+      {
+        "d": "2026-12-06",
+        "p": 59.11
+      }
+    ],
+    "adidas-200-speed-tilt-wako": [
+      {
+        "d": "2026-12-06",
+        "p": 47.52
+      }
+    ],
+    "adidas-750-approved-bbbc-pro-speed-tilt-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 116.53
+      }
+    ],
+    "adidas-750-speed-tilt": [
+      {
+        "d": "2026-12-06",
+        "p": 180.6
+      }
+    ],
+    "adidas-750-speed-tilt-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 193.96
+      }
+    ],
+    "adidas-approved-wako": [
+      {
+        "d": "2026-12-06",
+        "p": 90.63
+      }
+    ],
+    "adidas-competition-wako": [
+      {
+        "d": "2026-12-06",
+        "p": 75.61
+      }
+    ],
+    "adidas-approved-wb": [
+      {
+        "d": "2026-12-06",
+        "p": 103.58
+      }
+    ],
+    "adidas-licensed-wb-world": [
+      {
+        "d": "2026-12-06",
+        "p": 103.58
+      }
+    ],
+    "adidas-anderson-everyday-silva-use-x": [
+      {
+        "d": "2026-12-06",
+        "p": 32.84
+      }
+    ],
+    "adidas-anderson-silva-x-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 32.84
+      }
+    ],
+    "arwut-ascent": [
+      {
+        "d": "2026-12-06",
+        "p": 109
+      }
+    ],
+    "arwut-bg1": [
+      {
+        "d": "2026-12-06",
+        "p": 65.03
+      }
+    ],
+    "arwut-bg2": [
+      {
+        "d": "2026-12-06",
+        "p": 111.01
+      }
+    ],
+    "arwut-bg3-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 111.01
+      }
+    ],
+    "arwut-bg5": [
+      {
+        "d": "2026-12-06",
+        "p": 114.29
+      }
+    ],
+    "arwut-bg5-byzentium": [
+      {
+        "d": "2026-12-06",
+        "p": 114.29
+      }
+    ],
+    "arwut-bg5-frost": [
+      {
+        "d": "2026-12-06",
+        "p": 114.29
+      }
+    ],
+    "arwut-bg5-iron": [
+      {
+        "d": "2026-12-06",
+        "p": 114.29
+      }
+    ],
+    "arwut-bg5-oxford": [
+      {
+        "d": "2026-12-06",
+        "p": 114.29
+      }
+    ],
+    "arwut-pro-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 104.44
+      }
+    ],
+    "arwut-bg3-edition-limited-wbc-x-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 114.29
+      }
+    ],
+    "arwut-bg5-edition-limited-wbc-x": [
+      {
+        "d": "2026-12-06",
+        "p": 114.29
+      }
+    ],
+    "athena-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 105.09
+      }
+    ],
+    "athena-vintage": [
+      {
+        "d": "2026-12-06",
+        "p": 105.09
+      }
+    ],
+    "bad-boy-accelerate-kids-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 32.81
+      }
+    ],
+    "bad-boy-alpha-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 72.22
+      }
+    ],
+    "bad-boy-omega-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 98.49
+      }
+    ],
+    "bad-boy-omega-kids-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 39.38
+      }
+    ],
+    "bad-boy-advanced-pro-kids-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 45.95
+      }
+    ],
+    "bad-boy-advanced-pro-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 78.79
+      }
+    ],
+    "bad-boy-strike-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 45.95
+      }
+    ],
+    "blegend-bado": [
+      {
+        "d": "2026-12-06",
+        "p": 64.6
+      }
+    ],
+    "blegend-bbg1-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 55.56
+      }
+    ],
+    "blegend-bgl221-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 58.14
+      }
+    ],
+    "blegend-bgl223": [
+      {
+        "d": "2026-12-06",
+        "p": 48.45
+      }
+    ],
+    "blegend-bgl32-ultimate": [
+      {
+        "d": "2026-12-06",
+        "p": 58.14
+      }
+    ],
+    "blegend-bgl32": [
+      {
+        "d": "2026-12-06",
+        "p": 58.14
+      }
+    ],
+    "blegend-bgllp-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 58.14
+      }
+    ],
+    "blegend-bgr": [
+      {
+        "d": "2026-12-06",
+        "p": 64.6
+      }
+    ],
+    "blegend-upstyle-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 58.14
+      }
+    ],
+    "blegend-diva": [
+      {
+        "d": "2026-12-06",
+        "p": 64.6
+      }
+    ],
+    "blegend-classic-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 29.07
+      }
+    ],
+    "blegend-mma-core": [
+      {
+        "d": "2026-12-06",
+        "p": 46.84
+      }
+    ],
+    "blegend-3x-champion-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 45.22
+      }
+    ],
+    "bloody-knuckles-clean-money-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 133.16
+      }
+    ],
+    "boon-competition-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 125
+      }
+    ],
+    "boon-classic-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 70
+      }
+    ],
+    "boon-mma-core": [
+      {
+        "d": "2026-12-06",
+        "p": 105
+      }
+    ],
+    "booster-bbg-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 42.12
+      }
+    ],
+    "booster-bglv3-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 86.5
+      }
+    ],
+    "booster-bglv9": [
+      {
+        "d": "2026-12-06",
+        "p": 73.97
+      }
+    ],
+    "booster-3-pro-shield": [
+      {
+        "d": "2026-12-06",
+        "p": 73.97
+      }
+    ],
+    "booster-war": [
+      {
+        "d": "2026-12-06",
+        "p": 86.5
+      }
+    ],
+    "booster-champion-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 35.59
+      }
+    ],
+    "booster-classic-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 46.44
+      }
+    ],
+    "booster-marble-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 46.44
+      }
+    ],
+    "booster-pro-v10-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 86.5
+      }
+    ],
+    "booster-darkside-v3": [
+      {
+        "d": "2026-12-06",
+        "p": 160.93
+      }
+    ],
+    "booster-bgvb3-fairtex-x": [
+      {
+        "d": "2026-12-06",
+        "p": 89.54
+      }
+    ],
+    "box-up-nation-vector": [
+      {
+        "d": "2026-12-06",
+        "p": 270
+      }
+    ],
+    "boxfituk-gilet-lucky-padded": [
+      {
+        "d": "2026-12-06",
+        "p": 51.78
+      }
+    ],
+    "boxia-italy-gbs-one": [
+      {
+        "d": "2026-12-06",
+        "p": 193.34
+      }
+    ],
+    "boxing-united-lujo-mexican-range-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 91.95
+      }
+    ],
+    "boxing-united-lujo-mexican-range": [
+      {
+        "d": "2026-12-06",
+        "p": 91.95
+      }
+    ],
+    "boxing-united-neon-ultra": [
+      {
+        "d": "2026-12-06",
+        "p": 91.95
+      }
+    ],
+    "boxing-united-neon-ultra-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 91.95
+      }
+    ],
+    "boxing-united-old-school": [
+      {
+        "d": "2026-12-06",
+        "p": 59.08
+      }
+    ],
+    "boxing-united-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 118.2
+      }
+    ],
+    "boxing-united-slugger": [
+      {
+        "d": "2026-12-06",
+        "p": 65.68
+      }
+    ],
+    "bravose-alpha-edition": [
+      {
+        "d": "2026-12-06",
+        "p": 51.78
+      }
+    ],
+    "bravose-alpha-metallic": [
+      {
+        "d": "2026-12-06",
+        "p": 45.31
+      }
+    ],
+    "bravose-alpha": [
+      {
+        "d": "2026-12-06",
+        "p": 45.31
+      }
+    ],
+    "bravose-2-0-armour": [
+      {
+        "d": "2026-12-06",
+        "p": 38.83
+      }
+    ],
+    "bravose-2-0-elite-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 103.58
+      }
+    ],
+    "bravose-2-0-elite-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 103.58
+      }
+    ],
+    "bravose-fearless-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 29.77
+      }
+    ],
+    "bravose-professional-rebellion-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 168.32
+      }
+    ],
+    "bravose-bbbofc-grip-horsehair-professional-titan-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 194.23
+      }
+    ],
+    "buakaw-bgl-gl3-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 96.9
+      }
+    ],
+    "buakaw-bgl-ul1-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 96.9
+      }
+    ],
+    "buakaw-bgl-w1-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 96.9
+      }
+    ],
+    "bytomic-axis-women": [
+      {
+        "d": "2026-12-06",
+        "p": 49.19
+      }
+    ],
+    "bytomic-axis-kids-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 47.9
+      }
+    ],
+    "bytomic-axis-v2-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 36.24
+      }
+    ],
+    "bytomic-axis-v2": [
+      {
+        "d": "2026-12-06",
+        "p": 51.78
+      }
+    ],
+    "bytomic-axis-v2-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 45.31
+      }
+    ],
+    "bytomic-axis-v2-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 50.49
+      }
+    ],
+    "bytomic-defender-point": [
+      {
+        "d": "2026-12-06",
+        "p": 50.49
+      }
+    ],
+    "bytomic-carbon-evo-performer-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 45.31
+      }
+    ],
+    "bytomic-redlabel": [
+      {
+        "d": "2026-12-06",
+        "p": 41.42
+      }
+    ],
+    "bytomic-redlabel-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 38.83
+      }
+    ],
+    "bytomic-redlabel-sparkle-women": [
+      {
+        "d": "2026-12-06",
+        "p": 32.36
+      }
+    ],
+    "bytomic-redlabel-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 49.19
+      }
+    ],
+    "campeon-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 189
+      }
+    ],
+    "carbon-claw-aero": [
+      {
+        "d": "2026-12-06",
+        "p": 60.85
+      }
+    ],
+    "carbon-claw-amt-club": [
+      {
+        "d": "2026-12-06",
+        "p": 77.03
+      }
+    ],
+    "carbon-claw-assault-v1-x-cross": [
+      {
+        "d": "2026-12-06",
+        "p": 58.9
+      }
+    ],
+    "carbon-claw-gx-3-impact-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 35.6
+      }
+    ],
+    "carbon-claw-gx-3-impact": [
+      {
+        "d": "2026-12-06",
+        "p": 40.13
+      }
+    ],
+    "carbon-claw-corbetti-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 147.6
+      }
+    ],
+    "carbon-claw-pro-x": [
+      {
+        "d": "2026-12-06",
+        "p": 147.6
+      }
+    ],
+    "carbon-claw-pro-razor": [
+      {
+        "d": "2026-12-06",
+        "p": 97.75
+      }
+    ],
+    "carbon-claw-rb7-recoil-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 114.58
+      }
+    ],
+    "carbon-claw-rb7-recoil": [
+      {
+        "d": "2026-12-06",
+        "p": 106.17
+      }
+    ],
+    "carbon-claw-rb7-recoil-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 114.58
+      }
+    ],
+    "carbon-claw-recoil-rj-7-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 55.67
+      }
+    ],
+    "carbon-claw-recoil-rx-7-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 95.16
+      }
+    ],
+    "carbon-claw-mx-7-recon": [
+      {
+        "d": "2026-12-06",
+        "p": 102.28
+      }
+    ],
+    "carbon-claw-sondaica-tigris-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 147.6
+      }
+    ],
+    "casanova-deluxe-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 195
+      }
+    ],
+    "casanova-thumb": [
+      {
+        "d": "2026-12-06",
+        "p": 195
+      }
+    ],
+    "casanova-professional": [
+      {
+        "d": "2026-12-06",
+        "p": 195
+      }
+    ],
+    "casanova-professional-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 169.99
+      }
+    ],
+    "casanova-professional-thumb-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 195
+      }
+    ],
+    "casanova-palm-professional-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 195
+      }
+    ],
+    "casanova-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 169.99
+      }
+    ],
+    "century-martial-arts-century": [
+      {
+        "d": "2026-12-06",
+        "p": 31.06
+      }
+    ],
+    "century-martial-arts-brave-century-iv": [
+      {
+        "d": "2026-12-06",
+        "p": 32.37
+      }
+    ],
+    "century-martial-arts-brave-century-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 51.78
+      }
+    ],
+    "century-martial-arts-c-gear-century-determination-punches": [
+      {
+        "d": "2026-12-06",
+        "p": 54.37
+      }
+    ],
+    "century-martial-arts-c-gear-century-determination-point-punches": [
+      {
+        "d": "2026-12-06",
+        "p": 71.21
+      }
+    ],
+    "cimac-classic-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 29.12
+      }
+    ],
+    "cleto-reyes-80th-anniversary": [
+      {
+        "d": "2026-12-06",
+        "p": 424.71
+      }
+    ],
+    "cleto-reyes-art-aztec-inspired-prison": [
+      {
+        "d": "2026-12-06",
+        "p": 394.93
+      }
+    ],
+    "cleto-reyes-cuff-elastic-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 157.61
+      }
+    ],
+    "cleto-reyes-blackmamba-competition-pro-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 164.18
+      }
+    ],
+    "cleto-reyes-blackmamba-pro-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 183.51
+      }
+    ],
+    "cleto-reyes-blackmamba-padding-pro-thumb-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 164.18
+      }
+    ],
+    "cleto-reyes-clock": [
+      {
+        "d": "2026-12-06",
+        "p": 54.99
+      }
+    ],
+    "cleto-reyes-art-dragon-prison": [
+      {
+        "d": "2026-12-06",
+        "p": 394.93
+      }
+    ],
+    "cleto-reyes-ce8-extra-padding": [
+      {
+        "d": "2026-12-06",
+        "p": 304.43
+      }
+    ],
+    "cleto-reyes-art-azteco-calendario-fiber-prison": [
+      {
+        "d": "2026-12-06",
+        "p": 320.03
+      }
+    ],
+    "cleto-reyes-art-fiber-prison-quetzalcoatl": [
+      {
+        "d": "2026-12-06",
+        "p": 320.03
+      }
+    ],
+    "cleto-reyes-global-punch": [
+      {
+        "d": "2026-12-06",
+        "p": 361.23
+      }
+    ],
+    "cleto-reyes-ce5-double-hero": [
+      {
+        "d": "2026-12-06",
+        "p": 343.46
+      }
+    ],
+    "cleto-reyes-ce5-double-hero-iron": [
+      {
+        "d": "2026-12-06",
+        "p": 335.65
+      }
+    ],
+    "cleto-reyes-ce5-double-hero-pearl": [
+      {
+        "d": "2026-12-06",
+        "p": 343.46
+      }
+    ],
+    "cleto-reyes-hero": [
+      {
+        "d": "2026-12-06",
+        "p": 371.62
+      }
+    ],
+    "cleto-reyes-high-precision": [
+      {
+        "d": "2026-12-06",
+        "p": 363.85
+      }
+    ],
+    "cleto-reyes-ce7-high-precision": [
+      {
+        "d": "2026-12-06",
+        "p": 320.03
+      }
+    ],
+    "cleto-reyes-fastening": [
+      {
+        "d": "2026-12-06",
+        "p": 372.91
+      }
+    ],
+    "cleto-reyes-only-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 325
+      }
+    ],
+    "cleto-reyes-around-wrap-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 187.74
+      }
+    ],
+    "cleto-reyes-edition-limited-metallic": [
+      {
+        "d": "2026-12-06",
+        "p": 446.72
+      }
+    ],
+    "cleto-reyes-edition-limited-pearl": [
+      {
+        "d": "2026-12-06",
+        "p": 378.09
+      }
+    ],
+    "cleto-reyes-pearl-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 376.95
+      }
+    ],
+    "cleto-reyes-pro-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 165.73
+      }
+    ],
+    "cleto-reyes-contest-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 301.69
+      }
+    ],
+    "cleto-reyes-cb2-professional-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 281.01
+      }
+    ],
+    "cleto-reyes-cb2-professional-wbc-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 401.84
+      }
+    ],
+    "cleto-reyes-edition-professional-wbc-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 419.53
+      }
+    ],
+    "cleto-reyes-safetec": [
+      {
+        "d": "2026-12-06",
+        "p": 301.69
+      }
+    ],
+    "cleto-reyes-cb4-safetec-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 281.01
+      }
+    ],
+    "cleto-reyes-contest-safetec-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 301.69
+      }
+    ],
+    "cleto-reyes-print-snake": [
+      {
+        "d": "2026-12-06",
+        "p": 410.46
+      }
+    ],
+    "cleto-reyes-contest-print-snake-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 419.53
+      }
+    ],
+    "cleto-reyes-ce6-mexican": [
+      {
+        "d": "2026-12-06",
+        "p": 368.04
+      }
+    ],
+    "cleto-reyes-ce6-sapphire": [
+      {
+        "d": "2026-12-06",
+        "p": 384.05
+      }
+    ],
+    "cleto-reyes-ce6": [
+      {
+        "d": "2026-12-06",
+        "p": 320.03
+      }
+    ],
+    "cleto-reyes-ce6-snake-steel": [
+      {
+        "d": "2026-12-06",
+        "p": 384.05
+      }
+    ],
+    "cleto-reyes-ce6-edition-wbc": [
+      {
+        "d": "2026-12-06",
+        "p": 426.2
+      }
+    ],
+    "cleto-reyes-ce6-edition-special": [
+      {
+        "d": "2026-12-06",
+        "p": 384.05
+      }
+    ],
+    "cleto-reyes-contest-traditional": [
+      {
+        "d": "2026-12-06",
+        "p": 332.77
+      }
+    ],
+    "cleto-reyes-ce4-traditional-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 296.62
+      }
+    ],
+    "cleto-reyes-ce4-edition-traditional-wbc": [
+      {
+        "d": "2026-12-06",
+        "p": 395.76
+      }
+    ],
+    "cleto-reyes-edition-pearl-special": [
+      {
+        "d": "2026-12-06",
+        "p": 376.95
+      }
+    ],
+    "cleto-reyes-edition-limited-wbc": [
+      {
+        "d": "2026-12-06",
+        "p": 420.16
+      }
+    ],
+    "cleto-reyes-edition-snake-special-steel": [
+      {
+        "d": "2026-12-06",
+        "p": 420.16
+      }
+    ],
+    "cleto-reyes-stunning": [
+      {
+        "d": "2026-12-06",
+        "p": 376.95
+      }
+    ],
+    "cleto-reyes-twisted": [
+      {
+        "d": "2026-12-06",
+        "p": 344.55
+      }
+    ],
+    "combat-arena-heritage-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 37.75
+      }
+    ],
+    "combat-arena-mma-core": [
+      {
+        "d": "2026-12-06",
+        "p": 37.75
+      }
+    ],
+    "combat-arena-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 75.55
+      }
+    ],
+    "combat-arena-sonar": [
+      {
+        "d": "2026-12-06",
+        "p": 43.1
+      }
+    ],
+    "combat-corner-professional-punchers-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 180
+      }
+    ],
+    "combat-corner-8-slip-traditional-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 99
+      }
+    ],
+    "combat-corner-ammy-tech-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 76
+      }
+    ],
+    "combat-corner-apfc-crnr-professional-tech-x-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 83
+      }
+    ],
+    "combat-corner-bare-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 52
+      }
+    ],
+    "combat-corner-c2-xtrafresh-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 38
+      }
+    ],
+    "combat-corner-c2-xtrafresh": [
+      {
+        "d": "2026-12-06",
+        "p": 49
+      }
+    ],
+    "combat-corner-c2-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 49
+      }
+    ],
+    "combat-corner-competition": [
+      {
+        "d": "2026-12-06",
+        "p": 116
+      }
+    ],
+    "combat-corner-tj1": [
+      {
+        "d": "2026-12-06",
+        "p": 250
+      }
+    ],
+    "combat-corner-competition-tm1": [
+      {
+        "d": "2026-12-06",
+        "p": 350
+      }
+    ],
+    "combat-corner-custom-hmit": [
+      {
+        "d": "2026-12-06",
+        "p": 225
+      }
+    ],
+    "combat-corner-elite-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 75
+      }
+    ],
+    "combat-corner-hmit-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 99
+      }
+    ],
+    "combat-corner-champion-hmit": [
+      {
+        "d": "2026-12-06",
+        "p": 149
+      }
+    ],
+    "combat-corner-hmit-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 139
+      }
+    ],
+    "combat-corner-hmit-lace-up-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 145
+      }
+    ],
+    "combat-corner-hmit-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 105
+      }
+    ],
+    "combat-corner-hmit-trainair": [
+      {
+        "d": "2026-12-06",
+        "p": 149
+      }
+    ],
+    "combat-corner-hwd": [
+      {
+        "d": "2026-12-06",
+        "p": 119
+      }
+    ],
+    "combat-corner-mma-core-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 65
+      }
+    ],
+    "combat-corner-krbon": [
+      {
+        "d": "2026-12-06",
+        "p": 60
+      }
+    ],
+    "combat-corner-little-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 39
+      }
+    ],
+    "combat-corner-mma-core": [
+      {
+        "d": "2026-12-06",
+        "p": 69
+      }
+    ],
+    "combat-corner-professional-tech-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 79
+      }
+    ],
+    "combat-corner-prime-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 89
+      }
+    ],
+    "combat-corner-2-0-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 119
+      }
+    ],
+    "combat-corner-prospect-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 55
+      }
+    ],
+    "combat-corner-prospect-kids-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 50
+      }
+    ],
+    "combat-corner-logo-no-recruit": [
+      {
+        "d": "2026-12-06",
+        "p": 39
+      }
+    ],
+    "combat-corner-s-class": [
+      {
+        "d": "2026-12-06",
+        "p": 99
+      }
+    ],
+    "combat-corner-pro-super-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 75
+      }
+    ],
+    "combat-corner-youngstar-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 44
+      }
+    ],
+    "combat-corner-youngstar-kids-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 48
+      }
+    ],
+    "combat-sports-gear-csg": [
+      {
+        "d": "2026-12-06",
+        "p": 29.56
+      }
+    ],
+    "danger-equipment-avatar-danger": [
+      {
+        "d": "2026-12-06",
+        "p": 104.44
+      }
+    ],
+    "danger-equipment-classic-danger": [
+      {
+        "d": "2026-12-06",
+        "p": 104.44
+      }
+    ],
+    "danger-equipment-2-0-danger-supermax": [
+      {
+        "d": "2026-12-06",
+        "p": 104.44
+      }
+    ],
+    "danger-equipment-danger-ultimate": [
+      {
+        "d": "2026-12-06",
+        "p": 124.14
+      }
+    ],
+    "dc-hhf": [
+      {
+        "d": "2026-12-06",
+        "p": 245
+      }
+    ],
+    "dc-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 179
+      }
+    ],
+    "di-nardo-water-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 594.06
+      }
+    ],
+    "di-nardo-classic-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 513.05
+      }
+    ],
+    "di-nardo-vintage-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 594.06
+      }
+    ],
+    "di-nardo-water": [
+      {
+        "d": "2026-12-06",
+        "p": 594.06
+      }
+    ],
+    "di-nardo-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 513.05
+      }
+    ],
+    "di-nardo-impattatore": [
+      {
+        "d": "2026-12-06",
+        "p": 621.06
+      }
+    ],
+    "di-nardo-bestia": [
+      {
+        "d": "2026-12-06",
+        "p": 621.06
+      }
+    ],
+    "di-nardo-supremo": [
+      {
+        "d": "2026-12-06",
+        "p": 621.06
+      }
+    ],
+    "di-nardo-furia": [
+      {
+        "d": "2026-12-06",
+        "p": 621.06
+      }
+    ],
+    "elion-extravagant": [
+      {
+        "d": "2026-12-06",
+        "p": 49.85
+      }
+    ],
+    "elion-arrogant-ball-cell-dragon-paris": [
+      {
+        "d": "2026-12-06",
+        "p": 322.43
+      }
+    ],
+    "elion-arrogant-ball-dragon-frieza-paris": [
+      {
+        "d": "2026-12-06",
+        "p": 322.43
+      }
+    ],
+    "elion-paris": [
+      {
+        "d": "2026-12-06",
+        "p": 89.74
+      }
+    ],
+    "elion-elegant-paris": [
+      {
+        "d": "2026-12-06",
+        "p": 205.89
+      }
+    ],
+    "elion-ball-dragon-elegant-gohan-paris": [
+      {
+        "d": "2026-12-06",
+        "p": 322.43
+      }
+    ],
+    "elion-extravagant-kakashi-naruto-x": [
+      {
+        "d": "2026-12-06",
+        "p": 77.68
+      }
+    ],
+    "elion-extravagant-naruto-x": [
+      {
+        "d": "2026-12-06",
+        "p": 77.68
+      }
+    ],
+    "elion-extravagant-naruto-sakura-x": [
+      {
+        "d": "2026-12-06",
+        "p": 77.68
+      }
+    ],
+    "empire-amateur-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 38.83
+      }
+    ],
+    "empire-contest-crixus-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 174.8
+      }
+    ],
+    "engage-adesanya-daily-paper-pro-tech-x": [
+      {
+        "d": "2026-12-06",
+        "p": 194.39
+      }
+    ],
+    "engage-e-series-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 52.54
+      }
+    ],
+    "engage-essential-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 65.65
+      }
+    ],
+    "engage-essential-grappling-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 65.65
+      }
+    ],
+    "engage-competition-pro-tech-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 194.39
+      }
+    ],
+    "engage-co-tuff-v2": [
+      {
+        "d": "2026-12-06",
+        "p": 78.79
+      }
+    ],
+    "engage-cuff-tuff-v2": [
+      {
+        "d": "2026-12-06",
+        "p": 64.99
+      }
+    ],
+    "engage-cuff-grappling-tuff-v2-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 52.51
+      }
+    ],
+    "engage-oakland-w-i-p": [
+      {
+        "d": "2026-12-06",
+        "p": 105.06
+      }
+    ],
+    "engage-grappling-oakland-w-i-p-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 78.79
+      }
+    ],
+    "everlast-1910-advanced": [
+      {
+        "d": "2026-12-06",
+        "p": 101.78
+      }
+    ],
+    "everlast-1910-advanced-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 131.33
+      }
+    ],
+    "everlast-1910-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 98.52
+      }
+    ],
+    "everlast-advanced-og-powerlock-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 98.49
+      }
+    ],
+    "everlast-amateur-comp": [
+      {
+        "d": "2026-12-06",
+        "p": 118.2
+      }
+    ],
+    "everlast-amatuer-competition": [
+      {
+        "d": "2026-12-06",
+        "p": 118.22
+      }
+    ],
+    "everlast-core-everstrike-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 36.12
+      }
+    ],
+    "everlast-elite": [
+      {
+        "d": "2026-12-06",
+        "p": 262.5
+      }
+    ],
+    "everlast-elite-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 179.99
+      }
+    ],
+    "everlast-mx-og": [
+      {
+        "d": "2026-12-06",
+        "p": 350
+      }
+    ],
+    "everlast-advanced-og-powerlock": [
+      {
+        "d": "2026-12-06",
+        "p": 98.52
+      }
+    ],
+    "everlast-og-powerlock-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 164.18
+      }
+    ],
+    "everlast-og-powder-powerlock-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 164.18
+      }
+    ],
+    "everlast-powerlock2": [
+      {
+        "d": "2026-12-06",
+        "p": 52.54
+      }
+    ],
+    "everlast-powerlock2-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 98.49
+      }
+    ],
+    "everlast-powerlock2-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 98.49
+      }
+    ],
+    "everlast-prospect2-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 36.09
+      }
+    ],
+    "everlast-protex": [
+      {
+        "d": "2026-12-06",
+        "p": 131.33
+      }
+    ],
+    "fairtex-collector-edition-yamantaka": [
+      {
+        "d": "2026-12-06",
+        "p": 219.99
+      }
+    ],
+    "fairtex-edition-heart-limited-warrior": [
+      {
+        "d": "2026-12-06",
+        "p": 249
+      }
+    ],
+    "fairtex-amateur-bgv27-competition": [
+      {
+        "d": "2026-12-06",
+        "p": 120
+      }
+    ],
+    "fairtex-tgt7-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 96.47
+      }
+    ],
+    "fairtex-beauty-survival": [
+      {
+        "d": "2026-12-06",
+        "p": 174.8
+      }
+    ],
+    "fairtex-bgv-urface": [
+      {
+        "d": "2026-12-06",
+        "p": 233.07
+      }
+    ],
+    "fairtex-bgv-the-heart-warrior": [
+      {
+        "d": "2026-12-06",
+        "p": 159.89
+      }
+    ],
+    "fairtex-bgv1-breathable": [
+      {
+        "d": "2026-12-06",
+        "p": 69.77
+      }
+    ],
+    "fairtex-bgv1-breathable-genuine": [
+      {
+        "d": "2026-12-06",
+        "p": 69.77
+      }
+    ],
+    "fairtex-bgv1-darkcloud-edition-limited": [
+      {
+        "d": "2026-12-06",
+        "p": 161.85
+      }
+    ],
+    "fairtex-bgv1-nation-prints": [
+      {
+        "d": "2026-12-06",
+        "p": 143.85
+      }
+    ],
+    "fairtex-bgv13-master": [
+      {
+        "d": "2026-12-06",
+        "p": 162.02
+      }
+    ],
+    "fairtex-baby-bgv14": [
+      {
+        "d": "2026-12-06",
+        "p": 110
+      }
+    ],
+    "fairtex-art-bgv14-grunge": [
+      {
+        "d": "2026-12-06",
+        "p": 129
+      }
+    ],
+    "fairtex-art-bgv14-japanese": [
+      {
+        "d": "2026-12-06",
+        "p": 129
+      }
+    ],
+    "fairtex-art-bgv14-korean": [
+      {
+        "d": "2026-12-06",
+        "p": 129
+      }
+    ],
+    "fairtex-art-bgv14-collections-microfibre-painter": [
+      {
+        "d": "2026-12-06",
+        "p": 143.85
+      }
+    ],
+    "fairtex-art-bgv14-collections-dot-microfibre-polka": [
+      {
+        "d": "2026-12-06",
+        "p": 143.85
+      }
+    ],
+    "fairtex-1964-art-bgv14-collections-microfibre-prism": [
+      {
+        "d": "2026-12-06",
+        "p": 143.85
+      }
+    ],
+    "fairtex-art-bgv14-collections-microfibre-wave": [
+      {
+        "d": "2026-12-06",
+        "p": 143.85
+      }
+    ],
+    "fairtex-art-bgv14-minimalist": [
+      {
+        "d": "2026-12-06",
+        "p": 129
+      }
+    ],
+    "fairtex-art-bgv14-op": [
+      {
+        "d": "2026-12-06",
+        "p": 129
+      }
+    ],
+    "fairtex-bgv14-painter": [
+      {
+        "d": "2026-12-06",
+        "p": 129
+      }
+    ],
+    "fairtex-bgv14-painter-pt": [
+      {
+        "d": "2026-12-06",
+        "p": 58.14
+      }
+    ],
+    "fairtex-bgv14-super": [
+      {
+        "d": "2026-12-06",
+        "p": 129
+      }
+    ],
+    "fairtex-bgv14-wr": [
+      {
+        "d": "2026-12-06",
+        "p": 110
+      }
+    ],
+    "fairtex-1964-art-bgv14b-op-prism": [
+      {
+        "d": "2026-12-06",
+        "p": 135.99
+      }
+    ],
+    "fairtex-art-bgv14blu-japanese": [
+      {
+        "d": "2026-12-06",
+        "p": 110
+      }
+    ],
+    "fairtex-art-bgv14r-minimalism": [
+      {
+        "d": "2026-12-06",
+        "p": 110
+      }
+    ],
+    "fairtex-bgv14sb-superblack": [
+      {
+        "d": "2026-12-06",
+        "p": 58.14
+      }
+    ],
+    "fairtex-bgv1c-microfibre-plus": [
+      {
+        "d": "2026-12-06",
+        "p": 116.41
+      }
+    ],
+    "fairtex-bgv1c-plus-gun-metallic": [
+      {
+        "d": "2026-12-06",
+        "p": 135.01
+      }
+    ],
+    "fairtex-bgv21-edition-legacy-limited": [
+      {
+        "d": "2026-12-06",
+        "p": 161.85
+      }
+    ],
+    "fairtex-beauty-bgv24-limited-survival": [
+      {
+        "d": "2026-12-06",
+        "p": 195
+      }
+    ],
+    "fairtex-beauty-bgv24-survival-wooden": [
+      {
+        "d": "2026-12-06",
+        "p": 193.34
+      }
+    ],
+    "fairtex-bgv26-harmony-limited-six": [
+      {
+        "d": "2026-12-06",
+        "p": 209
+      }
+    ],
+    "fairtex-bgv4-xl-fit": [
+      {
+        "d": "2026-12-06",
+        "p": 140.3
+      }
+    ],
+    "fairtex-bgv5-super": [
+      {
+        "d": "2026-12-06",
+        "p": 162.02
+      }
+    ],
+    "fairtex-edition-limited-pride": [
+      {
+        "d": "2026-12-06",
+        "p": 143.85
+      }
+    ],
+    "fairtex-bglg1-glory-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 116.28
+      }
+    ],
+    "fairtex-bglg3-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 125
+      }
+    ],
+    "fairtex-bgv-premium-resurrection": [
+      {
+        "d": "2026-12-06",
+        "p": 159.89
+      }
+    ],
+    "fairtex-bgv-premium-without-yamantaka": [
+      {
+        "d": "2026-12-06",
+        "p": 159.89
+      }
+    ],
+    "fairtex-bgv-premium-jungle": [
+      {
+        "d": "2026-12-06",
+        "p": 130.82
+      }
+    ],
+    "fairtex-bgv1-edition-limited-pride": [
+      {
+        "d": "2026-12-06",
+        "p": 72.68
+      }
+    ],
+    "fairtex-bgv1-one": [
+      {
+        "d": "2026-12-06",
+        "p": 90.44
+      }
+    ],
+    "fairtex-bgv11-day-edition-father-limited-without": [
+      {
+        "d": "2026-12-06",
+        "p": 66.86
+      }
+    ],
+    "fairtex-bgv14-korean-painter": [
+      {
+        "d": "2026-12-06",
+        "p": 58.14
+      }
+    ],
+    "fairtex-bgv14blu": [
+      {
+        "d": "2026-12-06",
+        "p": 58.14
+      }
+    ],
+    "fairtex-bgv14pt": [
+      {
+        "d": "2026-12-06",
+        "p": 58.14
+      }
+    ],
+    "fairtex-1829-art-bgv14wr-japanese-kanagawa-wave": [
+      {
+        "d": "2026-12-06",
+        "p": 58.14
+      }
+    ],
+    "fairtex-beauty-bgv24-included-not-survival-wooden": [
+      {
+        "d": "2026-12-06",
+        "p": 111.92
+      }
+    ],
+    "fairtex-bgv5": [
+      {
+        "d": "2026-12-06",
+        "p": 77.04
+      }
+    ],
+    "fairtex-bgvg1-edition-glory-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 116.28
+      }
+    ],
+    "fairtex-bgvg1-glory-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 116.28
+      }
+    ],
+    "fairtex-bgvg2-edition-glory-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 116.28
+      }
+    ],
+    "fairtex-bgvg3-glory-valco-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 125
+      }
+    ],
+    "fairtex-art-bgv14r-fiber-micro-minimalism": [
+      {
+        "d": "2026-12-06",
+        "p": 143.85
+      }
+    ],
+    "fairtex-art-fiber-micro-op-prism": [
+      {
+        "d": "2026-12-06",
+        "p": 143.85
+      }
+    ],
+    "fairtex-fiber-micro-painter": [
+      {
+        "d": "2026-12-06",
+        "p": 143.85
+      }
+    ],
+    "fairtex-bgv14pt-fiber-micro-painter": [
+      {
+        "d": "2026-12-06",
+        "p": 143.85
+      }
+    ],
+    "fairtex-antishock-bgv27": [
+      {
+        "d": "2026-12-06",
+        "p": 129.61
+      }
+    ],
+    "fairtex-including-not-urface": [
+      {
+        "d": "2026-12-06",
+        "p": 159.89
+      }
+    ],
+    "fairtex-bgv1-breathable-universal": [
+      {
+        "d": "2026-12-06",
+        "p": 139
+      }
+    ],
+    "fairtex-coaching-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 163.14
+      }
+    ],
+    "fairtex-cross-tgt7-trainer-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 56.69
+      }
+    ],
+    "fairtex-double-wrap-wrist-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 81.45
+      }
+    ],
+    "fairtex-2-day": [
+      {
+        "d": "2026-12-06",
+        "p": 159
+      }
+    ],
+    "fairtex-bgv11-day-edition-limited": [
+      {
+        "d": "2026-12-06",
+        "p": 163.55
+      }
+    ],
+    "fairtex-day": [
+      {
+        "d": "2026-12-06",
+        "p": 155
+      }
+    ],
+    "fairtex-f-day": [
+      {
+        "d": "2026-12-06",
+        "p": 161.85
+      }
+    ],
+    "fairtex-fgv13-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 110
+      }
+    ],
+    "fairtex-fiore": [
+      {
+        "d": "2026-12-06",
+        "p": 210
+      }
+    ],
+    "fairtex-edition-fiore-limited": [
+      {
+        "d": "2026-12-06",
+        "p": 237.62
+      }
+    ],
+    "fairtex-1-bgvg1-glory": [
+      {
+        "d": "2026-12-06",
+        "p": 124.14
+      }
+    ],
+    "fairtex-2-bgvg2-glory": [
+      {
+        "d": "2026-12-06",
+        "p": 143.85
+      }
+    ],
+    "fairtex-3-bgvg3-glory": [
+      {
+        "d": "2026-12-06",
+        "p": 137.28
+      }
+    ],
+    "fairtex-bgv3-glory": [
+      {
+        "d": "2026-12-06",
+        "p": 219
+      }
+    ],
+    "fairtex-bgv-premium-jubilee": [
+      {
+        "d": "2026-12-06",
+        "p": 130
+      }
+    ],
+    "fairtex-art-grunge": [
+      {
+        "d": "2026-12-06",
+        "p": 143.85
+      }
+    ],
+    "fairtex-bgv14y-grunge": [
+      {
+        "d": "2026-12-06",
+        "p": 135
+      }
+    ],
+    "fairtex-bgv26-harmony-without": [
+      {
+        "d": "2026-12-06",
+        "p": 103.2
+      }
+    ],
+    "fairtex-hitter": [
+      {
+        "d": "2026-12-06",
+        "p": 164.18
+      }
+    ],
+    "fairtex-bgv1-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 118.2
+      }
+    ],
+    "fairtex-art-collection-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 135
+      }
+    ],
+    "fairtex-collection-painter-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 135
+      }
+    ],
+    "fairtex-bgv14sb-solid-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 135
+      }
+    ],
+    "fairtex-competition-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 139.83
+      }
+    ],
+    "fairtex-bgv1c-plus-liquid-steel": [
+      {
+        "d": "2026-12-06",
+        "p": 115
+      }
+    ],
+    "fairtex-mexican": [
+      {
+        "d": "2026-12-06",
+        "p": 163.14
+      }
+    ],
+    "fairtex-bgv9c-plus-mexican": [
+      {
+        "d": "2026-12-06",
+        "p": 140
+      }
+    ],
+    "fairtex-bgv9c-plus-gun-metallic-mexican": [
+      {
+        "d": "2026-12-06",
+        "p": 140
+      }
+    ],
+    "fairtex-microfiber-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 135
+      }
+    ],
+    "fairtex-art-microfibre-minimalism": [
+      {
+        "d": "2026-12-06",
+        "p": 143.85
+      }
+    ],
+    "fairtex-bgv14r-minimalism": [
+      {
+        "d": "2026-12-06",
+        "p": 135
+      }
+    ],
+    "fairtex-fxb-bg-v2": [
+      {
+        "d": "2026-12-06",
+        "p": 171.73
+      }
+    ],
+    "fairtex-bgv1br-breathable": [
+      {
+        "d": "2026-12-06",
+        "p": 129.49
+      }
+    ],
+    "fairtex-bgv26-harmony": [
+      {
+        "d": "2026-12-06",
+        "p": 193.58
+      }
+    ],
+    "fairtex-art-bgv14wr-japanese": [
+      {
+        "d": "2026-12-06",
+        "p": 161.21
+      }
+    ],
+    "fairtex-art-bgv14r-minimalist": [
+      {
+        "d": "2026-12-06",
+        "p": 161.21
+      }
+    ],
+    "fairtex-bgv14-neon": [
+      {
+        "d": "2026-12-06",
+        "p": 135
+      }
+    ],
+    "fairtex-one": [
+      {
+        "d": "2026-12-06",
+        "p": 171.74
+      }
+    ],
+    "fairtex-one-x": [
+      {
+        "d": "2026-12-06",
+        "p": 137.28
+      }
+    ],
+    "fairtex-open-palm-thumb-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 81.45
+      }
+    ],
+    "fairtex-painter": [
+      {
+        "d": "2026-12-06",
+        "p": 145.66
+      }
+    ],
+    "fairtex-microfibre-painter": [
+      {
+        "d": "2026-12-06",
+        "p": 145.66
+      }
+    ],
+    "fairtex-bgv14bp-dot-polka": [
+      {
+        "d": "2026-12-06",
+        "p": 143.85
+      }
+    ],
+    "fairtex-bgv14sb-solid": [
+      {
+        "d": "2026-12-06",
+        "p": 135
+      }
+    ],
+    "fairtex-open-super-tgo3-thumb-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 80
+      }
+    ],
+    "fairtex-bgv5-locked-super-thumb": [
+      {
+        "d": "2026-12-06",
+        "p": 135
+      }
+    ],
+    "fairtex-super-tg03-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 89.99
+      }
+    ],
+    "fairtex-tgo3-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 107.9
+      }
+    ],
+    "fairtex-cross-trainer-tgt7-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 80
+      }
+    ],
+    "fairtex-bgv-xl-titan": [
+      {
+        "d": "2026-12-06",
+        "p": 155
+      }
+    ],
+    "fairtex-bgv1c-plus-universal": [
+      {
+        "d": "2026-12-06",
+        "p": 115
+      }
+    ],
+    "fairtex-bgv1-falcon-universal": [
+      {
+        "d": "2026-12-06",
+        "p": 165
+      }
+    ],
+    "fairtex-bgv1-edition-nation-prints-universal": [
+      {
+        "d": "2026-12-06",
+        "p": 145
+      }
+    ],
+    "fairtex-bgv1n-nation-prints-universal-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 100
+      }
+    ],
+    "fairtex-tight-fit-universal-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 95
+      }
+    ],
+    "fairtex-ur-face": [
+      {
+        "d": "2026-12-06",
+        "p": 209.76
+      }
+    ],
+    "fairtex-urface": [
+      {
+        "d": "2026-12-06",
+        "p": 226.82
+      }
+    ],
+    "fairtex-bgv16-women": [
+      {
+        "d": "2026-12-06",
+        "p": 129
+      }
+    ],
+    "fairtex-aape-edition-limited-x": [
+      {
+        "d": "2026-12-06",
+        "p": 249
+      }
+    ],
+    "fairtex-beast-movie-x": [
+      {
+        "d": "2026-12-06",
+        "p": 190
+      }
+    ],
+    "fairtex-booster-x": [
+      {
+        "d": "2026-12-06",
+        "p": 168.32
+      }
+    ],
+    "fairtex-story-x": [
+      {
+        "d": "2026-12-06",
+        "p": 130.82
+      }
+    ],
+    "fairtex-edition-limited-story-x": [
+      {
+        "d": "2026-12-06",
+        "p": 140
+      }
+    ],
+    "fairtex-bglg1-competition-glory-x-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 135
+      }
+    ],
+    "fairtex-bglg4-glory-x-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 135
+      }
+    ],
+    "fairtex-2023-bgvg3-edition-glory-x": [
+      {
+        "d": "2026-12-06",
+        "p": 149
+      }
+    ],
+    "fairtex-bgvg4-glory-x": [
+      {
+        "d": "2026-12-06",
+        "p": 149
+      }
+    ],
+    "fairtex-bglg2-edition-glory-limited-x-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 135
+      }
+    ],
+    "fairtex-bgv-lumpinee03-lumpinee-stadium-x": [
+      {
+        "d": "2026-12-06",
+        "p": 180
+      }
+    ],
+    "fairtex-bgv-lumpinee04-lumpinee-stadium-x": [
+      {
+        "d": "2026-12-06",
+        "p": 180
+      }
+    ],
+    "fairtex-denim-edition-limited-makers-matter-patchwork-x": [
+      {
+        "d": "2026-12-06",
+        "p": 130
+      }
+    ],
+    "fairtex-bgv1c-plus-edition-limited-milli-x": [
+      {
+        "d": "2026-12-06",
+        "p": 190
+      }
+    ],
+    "fairtex-championship-one-x": [
+      {
+        "d": "2026-12-06",
+        "p": 161.85
+      }
+    ],
+    "fairtex-bgv1-championship-one-x": [
+      {
+        "d": "2026-12-06",
+        "p": 145
+      }
+    ],
+    "fairtex-championship-fgv12-grappling-one-x-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 85
+      }
+    ],
+    "fairtex-mr-sabotage-one-x": [
+      {
+        "d": "2026-12-06",
+        "p": 150.42
+      }
+    ],
+    "fairtex-bgv-rajadamnern-premium-rajadamnern-x": [
+      {
+        "d": "2026-12-06",
+        "p": 190
+      }
+    ],
+    "fairtex-edition-kru-reversal-spirit-wai-x": [
+      {
+        "d": "2026-12-06",
+        "p": 140
+      }
+    ],
+    "fairtex-edition-enfield-limited-royal-x": [
+      {
+        "d": "2026-12-06",
+        "p": 189
+      }
+    ],
+    "fairtex-rws-x": [
+      {
+        "d": "2026-12-06",
+        "p": 130.82
+      }
+    ],
+    "fairtex-bgvr1-rws-x": [
+      {
+        "d": "2026-12-06",
+        "p": 135
+      }
+    ],
+    "fairtex-bgv1c-takeru-x": [
+      {
+        "d": "2026-12-06",
+        "p": 222.67
+      }
+    ],
+    "fairtex-atencio-heart-tom-warrior-x": [
+      {
+        "d": "2026-12-06",
+        "p": 210
+      }
+    ],
+    "fairtex-bgv-urface-x": [
+      {
+        "d": "2026-12-06",
+        "p": 210
+      }
+    ],
+    "fairtex-edition-limited-premium-yamantaka": [
+      {
+        "d": "2026-12-06",
+        "p": 210
+      }
+    ],
+    "fighting-big-logo-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 26.99
+      }
+    ],
+    "fighting-certified-ii-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 157.63
+      }
+    ],
+    "fighting-raptor-sap-wako": [
+      {
+        "d": "2026-12-06",
+        "p": 45.36
+      }
+    ],
+    "fighting-elite-sap": [
+      {
+        "d": "2026-12-06",
+        "p": 48.6
+      }
+    ],
+    "fighting-certified-fearless-ii-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "fighting-professional-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "fighting-professional": [
+      {
+        "d": "2026-12-06",
+        "p": 109.99
+      }
+    ],
+    "fighting-bag-core": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "fighting-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "fighting-logo": [
+      {
+        "d": "2026-12-06",
+        "p": 52.54
+      }
+    ],
+    "fighting-sap-shadow-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 49.68
+      }
+    ],
+    "fighting-gel-power-s2": [
+      {
+        "d": "2026-12-06",
+        "p": 159.99
+      }
+    ],
+    "fluory-muay-thai-crocodile-fluory": [
+      {
+        "d": "2026-12-06",
+        "p": 65
+      }
+    ],
+    "fluory-muay-thai-champange-fluory-luxury": [
+      {
+        "d": "2026-12-06",
+        "p": 70.91
+      }
+    ],
+    "fluory-muay-thai-fluory-pastel-premium": [
+      {
+        "d": "2026-12-06",
+        "p": 65
+      }
+    ],
+    "fly-bag-core": [
+      {
+        "d": "2026-12-06",
+        "p": 414.36
+      }
+    ],
+    "fly-halcyon": [
+      {
+        "d": "2026-12-06",
+        "p": 433.79
+      }
+    ],
+    "fly-kyo": [
+      {
+        "d": "2026-12-06",
+        "p": 433.79
+      }
+    ],
+    "fly-shadow-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 105
+      }
+    ],
+    "fly-lightning-superlace-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 460
+      }
+    ],
+    "fly-2-powder-pro-superlace-x-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 246.03
+      }
+    ],
+    "fly-2-metallic-pro-superlace-x-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 246.01
+      }
+    ],
+    "fly-2-pale-pro-superlace-x-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 246.01
+      }
+    ],
+    "fly-2-pine-pro-superlace-x-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 246.01
+      }
+    ],
+    "fly-pro-superlace-x2-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 246.01
+      }
+    ],
+    "fly-superlace-x-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 246.03
+      }
+    ],
+    "fly-superloop": [
+      {
+        "d": "2026-12-06",
+        "p": 517.94
+      }
+    ],
+    "fly-2-powder-pro-superloop-x": [
+      {
+        "d": "2026-12-06",
+        "p": 246.03
+      }
+    ],
+    "fly-2-metallic-pro-superloop-x": [
+      {
+        "d": "2026-12-06",
+        "p": 246.01
+      }
+    ],
+    "fly-2-pale-pro-superloop-x": [
+      {
+        "d": "2026-12-06",
+        "p": 246.01
+      }
+    ],
+    "fly-2-pine-pro-superloop-x": [
+      {
+        "d": "2026-12-06",
+        "p": 246.01
+      }
+    ],
+    "fly-pro-superloop-x2": [
+      {
+        "d": "2026-12-06",
+        "p": 246.01
+      }
+    ],
+    "fly-nude-superloop-team": [
+      {
+        "d": "2026-12-06",
+        "p": 123.01
+      }
+    ],
+    "fly-team": [
+      {
+        "d": "2026-12-06",
+        "p": 123
+      }
+    ],
+    "fumetsu-fmt1": [
+      {
+        "d": "2026-12-06",
+        "p": 110.05
+      }
+    ],
+    "glez-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 189
+      }
+    ],
+    "glez-carolina": [
+      {
+        "d": "2026-12-06",
+        "p": 225
+      }
+    ],
+    "green-hill-legend": [
+      {
+        "d": "2026-12-06",
+        "p": 112.13
+      }
+    ],
+    "guarded-combat-tek-9-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 58.46
+      }
+    ],
+    "hayabusa-e1-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 85.36
+      }
+    ],
+    "hayabusa-batroc-marvel": [
+      {
+        "d": "2026-12-06",
+        "p": 262.7
+      }
+    ],
+    "hayabusa-america-captain-classic-marvel": [
+      {
+        "d": "2026-12-06",
+        "p": 144.47
+      }
+    ],
+    "hayabusa-classic-deadpool-marvel": [
+      {
+        "d": "2026-12-06",
+        "p": 144.47
+      }
+    ],
+    "hayabusa-classic-fantastic-four-marvel": [
+      {
+        "d": "2026-12-06",
+        "p": 144.47
+      }
+    ],
+    "hayabusa-classic-marvel-wolverine": [
+      {
+        "d": "2026-12-06",
+        "p": 144.47
+      }
+    ],
+    "hayabusa-marvel-miles-morales": [
+      {
+        "d": "2026-12-06",
+        "p": 361.23
+      }
+    ],
+    "hayabusa-deadpool-marvel": [
+      {
+        "d": "2026-12-06",
+        "p": 335.37
+      }
+    ],
+    "hayabusa-hulk-marvel": [
+      {
+        "d": "2026-12-06",
+        "p": 335.37
+      }
+    ],
+    "hayabusa-iron-marvel": [
+      {
+        "d": "2026-12-06",
+        "p": 335.37
+      }
+    ],
+    "hayabusa-marvel-thor": [
+      {
+        "d": "2026-12-06",
+        "p": 335.37
+      }
+    ],
+    "hayabusa-champ-mayweather": [
+      {
+        "d": "2026-12-06",
+        "p": 160.49
+      }
+    ],
+    "hayabusa-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 243
+      }
+    ],
+    "hayabusa-horsehair-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 275.84
+      }
+    ],
+    "hayabusa-clay-s4": [
+      {
+        "d": "2026-12-06",
+        "p": 90.63
+      }
+    ],
+    "hayabusa-boba-fett-star-wars": [
+      {
+        "d": "2026-12-06",
+        "p": 295.54
+      }
+    ],
+    "hayabusa-sith-star-wars": [
+      {
+        "d": "2026-12-06",
+        "p": 335.37
+      }
+    ],
+    "hayabusa-edition-limited-t3": [
+      {
+        "d": "2026-12-06",
+        "p": 187.17
+      }
+    ],
+    "hayabusa-blossom-kanpeki-t3": [
+      {
+        "d": "2026-12-06",
+        "p": 220.01
+      }
+    ],
+    "hayabusa-lx-t3-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 151.04
+      }
+    ],
+    "hayabusa-lx-retro-t3-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 182.54
+      }
+    ],
+    "hayabusa-neon-t3-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 144.47
+      }
+    ],
+    "hayabusa-t3-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 107.2
+      }
+    ],
+    "hayabusa-t360-vintage": [
+      {
+        "d": "2026-12-06",
+        "p": 182.54
+      }
+    ],
+    "hayabusa-t3d": [
+      {
+        "d": "2026-12-06",
+        "p": 451.91
+      }
+    ],
+    "hayabusa-phantom-t3d": [
+      {
+        "d": "2026-12-06",
+        "p": 451.91
+      }
+    ],
+    "hayabusa-champ-mayweather-x": [
+      {
+        "d": "2026-12-06",
+        "p": 197.02
+      }
+    ],
+    "hayabusa-contender-mayweather-x": [
+      {
+        "d": "2026-12-06",
+        "p": 78.79
+      }
+    ],
+    "hayabusa-core-mayweather-x": [
+      {
+        "d": "2026-12-06",
+        "p": 59.08
+      }
+    ],
+    "hayabusa-america-captain-classic-marvel-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 144.47
+      }
+    ],
+    "hayabusa-classic-deadpool-marvel-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 144.47
+      }
+    ],
+    "hayabusa-classic-fantastic-four-marvel-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 144.47
+      }
+    ],
+    "hayabusa-classic-marvel-spiderman-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 144.47
+      }
+    ],
+    "hayabusa-classic-marvel-wolverine-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 144.47
+      }
+    ],
+    "hit-n-move-24oz-conditioning-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 257.68
+      }
+    ],
+    "hit-n-move-br-grip-plus-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 259
+      }
+    ],
+    "hit-n-move-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 259
+      }
+    ],
+    "hit-n-move-br-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 259
+      }
+    ],
+    "hit-n-move-grip-plus-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 259
+      }
+    ],
+    "hit-n-move-grip-plus-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 259
+      }
+    ],
+    "hit-n-move-compact": [
+      {
+        "d": "2026-12-06",
+        "p": 249
+      }
+    ],
+    "hit-n-move-hair-horse": [
+      {
+        "d": "2026-12-06",
+        "p": 257.67
+      }
+    ],
+    "hit-n-move-vector-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 259.44
+      }
+    ],
+    "hit-n-move-blades-edition-limeted-vector-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 269.3
+      }
+    ],
+    "king-pro-boxing-bm-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 46.71
+      }
+    ],
+    "king-pro-boxing-devil-hannya": [
+      {
+        "d": "2026-12-06",
+        "p": 128.53
+      }
+    ],
+    "king-pro-boxing-barong": [
+      {
+        "d": "2026-12-06",
+        "p": 64.6
+      }
+    ],
+    "king-pro-boxing-bg-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 73.19
+      }
+    ],
+    "king-pro-boxing-bg-10": [
+      {
+        "d": "2026-12-06",
+        "p": 70.42
+      }
+    ],
+    "king-pro-boxing-bg2": [
+      {
+        "d": "2026-12-06",
+        "p": 70.42
+      }
+    ],
+    "king-pro-boxing-air-bg3": [
+      {
+        "d": "2026-12-06",
+        "p": 70.42
+      }
+    ],
+    "king-pro-boxing-air-bg3-no": [
+      {
+        "d": "2026-12-06",
+        "p": 70.42
+      }
+    ],
+    "king-pro-boxing-bg4": [
+      {
+        "d": "2026-12-06",
+        "p": 70.42
+      }
+    ],
+    "king-pro-boxing-bg8": [
+      {
+        "d": "2026-12-06",
+        "p": 70.42
+      }
+    ],
+    "king-pro-boxing-laces3-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 103.2
+      }
+    ],
+    "king-pro-boxing-laces4-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 104.33
+      }
+    ],
+    "king-pro-boxing-laces5-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 103.2
+      }
+    ],
+    "king-pro-boxing-5-air-mesh": [
+      {
+        "d": "2026-12-06",
+        "p": 74.32
+      }
+    ],
+    "king-pro-boxing-platinum1-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 99.49
+      }
+    ],
+    "king-pro-boxing-platinum2-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 99.49
+      }
+    ],
+    "king-pro-boxing-platinum3-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 99.49
+      }
+    ],
+    "king-pro-boxing-platinum4-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 99.49
+      }
+    ],
+    "king-pro-boxing-snake": [
+      {
+        "d": "2026-12-06",
+        "p": 95.77
+      }
+    ],
+    "king-pro-boxing-10-star": [
+      {
+        "d": "2026-12-06",
+        "p": 74.32
+      }
+    ],
+    "king-pro-boxing-14-star": [
+      {
+        "d": "2026-12-06",
+        "p": 74.32
+      }
+    ],
+    "king-pro-boxing-15-star": [
+      {
+        "d": "2026-12-06",
+        "p": 78.26
+      }
+    ],
+    "king-pro-boxing-16-star": [
+      {
+        "d": "2026-12-06",
+        "p": 74.32
+      }
+    ],
+    "king-pro-boxing-17-star": [
+      {
+        "d": "2026-12-06",
+        "p": 85.69
+      }
+    ],
+    "king-pro-boxing-19-star": [
+      {
+        "d": "2026-12-06",
+        "p": 74.32
+      }
+    ],
+    "king-pro-boxing-mesh2-star": [
+      {
+        "d": "2026-12-06",
+        "p": 70.42
+      }
+    ],
+    "king-pro-boxing-mesh3-star": [
+      {
+        "d": "2026-12-06",
+        "p": 70.42
+      }
+    ],
+    "king-pro-boxing-mesh4-star": [
+      {
+        "d": "2026-12-06",
+        "p": 70.42
+      }
+    ],
+    "king-pro-boxing-mesh6-star": [
+      {
+        "d": "2026-12-06",
+        "p": 66.54
+      }
+    ],
+    "king-pro-boxing-mesh7-star": [
+      {
+        "d": "2026-12-06",
+        "p": 66.54
+      }
+    ],
+    "king-pro-boxing-star1": [
+      {
+        "d": "2026-12-06",
+        "p": 78.26
+      }
+    ],
+    "king-pro-boxing-star2": [
+      {
+        "d": "2026-12-06",
+        "p": 70.42
+      }
+    ],
+    "king-pro-boxing-star3": [
+      {
+        "d": "2026-12-06",
+        "p": 77.68
+      }
+    ],
+    "king-pro-boxing-star4": [
+      {
+        "d": "2026-12-06",
+        "p": 70.42
+      }
+    ],
+    "king-pro-boxing-star5": [
+      {
+        "d": "2026-12-06",
+        "p": 70.42
+      }
+    ],
+    "king-pro-boxing-star6": [
+      {
+        "d": "2026-12-06",
+        "p": 70.42
+      }
+    ],
+    "king-pro-boxing-star7": [
+      {
+        "d": "2026-12-06",
+        "p": 70.42
+      }
+    ],
+    "king-pro-boxing-star8": [
+      {
+        "d": "2026-12-06",
+        "p": 74.32
+      }
+    ],
+    "king-pro-boxing-thor": [
+      {
+        "d": "2026-12-06",
+        "p": 66.54
+      }
+    ],
+    "king-pro-boxing-hexagon-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 46.44
+      }
+    ],
+    "king-pro-boxing-bg-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 91.81
+      }
+    ],
+    "king-pro-boxing-2-revo-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 59.41
+      }
+    ],
+    "king-pro-boxing-4-revo": [
+      {
+        "d": "2026-12-06",
+        "p": 74.53
+      }
+    ],
+    "king-pro-boxing-5-revo": [
+      {
+        "d": "2026-12-06",
+        "p": 74.53
+      }
+    ],
+    "kronk-classic-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "kronk-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 144.5
+      }
+    ],
+    "kronk-tri-fold-wallet": [
+      {
+        "d": "2026-12-06",
+        "p": 38.83
+      }
+    ],
+    "leone-1947-47-italy-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 42.67
+      }
+    ],
+    "leone-1947-2-professional-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 42.67
+      }
+    ],
+    "leone-1947-thunder-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 31.98
+      }
+    ],
+    "leone-1947-contest": [
+      {
+        "d": "2026-12-06",
+        "p": 97.11
+      }
+    ],
+    "leone-1947-gn059d": [
+      {
+        "d": "2026-12-06",
+        "p": 48.51
+      }
+    ],
+    "leone-1947-goat": [
+      {
+        "d": "2026-12-06",
+        "p": 194.32
+      }
+    ],
+    "leone-1947-goat-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 194.32
+      }
+    ],
+    "leone-1947-haka": [
+      {
+        "d": "2026-12-06",
+        "p": 48.51
+      }
+    ],
+    "leone-1947-iconic": [
+      {
+        "d": "2026-12-06",
+        "p": 64.06
+      }
+    ],
+    "leone-1947-idol": [
+      {
+        "d": "2026-12-06",
+        "p": 48.51
+      }
+    ],
+    "leone-1947-italy": [
+      {
+        "d": "2026-12-06",
+        "p": 87.39
+      }
+    ],
+    "leone-1947-legionarivs": [
+      {
+        "d": "2026-12-06",
+        "p": 67.95
+      }
+    ],
+    "leone-1947-instinct-primal": [
+      {
+        "d": "2026-12-06",
+        "p": 51.42
+      }
+    ],
+    "leone-1947-prodigy": [
+      {
+        "d": "2026-12-06",
+        "p": 102.94
+      }
+    ],
+    "leone-1947-2-professional": [
+      {
+        "d": "2026-12-06",
+        "p": 93.22
+      }
+    ],
+    "leone-1947-fluo-performance-revo": [
+      {
+        "d": "2026-12-06",
+        "p": 141.83
+      }
+    ],
+    "leone-1947-gn114": [
+      {
+        "d": "2026-12-06",
+        "p": 85.45
+      }
+    ],
+    "leone-1947-thunder": [
+      {
+        "d": "2026-12-06",
+        "p": 38.79
+      }
+    ],
+    "leone-1947-tone-x": [
+      {
+        "d": "2026-12-06",
+        "p": 48.51
+      }
+    ],
+    "leone-1947-urban": [
+      {
+        "d": "2026-12-06",
+        "p": 48.51
+      }
+    ],
+    "leone-1947-wako": [
+      {
+        "d": "2026-12-06",
+        "p": 77.67
+      }
+    ],
+    "leone-1947-dolly-gn01dn-x": [
+      {
+        "d": "2026-12-06",
+        "p": 67.95
+      }
+    ],
+    "leone-1947-conquest": [
+      {
+        "d": "2026-12-06",
+        "p": 111.63
+      }
+    ],
+    "leone-1947-basic-fit": [
+      {
+        "d": "2026-12-06",
+        "p": 29.07
+      }
+    ],
+    "leone-1947-47-italy": [
+      {
+        "d": "2026-12-06",
+        "p": 111.63
+      }
+    ],
+    "leone-1947-bubbly-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 42.67
+      }
+    ],
+    "leone-1947-iconic-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 42.67
+      }
+    ],
+    "leone-1947-thunder-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 35.87
+      }
+    ],
+    "leone-1947-edition-hybrid-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 62.14
+      }
+    ],
+    "leone-1947-edition": [
+      {
+        "d": "2026-12-06",
+        "p": 63.44
+      }
+    ],
+    "leone-1947-contact-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 49.08
+      }
+    ],
+    "leone-1947-dna-hybrid-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 64.73
+      }
+    ],
+    "leone-1947-dna-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 64.73
+      }
+    ],
+    "leone-1947-flash": [
+      {
+        "d": "2026-12-06",
+        "p": 47.9
+      }
+    ],
+    "leone-1947-maori": [
+      {
+        "d": "2026-12-06",
+        "p": 63.44
+      }
+    ],
+    "leone-1947-classico-romeo-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 278.39
+      }
+    ],
+    "leone-1947-romeo-vintage-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 525.44
+      }
+    ],
+    "leone-1947-shock": [
+      {
+        "d": "2026-12-06",
+        "p": 103.58
+      }
+    ],
+    "leone-1947-contest-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 31.21
+      }
+    ],
+    "leone-1947-dna-thumb-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 48.51
+      }
+    ],
+    "leone-1947-ii-legionarius-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 42.67
+      }
+    ],
+    "leone-1947-cage-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 58.23
+      }
+    ],
+    "leone-1947-competition-instinct-primal-thumb-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 48.51
+      }
+    ],
+    "leone-1947-instinct-primal-thumb-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 58.23
+      }
+    ],
+    "leone-1947-thunder-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 36.84
+      }
+    ],
+    "leone-1947-fluo-revo": [
+      {
+        "d": "2026-12-06",
+        "p": 144.47
+      }
+    ],
+    "lvl-up-bg": [
+      {
+        "d": "2026-12-06",
+        "p": 54.91
+      }
+    ],
+    "lvl-up-1-bg-stadium": [
+      {
+        "d": "2026-12-06",
+        "p": 54.91
+      }
+    ],
+    "lvl-up-2-bg-stadium": [
+      {
+        "d": "2026-12-06",
+        "p": 54.91
+      }
+    ],
+    "manto-impact": [
+      {
+        "d": "2026-12-06",
+        "p": 76.4
+      }
+    ],
+    "masters-wako": [
+      {
+        "d": "2026-12-06",
+        "p": 48.6
+      }
+    ],
+    "mk1-select-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 175.2
+      }
+    ],
+    "mongkol-bgm01": [
+      {
+        "d": "2026-12-06",
+        "p": 102.94
+      }
+    ],
+    "mongkol-bgm04-premium": [
+      {
+        "d": "2026-12-06",
+        "p": 119.78
+      }
+    ],
+    "morgan-1918-heritage": [
+      {
+        "d": "2026-12-06",
+        "p": 98.52
+      }
+    ],
+    "morgan-1918-heritage-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 65.68
+      }
+    ],
+    "morgan-alpha": [
+      {
+        "d": "2026-12-06",
+        "p": 52.54
+      }
+    ],
+    "morgan-alpha-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 39.4
+      }
+    ],
+    "morgan-b2-bomber": [
+      {
+        "d": "2026-12-06",
+        "p": 65.68
+      }
+    ],
+    "morgan-b2-bomber-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 32.84
+      }
+    ],
+    "morgan-b2-bomber-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 45.97
+      }
+    ],
+    "morgan-bkk-ready": [
+      {
+        "d": "2026-12-06",
+        "p": 45.97
+      }
+    ],
+    "morgan-classic-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 22.98
+      }
+    ],
+    "morgan-elite": [
+      {
+        "d": "2026-12-06",
+        "p": 59.11
+      }
+    ],
+    "morgan-curved-pre-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 22.98
+      }
+    ],
+    "morgan-guard-ultra": [
+      {
+        "d": "2026-12-06",
+        "p": 39.4
+      }
+    ],
+    "morgan-classic-v2": [
+      {
+        "d": "2026-12-06",
+        "p": 32.84
+      }
+    ],
+    "morgan-classic-v2-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 29.55
+      }
+    ],
+    "morgan-endurance-pro-v2": [
+      {
+        "d": "2026-12-06",
+        "p": 39.4
+      }
+    ],
+    "morgan-v2": [
+      {
+        "d": "2026-12-06",
+        "p": 65.68
+      }
+    ],
+    "morgan-v2-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 36.12
+      }
+    ],
+    "morgan-knight": [
+      {
+        "d": "2026-12-06",
+        "p": 65.68
+      }
+    ],
+    "nyt-classic-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 118.2
+      }
+    ],
+    "nyt-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 111.63
+      }
+    ],
+    "nyt-staple": [
+      {
+        "d": "2026-12-06",
+        "p": 59.08
+      }
+    ],
+    "nyt-staple-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 52.51
+      }
+    ],
+    "nyt-star": [
+      {
+        "d": "2026-12-06",
+        "p": 118.2
+      }
+    ],
+    "nyt-mma-core": [
+      {
+        "d": "2026-12-06",
+        "p": 105.06
+      }
+    ],
+    "nyt-nytmare-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 45.95
+      }
+    ],
+    "nyt-nytmare-kids-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 45.95
+      }
+    ],
+    "okami-fightwear-air-okami-tec": [
+      {
+        "d": "2026-12-06",
+        "p": 114.91
+      }
+    ],
+    "phantom-athletics-apex-army": [
+      {
+        "d": "2026-12-06",
+        "p": 64.8
+      }
+    ],
+    "phantom-athletics-apex-city": [
+      {
+        "d": "2026-12-06",
+        "p": 70.2
+      }
+    ],
+    "phantom-athletics-apex-neon": [
+      {
+        "d": "2026-12-06",
+        "p": 29.15
+      }
+    ],
+    "phantom-athletics-apex-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 108
+      }
+    ],
+    "phantom-athletics-apex-winter": [
+      {
+        "d": "2026-12-06",
+        "p": 64.8
+      }
+    ],
+    "phantom-athletics-apex": [
+      {
+        "d": "2026-12-06",
+        "p": 42.11
+      }
+    ],
+    "phantom-athletics-apex-speed": [
+      {
+        "d": "2026-12-06",
+        "p": 32.39
+      }
+    ],
+    "phantom-athletics-bg1": [
+      {
+        "d": "2026-12-06",
+        "p": 97.2
+      }
+    ],
+    "phantom-athletics-tiger": [
+      {
+        "d": "2026-12-06",
+        "p": 42.11
+      }
+    ],
+    "phantom-athletics-army-atf-elite": [
+      {
+        "d": "2026-12-06",
+        "p": 43.19
+      }
+    ],
+    "phantom-athletics-atf-edition-elite": [
+      {
+        "d": "2026-12-06",
+        "p": 86.4
+      }
+    ],
+    "phantom-athletics-atf-elite": [
+      {
+        "d": "2026-12-06",
+        "p": 86.4
+      }
+    ],
+    "phantom-athletics-elite": [
+      {
+        "d": "2026-12-06",
+        "p": 108
+      }
+    ],
+    "phantom-athletics-army-squad": [
+      {
+        "d": "2026-12-06",
+        "p": 64.8
+      }
+    ],
+    "phantom-athletics-squad": [
+      {
+        "d": "2026-12-06",
+        "p": 32.39
+      }
+    ],
+    "phantom-athletics-galaxy": [
+      {
+        "d": "2026-12-06",
+        "p": 64.8
+      }
+    ],
+    "phantom-athletics-eagle-german": [
+      {
+        "d": "2026-12-06",
+        "p": 64.8
+      }
+    ],
+    "phantom-athletics-germany": [
+      {
+        "d": "2026-12-06",
+        "p": 64.8
+      }
+    ],
+    "phantom-athletics-hawaii": [
+      {
+        "d": "2026-12-06",
+        "p": 64.8
+      }
+    ],
+    "phantom-athletics-4-bg-kpb-revo": [
+      {
+        "d": "2026-12-06",
+        "p": 64.8
+      }
+    ],
+    "phantom-athletics-1-king-kpb-pro-spartan": [
+      {
+        "d": "2026-12-06",
+        "p": 135
+      }
+    ],
+    "phantom-athletics-mexico-titan": [
+      {
+        "d": "2026-12-06",
+        "p": 97.2
+      }
+    ],
+    "phantom-athletics-mexico": [
+      {
+        "d": "2026-12-06",
+        "p": 58.31
+      }
+    ],
+    "phantom-athletics-edition-mt-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 64.8
+      }
+    ],
+    "phantom-athletics-mt-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 64.8
+      }
+    ],
+    "phantom-athletics-army": [
+      {
+        "d": "2026-12-06",
+        "p": 75.6
+      }
+    ],
+    "phantom-athletics-frost": [
+      {
+        "d": "2026-12-06",
+        "p": 75.6
+      }
+    ],
+    "phantom-athletics-edition-limited": [
+      {
+        "d": "2026-12-06",
+        "p": 52.91
+      }
+    ],
+    "phantom-athletics-prime": [
+      {
+        "d": "2026-12-06",
+        "p": 108
+      }
+    ],
+    "phantom-athletics-raider": [
+      {
+        "d": "2026-12-06",
+        "p": 64.8
+      }
+    ],
+    "phantom-athletics-reaper": [
+      {
+        "d": "2026-12-06",
+        "p": 53.99
+      }
+    ],
+    "phantom-athletics-pro-riot": [
+      {
+        "d": "2026-12-06",
+        "p": 86.4
+      }
+    ],
+    "phantom-athletics-serious": [
+      {
+        "d": "2026-12-06",
+        "p": 64.8
+      }
+    ],
+    "phantom-athletics-ultra": [
+      {
+        "d": "2026-12-06",
+        "p": 64.8
+      }
+    ],
+    "phantom-athletics-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 45.35
+      }
+    ],
+    "phantom-athletics-apex-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 53.99
+      }
+    ],
+    "phantom-athletics-classic-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 53.99
+      }
+    ],
+    "phantom-athletics-apex-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 32.39
+      }
+    ],
+    "phantom-athletics-apex-hybrid-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 43.19
+      }
+    ],
+    "phantom-athletics-apex-army-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 53.99
+      }
+    ],
+    "phantom-athletics-apex-city-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 59.39
+      }
+    ],
+    "phantom-athletics-apex-neon-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 32.39
+      }
+    ],
+    "phantom-athletics-apex-winter-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 37.79
+      }
+    ],
+    "phantom-athletics-tiger-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 38.87
+      }
+    ],
+    "phantom-athletics-elite-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 86.4
+      }
+    ],
+    "phantom-athletics-army-squad-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 64.8
+      }
+    ],
+    "phantom-athletics-squad-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 64.8
+      }
+    ],
+    "phantom-athletics-galaxy-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 64.8
+      }
+    ],
+    "phantom-athletics-eagle-german-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 64.8
+      }
+    ],
+    "phantom-athletics-germany-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 64.8
+      }
+    ],
+    "phantom-athletics-mexico-titan-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 86.4
+      }
+    ],
+    "phantom-athletics-mexico-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 51.83
+      }
+    ],
+    "phantom-athletics-prime-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 97.2
+      }
+    ],
+    "phantom-athletics-raider-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 59.39
+      }
+    ],
+    "phantom-athletics-edition-riot-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 64.8
+      }
+    ],
+    "phantom-athletics-riot-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 64.8
+      }
+    ],
+    "phantom-athletics-pro-riot-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 75.6
+      }
+    ],
+    "phantom-athletics-serious-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 64.8
+      }
+    ],
+    "phantom-athletics-prime-sandsack-boxhandschuhe": [
+      {
+        "d": "2026-12-06",
+        "p": 97.2
+      }
+    ],
+    "phantom-athletics-prime-sandsack-handschuhe-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 75.6
+      }
+    ],
+    "phantom-athletics-army-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 64.8
+      }
+    ],
+    "phantom-athletics-frost-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 64.8
+      }
+    ],
+    "phantom-athletics-edition-limited-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 64.8
+      }
+    ],
+    "phantom-athletics-mma-core": [
+      {
+        "d": "2026-12-06",
+        "p": 64.8
+      }
+    ],
+    "phenom-bm-110-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 161.86
+      }
+    ],
+    "phenom-bm-50-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 161.86
+      }
+    ],
+    "phenom-s4": [
+      {
+        "d": "2026-12-06",
+        "p": 123
+      }
+    ],
+    "phenom-xdf-210-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 207.17
+      }
+    ],
+    "phenom-fg-10s": [
+      {
+        "d": "2026-12-06",
+        "p": 97.12
+      }
+    ],
+    "phenom-s-4": [
+      {
+        "d": "2026-12-06",
+        "p": 123.01
+      }
+    ],
+    "phenom-sg-235-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 323.72
+      }
+    ],
+    "phenom-sg-235s": [
+      {
+        "d": "2026-12-06",
+        "p": 323.72
+      }
+    ],
+    "phenom-xdf-210": [
+      {
+        "d": "2026-12-06",
+        "p": 207.18
+      }
+    ],
+    "phenom-xdt-210-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 194.23
+      }
+    ],
+    "phenom-compact-xdt-210s": [
+      {
+        "d": "2026-12-06",
+        "p": 194.23
+      }
+    ],
+    "pitbull-contrast": [
+      {
+        "d": "2026-12-06",
+        "p": 78.79
+      }
+    ],
+    "pitbull-mma-core": [
+      {
+        "d": "2026-12-06",
+        "p": 65.65
+      }
+    ],
+    "pitbull-pure-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 105.06
+      }
+    ],
+    "playerz-icon-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 103.58
+      }
+    ],
+    "playerz-element": [
+      {
+        "d": "2026-12-06",
+        "p": 31.06
+      }
+    ],
+    "playerz-element-kids-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 25.88
+      }
+    ],
+    "playerz-element-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 31.06
+      }
+    ],
+    "playerz-spartech-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 36.24
+      }
+    ],
+    "playerz-power-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 62.14
+      }
+    ],
+    "playerz-protech-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 62.14
+      }
+    ],
+    "playerz-protech": [
+      {
+        "d": "2026-12-06",
+        "p": 72.5
+      }
+    ],
+    "playerz-protech-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 51.78
+      }
+    ],
+    "playerz-spartech-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 31.06
+      }
+    ],
+    "playerz-spartech": [
+      {
+        "d": "2026-12-06",
+        "p": 56.96
+      }
+    ],
+    "playerz-neon-spartech": [
+      {
+        "d": "2026-12-06",
+        "p": 56.96
+      }
+    ],
+    "playerz-spartech-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 56.96
+      }
+    ],
+    "playerz-neon-spartech-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 56.96
+      }
+    ],
+    "playerz-spartech-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 51.78
+      }
+    ],
+    "playerz-neon-spartech-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 51.78
+      }
+    ],
+    "playerz-pro-spartech-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 31.06
+      }
+    ],
+    "pound4pound-boxing-4-air-coach-pocket-pound": [
+      {
+        "d": "2026-12-06",
+        "p": 155.37
+      }
+    ],
+    "primo-2-0-champion-emblem": [
+      {
+        "d": "2026-12-06",
+        "p": 125
+      }
+    ],
+    "primo-2-0-emblem-mayan": [
+      {
+        "d": "2026-12-06",
+        "p": 125
+      }
+    ],
+    "primo-2-0-emblem-mercury": [
+      {
+        "d": "2026-12-06",
+        "p": 125
+      }
+    ],
+    "primo-2-0-emblem-seraph": [
+      {
+        "d": "2026-12-06",
+        "p": 125
+      }
+    ],
+    "primo-mamba-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 140
+      }
+    ],
+    "primo-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 140
+      }
+    ],
+    "pro-corner-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 98.49
+      }
+    ],
+    "pro-corner-classic-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 98.49
+      }
+    ],
+    "pro-corner-premium": [
+      {
+        "d": "2026-12-06",
+        "p": 118.2
+      }
+    ],
+    "pro-corner-premium-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 118.2
+      }
+    ],
+    "pro-mex-combatiente-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 119.99
+      }
+    ],
+    "pro-mex-professional-v3-0-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "pro-mex-edge-professional-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "pro-mex-professional-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 54.99
+      }
+    ],
+    "pro-mex-professional-v3-0-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "pro-mex-3-0-professional": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "pro-box-collection-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 36.24
+      }
+    ],
+    "pro-box-club-senior": [
+      {
+        "d": "2026-12-06",
+        "p": 36.24
+      }
+    ],
+    "pro-box-essential-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 77.68
+      }
+    ],
+    "pro-box-ii-pre-shaped-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 31.06
+      }
+    ],
+    "pro-box-champ-ii": [
+      {
+        "d": "2026-12-06",
+        "p": 52.43
+      }
+    ],
+    "pro-box-club-essential": [
+      {
+        "d": "2026-12-06",
+        "p": 32.36
+      }
+    ],
+    "pro-box-club-ii": [
+      {
+        "d": "2026-12-06",
+        "p": 32.36
+      }
+    ],
+    "pro-box-coach": [
+      {
+        "d": "2026-12-06",
+        "p": 129.48
+      }
+    ],
+    "pro-box-coachspar-ii": [
+      {
+        "d": "2026-12-06",
+        "p": 129.48
+      }
+    ],
+    "pro-box-giant-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 93.87
+      }
+    ],
+    "pro-box-bag-core": [
+      {
+        "d": "2026-12-06",
+        "p": 31.06
+      }
+    ],
+    "pro-box-essential-ii": [
+      {
+        "d": "2026-12-06",
+        "p": 69.91
+      }
+    ],
+    "pro-box-essential-ii-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 77.68
+      }
+    ],
+    "pro-box-ii-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 90.63
+      }
+    ],
+    "pro-box-club-essential-ii": [
+      {
+        "d": "2026-12-06",
+        "p": 41.94
+      }
+    ],
+    "pro-box-club-essentials-ii-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 34.95
+      }
+    ],
+    "pro-box-signature-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 90.63
+      }
+    ],
+    "pro-box-super": [
+      {
+        "d": "2026-12-06",
+        "p": 81.56
+      }
+    ],
+    "pro-box-pro-spar": [
+      {
+        "d": "2026-12-06",
+        "p": 67.97
+      }
+    ],
+    "pro-box-club-essentials-senior": [
+      {
+        "d": "2026-12-06",
+        "p": 32.62
+      }
+    ],
+    "pro-box-club-essentials": [
+      {
+        "d": "2026-12-06",
+        "p": 46.6
+      }
+    ],
+    "pro-box-essential-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 41.42
+      }
+    ],
+    "pro-box-super-spar": [
+      {
+        "d": "2026-12-06",
+        "p": 90.63
+      }
+    ],
+    "proboxing-80-adidas-hybrid": [
+      {
+        "d": "2026-12-06",
+        "p": 34.99
+      }
+    ],
+    "proboxing-foam-punch": [
+      {
+        "d": "2026-12-06",
+        "p": 34.99
+      }
+    ],
+    "proboxing-bruce-kenpo-lee-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "proboxing-thaismai-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 129.99
+      }
+    ],
+    "proboxing-thaismai": [
+      {
+        "d": "2026-12-06",
+        "p": 129.99
+      }
+    ],
+    "proboxing-classic-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "proboxing-all-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "proboxing-classic-metallic": [
+      {
+        "d": "2026-12-06",
+        "p": 89.99
+      }
+    ],
+    "proboxing-armenia-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 89.99
+      }
+    ],
+    "proboxing-classic-mexico": [
+      {
+        "d": "2026-12-06",
+        "p": 89.99
+      }
+    ],
+    "proboxing-gel-pro-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 49.99
+      }
+    ],
+    "proboxing-heritage": [
+      {
+        "d": "2026-12-06",
+        "p": 79.99
+      }
+    ],
+    "proboxing-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 64.99
+      }
+    ],
+    "proboxing-mexican-style-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 169.99
+      }
+    ],
+    "proboxing-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 129.99
+      }
+    ],
+    "proboxing-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 129.99
+      }
+    ],
+    "proboxing-amateur-competition-usa": [
+      {
+        "d": "2026-12-06",
+        "p": 89.99
+      }
+    ],
+    "proboxing-premium": [
+      {
+        "d": "2026-12-06",
+        "p": 79.99
+      }
+    ],
+    "proboxing-professional": [
+      {
+        "d": "2026-12-06",
+        "p": 195
+      }
+    ],
+    "proboxing-deluxe-starter": [
+      {
+        "d": "2026-12-06",
+        "p": 44.99
+      }
+    ],
+    "proboxing-gel-thumb": [
+      {
+        "d": "2026-12-06",
+        "p": 129.99
+      }
+    ],
+    "proboxing-gel-pbg-thumb": [
+      {
+        "d": "2026-12-06",
+        "p": 129.99
+      }
+    ],
+    "proboxing-gel-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 129.99
+      }
+    ],
+    "proboxing-gel-thumb-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 129.99
+      }
+    ],
+    "proboxing-gel": [
+      {
+        "d": "2026-12-06",
+        "p": 129.99
+      }
+    ],
+    "proboxing-ultimate": [
+      {
+        "d": "2026-12-06",
+        "p": 149.99
+      }
+    ],
+    "proboxing-ultimate-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 149.99
+      }
+    ],
+    "proboxing-classic-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 39.99
+      }
+    ],
+    "pryde-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 93.88
+      }
+    ],
+    "punch-equipment-armadillo-safety-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 45.97
+      }
+    ],
+    "punch-equipment-blackdiamond-oso-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 45.97
+      }
+    ],
+    "punch-equipment-fibremesh-fuerte-mexican-oso-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 97.21
+      }
+    ],
+    "punch-equipment-boxer-oso-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 26.27
+      }
+    ],
+    "punch-equipment-pro-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 45.97
+      }
+    ],
+    "punch-equipment-mexican-one-size-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 52.54
+      }
+    ],
+    "punch-equipment-boxer-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 36.12
+      }
+    ],
+    "punch-equipment-armadillo-safety": [
+      {
+        "d": "2026-12-06",
+        "p": 105.09
+      }
+    ],
+    "punch-equipment-armadillo-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 45.97
+      }
+    ],
+    "punch-equipment-elite-mexican": [
+      {
+        "d": "2026-12-06",
+        "p": 131.36
+      }
+    ],
+    "punch-equipment-13-lucky-mexican": [
+      {
+        "d": "2026-12-06",
+        "p": 216.75
+      }
+    ],
+    "punch-equipment-13-lucky-mexican-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 216.75
+      }
+    ],
+    "punch-equipment-mexican-ultra-venganza": [
+      {
+        "d": "2026-12-06",
+        "p": 226.61
+      }
+    ],
+    "punch-equipment-mini-urban-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 32.84
+      }
+    ],
+    "punch-equipment-cobra-urban": [
+      {
+        "d": "2026-12-06",
+        "p": 62.4
+      }
+    ],
+    "punch-equipment-skulls-urban-women": [
+      {
+        "d": "2026-12-06",
+        "p": 59.11
+      }
+    ],
+    "punch-equipment-haymaker-urban": [
+      {
+        "d": "2026-12-06",
+        "p": 59.11
+      }
+    ],
+    "punch-equipment-rapta-urban": [
+      {
+        "d": "2026-12-06",
+        "p": 45.97
+      }
+    ],
+    "punch-equipment-guy-tough-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 39.4
+      }
+    ],
+    "punch-equipment-cage-cutters-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 59.11
+      }
+    ],
+    "punch-equipment-shooto-kids-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 26.27
+      }
+    ],
+    "punch-equipment-9oz-shooto-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 72.25
+      }
+    ],
+    "punch-equipment-aaa-cagecutters-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 55.17
+      }
+    ],
+    "punch-equipment-safety": [
+      {
+        "d": "2026-12-06",
+        "p": 105.09
+      }
+    ],
+    "punch-equipment-fibremesh-fuerte-mexican-oso": [
+      {
+        "d": "2026-12-06",
+        "p": 131.36
+      }
+    ],
+    "punch-equipment-urban-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 32.84
+      }
+    ],
+    "punch-equipment-mma-core-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 39.4
+      }
+    ],
+    "punch-equipment-elite-fuerte": [
+      {
+        "d": "2026-12-06",
+        "p": 193.76
+      }
+    ],
+    "punch-equipment-13-lucky": [
+      {
+        "d": "2026-12-06",
+        "p": 216.75
+      }
+    ],
+    "punch-equipment-13-lucky-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 216.75
+      }
+    ],
+    "punch-equipment-ultra-venganza": [
+      {
+        "d": "2026-12-06",
+        "p": 196.39
+      }
+    ],
+    "punch-equipment-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 40.72
+      }
+    ],
+    "punch-equipment-haymaker": [
+      {
+        "d": "2026-12-06",
+        "p": 59.11
+      }
+    ],
+    "punch-equipment-rapta": [
+      {
+        "d": "2026-12-06",
+        "p": 45.97
+      }
+    ],
+    "raja-standard": [
+      {
+        "d": "2026-12-06",
+        "p": 155.37
+      }
+    ],
+    "raja-standard-tone-two": [
+      {
+        "d": "2026-12-06",
+        "p": 168.32
+      }
+    ],
+    "raja-rbgv-1": [
+      {
+        "d": "2026-12-06",
+        "p": 66.54
+      }
+    ],
+    "rdx-l1-mark-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 210.18
+      }
+    ],
+    "rdx-l1-mark-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 216.75
+      }
+    ],
+    "rdx-t20": [
+      {
+        "d": "2026-12-06",
+        "p": 91.95
+      }
+    ],
+    "revgear-sting": [
+      {
+        "d": "2026-12-06",
+        "p": 135.95
+      }
+    ],
+    "revgear-2-0-pinnacle": [
+      {
+        "d": "2026-12-06",
+        "p": 77.68
+      }
+    ],
+    "revgear-traditional": [
+      {
+        "d": "2026-12-06",
+        "p": 135.95
+      }
+    ],
+    "revgear-cha-systems": [
+      {
+        "d": "2026-12-06",
+        "p": 59.99
+      }
+    ],
+    "revgear-deluxe-gel-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 69.99
+      }
+    ],
+    "revgear-elite": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "revgear-deluxe-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 45.31
+      }
+    ],
+    "revgear-deluxe-kids-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 38.83
+      }
+    ],
+    "revgear-duty-kids-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 49.99
+      }
+    ],
+    "revgear-bag-core": [
+      {
+        "d": "2026-12-06",
+        "p": 29.99
+      }
+    ],
+    "revgear-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 69.99
+      }
+    ],
+    "revgear-1-combo-phoenix-pinnacle": [
+      {
+        "d": "2026-12-06",
+        "p": 69.99
+      }
+    ],
+    "revgear-pinnacle-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 51.78
+      }
+    ],
+    "revgear-p4-pinnacle-value-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 49.99
+      }
+    ],
+    "revgear-p4-pinnacle-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 65
+      }
+    ],
+    "revgear-deluxe-premier": [
+      {
+        "d": "2026-12-06",
+        "p": 44.99
+      }
+    ],
+    "revgear-deluxe-premier-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 24.99
+      }
+    ],
+    "revgear-s4-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 69.99
+      }
+    ],
+    "revgear-competitor-s5": [
+      {
+        "d": "2026-12-06",
+        "p": 168.32
+      }
+    ],
+    "revgear-s5": [
+      {
+        "d": "2026-12-06",
+        "p": 89.99
+      }
+    ],
+    "revgear-s5-solid": [
+      {
+        "d": "2026-12-06",
+        "p": 115
+      }
+    ],
+    "revgear-s7": [
+      {
+        "d": "2026-12-06",
+        "p": 225
+      }
+    ],
+    "revgear-s7-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 225
+      }
+    ],
+    "revgear-gel-s3-sentinel": [
+      {
+        "d": "2026-12-06",
+        "p": 119.99
+      }
+    ],
+    "revgear-2-0": [
+      {
+        "d": "2026-12-06",
+        "p": 139.99
+      }
+    ],
+    "revgear-vip": [
+      {
+        "d": "2026-12-06",
+        "p": 65
+      }
+    ],
+    "revgear-classic-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 49.99
+      }
+    ],
+    "revgear-mma-core-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 44.99
+      }
+    ],
+    "ringside-max-sports-strike-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "ringside-delta": [
+      {
+        "d": "2026-12-06",
+        "p": 84.15
+      }
+    ],
+    "ringside-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 187.74
+      }
+    ],
+    "ringside-classic-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 187.74
+      }
+    ],
+    "ringside-metallic-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 84.15
+      }
+    ],
+    "rival-bag-core": [
+      {
+        "d": "2026-12-06",
+        "p": 44.95
+      }
+    ],
+    "rival-evolution-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 143.99
+      }
+    ],
+    "rival-intelli-shock-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 99.95
+      }
+    ],
+    "rival-ultra-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 114.99
+      }
+    ],
+    "rival-edition-guerrero-hde-f-limited-rfx-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 336.66
+      }
+    ],
+    "rival-edition-guerrero-limited-rfx-sf-h-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 336.66
+      }
+    ],
+    "rival-future-rb-ftr-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 45.55
+      }
+    ],
+    "rival-rb1-2-0-ultra-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 80.59
+      }
+    ],
+    "rival-rb2-2-0-super-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 66.57
+      }
+    ],
+    "rival-rb4-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 51.78
+      }
+    ],
+    "rival-rb7-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 49.05
+      }
+    ],
+    "rival-guerrero-pro-rfx-sf-f-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 246.01
+      }
+    ],
+    "rival-foam-guerrero-rfx-sf-h-soft": [
+      {
+        "d": "2026-12-06",
+        "p": 259.99
+      }
+    ],
+    "rival-edition-guerrero-intelli-shock-rfx-undisputed-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 271.91
+      }
+    ],
+    "rival-edition-guerrero-limited-rfx-sf-h-undisputed-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 280.32
+      }
+    ],
+    "rival-guerrero-bag-hde-f-rfx": [
+      {
+        "d": "2026-12-06",
+        "p": 241.94
+      }
+    ],
+    "rival-guerrero-bag-rfx-sf-h": [
+      {
+        "d": "2026-12-06",
+        "p": 226.71
+      }
+    ],
+    "rival-amateur-rfx-ac-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 168.32
+      }
+    ],
+    "rival-competition-rfx-amateur": [
+      {
+        "d": "2026-12-06",
+        "p": 112.12
+      }
+    ],
+    "rival-cyber-edition-guerrero-rfx-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 258.14
+      }
+    ],
+    "rival-guerrero-hde-f-rfx-lace-up-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 279.99
+      }
+    ],
+    "rival-comic-edition-guerrero-intelli-shock-rfx-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 207.17
+      }
+    ],
+    "rival-guerrero-intelli-shock-rfx-skin-snake-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 175.2
+      }
+    ],
+    "rival-guerrero-pro-rfx-sf-f": [
+      {
+        "d": "2026-12-06",
+        "p": 147.3
+      }
+    ],
+    "rival-guerrero-rfx-snake-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 214.94
+      }
+    ],
+    "rival-edition-guerrero-p4p-rfx-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 321.19
+      }
+    ],
+    "rival-guerrero-rfx-sf-f-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 196.39
+      }
+    ],
+    "rival-edition-guerrero-hde-f-love-peace-rfx-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 245.29
+      }
+    ],
+    "rival-rmx-fc2-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 108
+      }
+    ],
+    "rival-optima-rs10v": [
+      {
+        "d": "2026-12-06",
+        "p": 155.37
+      }
+    ],
+    "rival-2-0-aero-rs4v": [
+      {
+        "d": "2026-12-06",
+        "p": 106.93
+      }
+    ],
+    "rival-2-0-rs60-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 86.41
+      }
+    ],
+    "rival-2-0-rs60l-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 84.15
+      }
+    ],
+    "sandee-2-tone": [
+      {
+        "d": "2026-12-06",
+        "p": 142.42
+      }
+    ],
+    "sandee-3-tone-cool-tec": [
+      {
+        "d": "2026-12-06",
+        "p": 129.48
+      }
+    ],
+    "sandee-3-tone-cool-tec-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 77.68
+      }
+    ],
+    "sandee-cool-tec-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 123
+      }
+    ],
+    "sandee-cool-tec": [
+      {
+        "d": "2026-12-06",
+        "p": 148.9
+      }
+    ],
+    "sandee-classic-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 71.21
+      }
+    ],
+    "sandee-cool-tec-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 77.68
+      }
+    ],
+    "sandee-mma-core": [
+      {
+        "d": "2026-12-06",
+        "p": 97.1
+      }
+    ],
+    "sandee-sport": [
+      {
+        "d": "2026-12-06",
+        "p": 77.68
+      }
+    ],
+    "sandee-2-fastening-sport-tone": [
+      {
+        "d": "2026-12-06",
+        "p": 90.63
+      }
+    ],
+    "seyer-professional-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 159
+      }
+    ],
+    "shadow-s0-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 272.55
+      }
+    ],
+    "shadow-bespoke-s1-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 292.03
+      }
+    ],
+    "sks-empire-microfibre": [
+      {
+        "d": "2026-12-06",
+        "p": 115.89
+      }
+    ],
+    "sks-empire-inferno-microfibre": [
+      {
+        "d": "2026-12-06",
+        "p": 115.89
+      }
+    ],
+    "sks-empire-bomb-microfibre-tiger": [
+      {
+        "d": "2026-12-06",
+        "p": 115.89
+      }
+    ],
+    "sks-empire-metallic": [
+      {
+        "d": "2026-12-06",
+        "p": 110.71
+      }
+    ],
+    "sks-empire-real-tree": [
+      {
+        "d": "2026-12-06",
+        "p": 110.71
+      }
+    ],
+    "sks-empire-metallic-sakyant": [
+      {
+        "d": "2026-12-06",
+        "p": 110.71
+      }
+    ],
+    "sks-empire-art-tiger": [
+      {
+        "d": "2026-12-06",
+        "p": 128.84
+      }
+    ],
+    "sks-empire-bandana": [
+      {
+        "d": "2026-12-06",
+        "p": 124.77
+      }
+    ],
+    "sks-empire-bandana-metallic": [
+      {
+        "d": "2026-12-06",
+        "p": 124.77
+      }
+    ],
+    "sks-empire-claw": [
+      {
+        "d": "2026-12-06",
+        "p": 151.04
+      }
+    ],
+    "sks-empire-classic-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 94.55
+      }
+    ],
+    "sks-empire-mma-core": [
+      {
+        "d": "2026-12-06",
+        "p": 105.06
+      }
+    ],
+    "sks-empire-legacy-rift": [
+      {
+        "d": "2026-12-06",
+        "p": 177.31
+      }
+    ],
+    "sks-empire-shadow-strike": [
+      {
+        "d": "2026-12-06",
+        "p": 118.2
+      }
+    ],
+    "sks-empire-tiger": [
+      {
+        "d": "2026-12-06",
+        "p": 131.33
+      }
+    ],
+    "sks-empire-trapezoid-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 71.61
+      }
+    ],
+    "sks-empire-art-tiger-uv": [
+      {
+        "d": "2026-12-06",
+        "p": 151.04
+      }
+    ],
+    "sks-empire-sakyant": [
+      {
+        "d": "2026-12-06",
+        "p": 177.31
+      }
+    ],
+    "smai-85-elite-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 59.11
+      }
+    ],
+    "spartacus-classicpro": [
+      {
+        "d": "2026-12-06",
+        "p": 165
+      }
+    ],
+    "spartacus-old-school": [
+      {
+        "d": "2026-12-06",
+        "p": 165
+      }
+    ],
+    "spartacus-classic-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 165
+      }
+    ],
+    "spartacus-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 165
+      }
+    ],
+    "sting-approved-competition": [
+      {
+        "d": "2026-12-06",
+        "p": 118.22
+      }
+    ],
+    "sting-2-0-approved-competition": [
+      {
+        "d": "2026-12-06",
+        "p": 118.2
+      }
+    ],
+    "sting-custom-evolution": [
+      {
+        "d": "2026-12-06",
+        "p": 300
+      }
+    ],
+    "sting-custom-evolution-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 300
+      }
+    ],
+    "sting-custom-viper-x-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 350
+      }
+    ],
+    "sting-custom-viper-x": [
+      {
+        "d": "2026-12-06",
+        "p": 350
+      }
+    ],
+    "sting-evolution": [
+      {
+        "d": "2026-12-06",
+        "p": 131.33
+      }
+    ],
+    "sting-competition-iba": [
+      {
+        "d": "2026-12-06",
+        "p": 154.18
+      }
+    ],
+    "sting-mma-core": [
+      {
+        "d": "2026-12-06",
+        "p": 32.84
+      }
+    ],
+    "sting-2-0-orion": [
+      {
+        "d": "2026-12-06",
+        "p": 111.66
+      }
+    ],
+    "sting-orion-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 108
+      }
+    ],
+    "sting-approved-competition-usa": [
+      {
+        "d": "2026-12-06",
+        "p": 160
+      }
+    ],
+    "sting-approved-masters-orion-usa": [
+      {
+        "d": "2026-12-06",
+        "p": 120
+      }
+    ],
+    "sting-armaplus-classic-x": [
+      {
+        "d": "2026-12-06",
+        "p": 77.09
+      }
+    ],
+    "superare-finisher": [
+      {
+        "d": "2026-12-06",
+        "p": 59.99
+      }
+    ],
+    "superare-finisher-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 44.99
+      }
+    ],
+    "superare-customized-italy-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 324.95
+      }
+    ],
+    "superare-customized-italy": [
+      {
+        "d": "2026-12-06",
+        "p": 324.95
+      }
+    ],
+    "superare-cultura-made-to-order-s40": [
+      {
+        "d": "2026-12-06",
+        "p": 274.99
+      }
+    ],
+    "superare-made-to-order-notte-s40": [
+      {
+        "d": "2026-12-06",
+        "p": 274.99
+      }
+    ],
+    "superare-made-to-order-s40-spumoni": [
+      {
+        "d": "2026-12-06",
+        "p": 274.99
+      }
+    ],
+    "superare-made-to-order-s40-vesuvio": [
+      {
+        "d": "2026-12-06",
+        "p": 274.99
+      }
+    ],
+    "superare-italian-s40-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 229.99
+      }
+    ],
+    "superare-italian-s40": [
+      {
+        "d": "2026-12-06",
+        "p": 229.99
+      }
+    ],
+    "superare-hair-horse-pro-s458-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 249.99
+      }
+    ],
+    "superare-italian-s50-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 229.99
+      }
+    ],
+    "superare-italian-s50": [
+      {
+        "d": "2026-12-06",
+        "p": 229.99
+      }
+    ],
+    "superare-2-0-pro-supergel-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 159.99
+      }
+    ],
+    "superare-pro-supergel": [
+      {
+        "d": "2026-12-06",
+        "p": 149.99
+      }
+    ],
+    "superare-supergel": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "techniques-akala": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "techniques-dst2-0": [
+      {
+        "d": "2026-12-06",
+        "p": 89.99
+      }
+    ],
+    "techniques-dst2-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 74.99
+      }
+    ],
+    "techniques-musashi": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "thai-fighter-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 58.26
+      }
+    ],
+    "thai-fighter-smiles": [
+      {
+        "d": "2026-12-06",
+        "p": 58.26
+      }
+    ],
+    "thai-fighter-urban": [
+      {
+        "d": "2026-12-06",
+        "p": 58.26
+      }
+    ],
+    "thaismai-bg-121-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 159.99
+      }
+    ],
+    "thaismai-bg-124": [
+      {
+        "d": "2026-12-06",
+        "p": 169.99
+      }
+    ],
+    "thaismai-fbg124-leopard": [
+      {
+        "d": "2026-12-06",
+        "p": 169.99
+      }
+    ],
+    "thaismai-bm-111-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 119
+      }
+    ],
+    "thaismai-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 159
+      }
+    ],
+    "thaismai-classic-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 149
+      }
+    ],
+    "thaismai-leopard-print": [
+      {
+        "d": "2026-12-06",
+        "p": 169
+      }
+    ],
+    "thaismai-fbg124-flames": [
+      {
+        "d": "2026-12-06",
+        "p": 169.99
+      }
+    ],
+    "thaismai-tribal": [
+      {
+        "d": "2026-12-06",
+        "p": 169
+      }
+    ],
+    "thaismai-yant": [
+      {
+        "d": "2026-12-06",
+        "p": 169
+      }
+    ],
+    "thaismai-print-zebra": [
+      {
+        "d": "2026-12-06",
+        "p": 169
+      }
+    ],
+    "title-blitz-titleblack-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 199.99
+      }
+    ],
+    "title-blitz-titleblack": [
+      {
+        "d": "2026-12-06",
+        "p": 199.99
+      }
+    ],
+    "title-blitz-fit-titleblack-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 159.99
+      }
+    ],
+    "title-bolstered-titleblack-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "title-2-0-titleblack-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 199.99
+      }
+    ],
+    "title-old-pro-school-titleblack-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 101.99
+      }
+    ],
+    "title-2-0-titleblack": [
+      {
+        "d": "2026-12-06",
+        "p": 199.99
+      }
+    ],
+    "title-mexican-quatro-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 69.99
+      }
+    ],
+    "title-mexican-quatro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 69.99
+      }
+    ],
+    "title-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 74.99
+      }
+    ],
+    "title-aerovent-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 29.99
+      }
+    ],
+    "title-2-0-all-heart-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 79.99
+      }
+    ],
+    "title-2-0-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 34.99
+      }
+    ],
+    "title-conquest": [
+      {
+        "d": "2026-12-06",
+        "p": 54.99
+      }
+    ],
+    "title-dauntless": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "title-dynamic-strike-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 44.99
+      }
+    ],
+    "title-back-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 39.99
+      }
+    ],
+    "title-gel-generation-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "title-gel-generation-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 109.99
+      }
+    ],
+    "title-2-0-gel-glory-super-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 69.99
+      }
+    ],
+    "title-gel-incensed-wristband-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 59.99
+      }
+    ],
+    "title-gel-soft-strike-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 109.99
+      }
+    ],
+    "title-edition-gel-special-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 169.99
+      }
+    ],
+    "title-gel-suspense": [
+      {
+        "d": "2026-12-06",
+        "p": 169.99
+      }
+    ],
+    "title-3-0-gel-washable-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 29.99
+      }
+    ],
+    "title-gel-weighted": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "title-2-0-gel-world-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "title-gel-world-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 159.99
+      }
+    ],
+    "title-elastic-gel-world": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "title-gel-v2t-world-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "title-great-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 119.99
+      }
+    ],
+    "title-glory-guts-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 49.99
+      }
+    ],
+    "title-elastic-inferno-intensity": [
+      {
+        "d": "2026-12-06",
+        "p": 44.99
+      }
+    ],
+    "title-inferno-intensity-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 44.99
+      }
+    ],
+    "title-foam-infused-pop-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 24.99
+      }
+    ],
+    "title-foam-infused-usa": [
+      {
+        "d": "2026-12-06",
+        "p": 49.99
+      }
+    ],
+    "title-combate-foam-infused-mexico": [
+      {
+        "d": "2026-12-06",
+        "p": 49.99
+      }
+    ],
+    "title-electric-foam-infused-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 29.99
+      }
+    ],
+    "title-2-0-foam-infused-interrogate": [
+      {
+        "d": "2026-12-06",
+        "p": 69.99
+      }
+    ],
+    "title-instinct-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 39.99
+      }
+    ],
+    "title-2-0-jumbo": [
+      {
+        "d": "2026-12-06",
+        "p": 79.99
+      }
+    ],
+    "title-ko-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "title-ko-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "title-enforcer-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 89.99
+      }
+    ],
+    "title-speed-super-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 34.99
+      }
+    ],
+    "title-deck-edition-halls-limited-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 29.99
+      }
+    ],
+    "title-2-0-edition-limited-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 62.99
+      }
+    ],
+    "title-competition-elastic-masters-usa": [
+      {
+        "d": "2026-12-06",
+        "p": 149.99
+      }
+    ],
+    "title-momentum-pro-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 129.99
+      }
+    ],
+    "title-momentum-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 129.99
+      }
+    ],
+    "title-momentum-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 129.99
+      }
+    ],
+    "title-3-0-old-school-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 29.99
+      }
+    ],
+    "title-2-0-old-school-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 129.99
+      }
+    ],
+    "title-old-school-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 129.99
+      }
+    ],
+    "title-contact-oversize-safe-t": [
+      {
+        "d": "2026-12-06",
+        "p": 69.99
+      }
+    ],
+    "title-peak-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 29.99
+      }
+    ],
+    "title-peak": [
+      {
+        "d": "2026-12-06",
+        "p": 29.99
+      }
+    ],
+    "title-pro-kids-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 59.11
+      }
+    ],
+    "title-3-0-old-professional-school-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 34.99
+      }
+    ],
+    "title-rush": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "title-hand-skeleton-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 59.99
+      }
+    ],
+    "title-speed-trax-weighted": [
+      {
+        "d": "2026-12-06",
+        "p": 89.99
+      }
+    ],
+    "title-swift-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 49.99
+      }
+    ],
+    "title-ultra-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 64.99
+      }
+    ],
+    "title-competition-elastic-usa": [
+      {
+        "d": "2026-12-06",
+        "p": 79.99
+      }
+    ],
+    "title-vegan-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 39.99
+      }
+    ],
+    "title-wbc-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 119.99
+      }
+    ],
+    "title-world-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 34.99
+      }
+    ],
+    "title-max-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 39.99
+      }
+    ],
+    "title-crusade-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 24.99
+      }
+    ],
+    "title-2-0-elastic": [
+      {
+        "d": "2026-12-06",
+        "p": 59.99
+      }
+    ],
+    "title-2-0-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 59.99
+      }
+    ],
+    "title-power-weight": [
+      {
+        "d": "2026-12-06",
+        "p": 89.99
+      }
+    ],
+    "title-3-0-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 34.99
+      }
+    ],
+    "title-smooth-strike-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 29.99
+      }
+    ],
+    "title-speed-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 24.99
+      }
+    ],
+    "title-2-0-super-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 34.99
+      }
+    ],
+    "title-classic-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 109.99
+      }
+    ],
+    "title-conflict-pro-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 29.99
+      }
+    ],
+    "title-conflict-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 29.99
+      }
+    ],
+    "title-contact-full-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 79.99
+      }
+    ],
+    "title-2-0-perform-safe-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 39.99
+      }
+    ],
+    "title-power-proclaim-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 49.99
+      }
+    ],
+    "title-proclaim": [
+      {
+        "d": "2026-12-06",
+        "p": 89.99
+      }
+    ],
+    "title-2-0-premier-super-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 54.99
+      }
+    ],
+    "title-mex-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 125
+      }
+    ],
+    "title-edge-mex-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 109.99
+      }
+    ],
+    "title-3-0": [
+      {
+        "d": "2026-12-06",
+        "p": 85.38
+      }
+    ],
+    "title-promex": [
+      {
+        "d": "2026-12-06",
+        "p": 109.99
+      }
+    ],
+    "title-2-0-select-viper": [
+      {
+        "d": "2026-12-06",
+        "p": 63.99
+      }
+    ],
+    "title-2-0-strike-viper-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 49.99
+      }
+    ],
+    "title-2-0-select-strike-viper-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 49.99
+      }
+    ],
+    "title-wbc-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 119.99
+      }
+    ],
+    "title-pro-wbc-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 119.99
+      }
+    ],
+    "title-bag-core": [
+      {
+        "d": "2026-12-06",
+        "p": 29.99
+      }
+    ],
+    "title-pro-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 39.99
+      }
+    ],
+    "title-2-0": [
+      {
+        "d": "2026-12-06",
+        "p": 199.99
+      }
+    ],
+    "top-king-tkbgcn01": [
+      {
+        "d": "2026-12-06",
+        "p": 125
+      }
+    ],
+    "top-king-tkbgsaair": [
+      {
+        "d": "2026-12-06",
+        "p": 117
+      }
+    ],
+    "top-king-pro-tkbgpl-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 165.1
+      }
+    ],
+    "top-king-competition-super-tkbgsc-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 165.1
+      }
+    ],
+    "top-king-double-happiness-tkbgctcn01": [
+      {
+        "d": "2026-12-06",
+        "p": 148.26
+      }
+    ],
+    "top-king-full-impact-tkbgfi": [
+      {
+        "d": "2026-12-06",
+        "p": 148.26
+      }
+    ],
+    "top-king-tkbgkn02": [
+      {
+        "d": "2026-12-06",
+        "p": 148.26
+      }
+    ],
+    "top-king-art-culture-design-japanese-jp-tkbgct1j1": [
+      {
+        "d": "2026-12-06",
+        "p": 150.99
+      }
+    ],
+    "top-king-art-culture-design-tkbgct1t1": [
+      {
+        "d": "2026-12-06",
+        "p": 150.99
+      }
+    ],
+    "top-king-floral-tkbgrsrose": [
+      {
+        "d": "2026-12-06",
+        "p": 150.99
+      }
+    ],
+    "top-king-king-tiger-tkbgwtwide": [
+      {
+        "d": "2026-12-06",
+        "p": 150.99
+      }
+    ],
+    "top-ring-326-art-hurricane-open": [
+      {
+        "d": "2026-12-06",
+        "p": 38.69
+      }
+    ],
+    "top-ten-ajarn": [
+      {
+        "d": "2026-12-06",
+        "p": 98.4
+      }
+    ],
+    "top-ten-edition": [
+      {
+        "d": "2026-12-06",
+        "p": 97.1
+      }
+    ],
+    "top-ten-contender-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 64.73
+      }
+    ],
+    "top-ten-dragon": [
+      {
+        "d": "2026-12-06",
+        "p": 49.84
+      }
+    ],
+    "top-ten-classic-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 42.72
+      }
+    ],
+    "top-ten-nk3": [
+      {
+        "d": "2026-12-06",
+        "p": 46.6
+      }
+    ],
+    "top-ten-han-nong": [
+      {
+        "d": "2026-12-06",
+        "p": 116.53
+      }
+    ],
+    "top-ten-hand-itf-open": [
+      {
+        "d": "2026-12-06",
+        "p": 51.78
+      }
+    ],
+    "top-ten-hand-itf-open-superfighat": [
+      {
+        "d": "2026-12-06",
+        "p": 61.62
+      }
+    ],
+    "top-ten-ink-power": [
+      {
+        "d": "2026-12-06",
+        "p": 60.72
+      }
+    ],
+    "top-ten-3000-superfight": [
+      {
+        "d": "2026-12-06",
+        "p": 106.17
+      }
+    ],
+    "top-ten-superfight": [
+      {
+        "d": "2026-12-06",
+        "p": 72.5
+      }
+    ],
+    "top-ten-splitter": [
+      {
+        "d": "2026-12-06",
+        "p": 40.78
+      }
+    ],
+    "top-ten-vectory": [
+      {
+        "d": "2026-12-06",
+        "p": 60.85
+      }
+    ],
+    "tuf-wear-atom": [
+      {
+        "d": "2026-12-06",
+        "p": 51.78
+      }
+    ],
+    "tuf-wear-legend": [
+      {
+        "d": "2026-12-06",
+        "p": 71.21
+      }
+    ],
+    "tuf-wear-wham-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 38.83
+      }
+    ],
+    "tuff-aiyara": [
+      {
+        "d": "2026-12-06",
+        "p": 111.01
+      }
+    ],
+    "tuff-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 111.01
+      }
+    ],
+    "twins-special-dragon-fbgv4-49": [
+      {
+        "d": "2026-12-06",
+        "p": 184.99
+      }
+    ],
+    "twins-special-tbgl3h-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 69.45
+      }
+    ],
+    "twins-special-air-bgvl3": [
+      {
+        "d": "2026-12-06",
+        "p": 205.16
+      }
+    ],
+    "twins-special-bgvl8-core": [
+      {
+        "d": "2026-12-06",
+        "p": 210.58
+      }
+    ],
+    "twins-special-bgvl3-3t": [
+      {
+        "d": "2026-12-06",
+        "p": 174.99
+      }
+    ],
+    "twins-special-bgvl6": [
+      {
+        "d": "2026-12-06",
+        "p": 192.25
+      }
+    ],
+    "twins-special-bgvl6-long-cuff-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 194.22
+      }
+    ],
+    "twins-special-bgvl3-legergroen": [
+      {
+        "d": "2026-12-06",
+        "p": 205.16
+      }
+    ],
+    "twins-special-bgvl3-pastel": [
+      {
+        "d": "2026-12-06",
+        "p": 150.13
+      }
+    ],
+    "twins-special-bgvl3-shocking": [
+      {
+        "d": "2026-12-06",
+        "p": 205.16
+      }
+    ],
+    "twins-special-bgvl3-wijnrood": [
+      {
+        "d": "2026-12-06",
+        "p": 205.16
+      }
+    ],
+    "twins-special-bgvl4-neon-triple": [
+      {
+        "d": "2026-12-06",
+        "p": 150.13
+      }
+    ],
+    "twins-special-dia-fbgvl53-muertos": [
+      {
+        "d": "2026-12-06",
+        "p": 220.34
+      }
+    ],
+    "twins-special-barong-fbgvl59": [
+      {
+        "d": "2026-12-06",
+        "p": 220.34
+      }
+    ],
+    "twins-special-fbgvl63-yaksha": [
+      {
+        "d": "2026-12-06",
+        "p": 220.34
+      }
+    ],
+    "twins-special-comics-fbgvl66": [
+      {
+        "d": "2026-12-06",
+        "p": 220.34
+      }
+    ],
+    "twins-special-bg-n-v2": [
+      {
+        "d": "2026-12-06",
+        "p": 178.21
+      }
+    ],
+    "twins-special-bgvf": [
+      {
+        "d": "2026-12-06",
+        "p": 177.13
+      }
+    ],
+    "twins-special-tbgl3f-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 69.45
+      }
+    ],
+    "twins-special-dragon": [
+      {
+        "d": "2026-12-06",
+        "p": 181.15
+      }
+    ],
+    "twins-special-graffiti": [
+      {
+        "d": "2026-12-06",
+        "p": 181.15
+      }
+    ],
+    "twins-special-yant": [
+      {
+        "d": "2026-12-06",
+        "p": 181.15
+      }
+    ],
+    "twins-special-fbgvl3-55": [
+      {
+        "d": "2026-12-06",
+        "p": 77.52
+      }
+    ],
+    "twins-special-fbgvl3-60": [
+      {
+        "d": "2026-12-06",
+        "p": 77.52
+      }
+    ],
+    "twins-special-fbgvl3-61": [
+      {
+        "d": "2026-12-06",
+        "p": 77.52
+      }
+    ],
+    "twins-special-fbgvl3-62": [
+      {
+        "d": "2026-12-06",
+        "p": 77.52
+      }
+    ],
+    "twins-special-fbgvl3-64": [
+      {
+        "d": "2026-12-06",
+        "p": 77.52
+      }
+    ],
+    "twins-special-fbgvl3-65": [
+      {
+        "d": "2026-12-06",
+        "p": 77.52
+      }
+    ],
+    "twins-special-fbgvl3-49": [
+      {
+        "d": "2026-12-06",
+        "p": 77.52
+      }
+    ],
+    "twins-special-fbgvl3-53": [
+      {
+        "d": "2026-12-06",
+        "p": 96.9
+      }
+    ],
+    "twins-special-fancy-fbgv-49": [
+      {
+        "d": "2026-12-06",
+        "p": 149
+      }
+    ],
+    "twins-special-fancy-fbgv-50-wolf": [
+      {
+        "d": "2026-12-06",
+        "p": 153
+      }
+    ],
+    "twins-special-fancy-fbgv-53": [
+      {
+        "d": "2026-12-06",
+        "p": 149
+      }
+    ],
+    "twins-special-fancy-fbgv-55": [
+      {
+        "d": "2026-12-06",
+        "p": 149
+      }
+    ],
+    "twins-special-fancy-fbgv-57": [
+      {
+        "d": "2026-12-06",
+        "p": 149
+      }
+    ],
+    "twins-special-fancy-fbgv-58-kabuki": [
+      {
+        "d": "2026-12-06",
+        "p": 149
+      }
+    ],
+    "twins-special-barong-fancy-fbgv-59": [
+      {
+        "d": "2026-12-06",
+        "p": 149
+      }
+    ],
+    "twins-special-fancy-fbgv-61": [
+      {
+        "d": "2026-12-06",
+        "p": 149
+      }
+    ],
+    "twins-special-fbgv-63-yak": [
+      {
+        "d": "2026-12-06",
+        "p": 149
+      }
+    ],
+    "twins-special-comic-fbgv-66": [
+      {
+        "d": "2026-12-06",
+        "p": 149
+      }
+    ],
+    "twins-special-fbgv-67-yant": [
+      {
+        "d": "2026-12-06",
+        "p": 149
+      }
+    ],
+    "twins-special-3-fbgvl-skull": [
+      {
+        "d": "2026-12-06",
+        "p": 220.35
+      }
+    ],
+    "twins-special-4-fbgvl-skull": [
+      {
+        "d": "2026-12-06",
+        "p": 220.35
+      }
+    ],
+    "twins-special-4-fbgvl-yant": [
+      {
+        "d": "2026-12-06",
+        "p": 220.35
+      }
+    ],
+    "twins-special-demon-fbgvl3": [
+      {
+        "d": "2026-12-06",
+        "p": 192.26
+      }
+    ],
+    "twins-special-fbgvl3": [
+      {
+        "d": "2026-12-06",
+        "p": 192.26
+      }
+    ],
+    "twins-special-fancy-fbgvl4": [
+      {
+        "d": "2026-12-06",
+        "p": 200.69
+      }
+    ],
+    "twins-special-abstract-fancy-fbgvl4": [
+      {
+        "d": "2026-12-06",
+        "p": 200.69
+      }
+    ],
+    "twins-special-comic-fancy-fbgvl4": [
+      {
+        "d": "2026-12-06",
+        "p": 200.69
+      }
+    ],
+    "twins-special-dragon-fancy-fbgvl4": [
+      {
+        "d": "2026-12-06",
+        "p": 200.69
+      }
+    ],
+    "twins-special-fancy-fbgvl4-graffiti": [
+      {
+        "d": "2026-12-06",
+        "p": 200.69
+      }
+    ],
+    "twins-special-fancy-fbgvl4-yant": [
+      {
+        "d": "2026-12-06",
+        "p": 200.69
+      }
+    ],
+    "twins-special-fbgvl4-62": [
+      {
+        "d": "2026-12-06",
+        "p": 200.69
+      }
+    ],
+    "twins-special-ggl14-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 129.48
+      }
+    ],
+    "twins-special-fbgvl3-52": [
+      {
+        "d": "2026-12-06",
+        "p": 96.9
+      }
+    ],
+    "twins-special-bgvs3-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 40.38
+      }
+    ],
+    "twins-special-bgll1-2tagd-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 90.44
+      }
+    ],
+    "twins-special-bgll1-2tagy-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 90.44
+      }
+    ],
+    "twins-special-bgvl15-cuff-long": [
+      {
+        "d": "2026-12-06",
+        "p": 194.22
+      }
+    ],
+    "twins-special-tbgl1h-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 69.45
+      }
+    ],
+    "twins-special-3-tone": [
+      {
+        "d": "2026-12-06",
+        "p": 174.8
+      }
+    ],
+    "twins-special-abstract": [
+      {
+        "d": "2026-12-06",
+        "p": 181.15
+      }
+    ],
+    "twins-special-air-flow-bag": [
+      {
+        "d": "2026-12-06",
+        "p": 103.58
+      }
+    ],
+    "twins-special-air-bgvl3-flow": [
+      {
+        "d": "2026-12-06",
+        "p": 168.32
+      }
+    ],
+    "twins-special-aztec": [
+      {
+        "d": "2026-12-06",
+        "p": 181.15
+      }
+    ],
+    "twins-special-barong": [
+      {
+        "d": "2026-12-06",
+        "p": 181.15
+      }
+    ],
+    "twins-special-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 163.14
+      }
+    ],
+    "twins-special-calaveras": [
+      {
+        "d": "2026-12-06",
+        "p": 181.15
+      }
+    ],
+    "twins-special-chinese-dragon-fbgv-23g": [
+      {
+        "d": "2026-12-06",
+        "p": 164.2
+      }
+    ],
+    "twins-special-comic": [
+      {
+        "d": "2026-12-06",
+        "p": 181.15
+      }
+    ],
+    "twins-special-demon": [
+      {
+        "d": "2026-12-06",
+        "p": 181.15
+      }
+    ],
+    "twins-special-grass": [
+      {
+        "d": "2026-12-06",
+        "p": 181.15
+      }
+    ],
+    "twins-special-kabuki": [
+      {
+        "d": "2026-12-06",
+        "p": 181.15
+      }
+    ],
+    "twins-special-classic-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 148.85
+      }
+    ],
+    "twins-special-fbgv-50-wolf": [
+      {
+        "d": "2026-12-06",
+        "p": 162.51
+      }
+    ],
+    "twins-special-nagas": [
+      {
+        "d": "2026-12-06",
+        "p": 181.15
+      }
+    ],
+    "twins-special-yakthai": [
+      {
+        "d": "2026-12-06",
+        "p": 181.15
+      }
+    ],
+    "twins-special-classic-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 72.22
+      }
+    ],
+    "union-boxing-pro-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 174.8
+      }
+    ],
+    "union-boxing-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 116.53
+      }
+    ],
+    "union-boxing-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 155.37
+      }
+    ],
+    "union-boxing-classic-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 58.26
+      }
+    ],
+    "uniq-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 229.86
+      }
+    ],
+    "venum-amazonia-ultramarine": [
+      {
+        "d": "2026-12-06",
+        "p": 36
+      }
+    ],
+    "venum-2-0-attack-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 116.53
+      }
+    ],
+    "venum-2-0-rws-x": [
+      {
+        "d": "2026-12-06",
+        "p": 72.26
+      }
+    ],
+    "venum-2-0-challenger": [
+      {
+        "d": "2026-12-06",
+        "p": 70
+      }
+    ],
+    "venum-1-5-contender-iris": [
+      {
+        "d": "2026-12-06",
+        "p": 58.26
+      }
+    ],
+    "venum-1-5-contender-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 62.14
+      }
+    ],
+    "venum-1-5-3d-contender-old-xt": [
+      {
+        "d": "2026-12-06",
+        "p": 54.99
+      }
+    ],
+    "venum-1-5xt-contender": [
+      {
+        "d": "2026-12-06",
+        "p": 45.31
+      }
+    ],
+    "venum-contender-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 37.79
+      }
+    ],
+    "venum-contender-shockwave": [
+      {
+        "d": "2026-12-06",
+        "p": 49.76
+      }
+    ],
+    "venum-3-0-custom-giant": [
+      {
+        "d": "2026-12-06",
+        "p": 231.77
+      }
+    ],
+    "venum-dragon-flight-metallic": [
+      {
+        "d": "2026-12-06",
+        "p": 89.99
+      }
+    ],
+    "venum-0984-elite": [
+      {
+        "d": "2026-12-06",
+        "p": 108
+      }
+    ],
+    "venum-1392-elite": [
+      {
+        "d": "2026-12-06",
+        "p": 108
+      }
+    ],
+    "venum-2-0-elite-evo": [
+      {
+        "d": "2026-12-06",
+        "p": 112
+      }
+    ],
+    "venum-elite-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 77.68
+      }
+    ],
+    "venum-elite-neon-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 77.68
+      }
+    ],
+    "venum-g-core": [
+      {
+        "d": "2026-12-06",
+        "p": 59.49
+      }
+    ],
+    "venum-2-0-chimaev-giant-khamzat-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 244.72
+      }
+    ],
+    "venum-2-0-giant-included-mike-pro-tyson": [
+      {
+        "d": "2026-12-06",
+        "p": 323.71
+      }
+    ],
+    "venum-2-0-giant-included-mike-pro-tyson-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 323.71
+      }
+    ],
+    "venum-2-0-giant-pro": [
+      {
+        "d": "2026-12-06",
+        "p": 249.99
+      }
+    ],
+    "venum-hammer-rank-top": [
+      {
+        "d": "2026-12-06",
+        "p": 226.59
+      }
+    ],
+    "venum-adrenaline-impact": [
+      {
+        "d": "2026-12-06",
+        "p": 58.27
+      }
+    ],
+    "venum-amazonia-impact-ultramarine": [
+      {
+        "d": "2026-12-06",
+        "p": 81.56
+      }
+    ],
+    "venum-chimaev-impact": [
+      {
+        "d": "2026-12-06",
+        "p": 129.48
+      }
+    ],
+    "venum-classic-impact-shiny": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "venum-demon-impact": [
+      {
+        "d": "2026-12-06",
+        "p": 116.53
+      }
+    ],
+    "venum-evo-impact-scales-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 62
+      }
+    ],
+    "venum-g-core-impact": [
+      {
+        "d": "2026-12-06",
+        "p": 77.03
+      }
+    ],
+    "venum-3-0-galactic-impact": [
+      {
+        "d": "2026-12-06",
+        "p": 116.53
+      }
+    ],
+    "venum-graffiti-impact-urban": [
+      {
+        "d": "2026-12-06",
+        "p": 81.56
+      }
+    ],
+    "venum-hurricane-impact": [
+      {
+        "d": "2026-12-06",
+        "p": 86.1
+      }
+    ],
+    "venum-impact-nexus": [
+      {
+        "d": "2026-12-06",
+        "p": 81.56
+      }
+    ],
+    "venum-impact-spectre": [
+      {
+        "d": "2026-12-06",
+        "p": 81.56
+      }
+    ],
+    "venum-impact-streamline": [
+      {
+        "d": "2026-12-06",
+        "p": 81.56
+      }
+    ],
+    "venum-azur-demi-impact-x": [
+      {
+        "d": "2026-12-06",
+        "p": 81.56
+      }
+    ],
+    "venum-impact-mike-replica-tyson-x": [
+      {
+        "d": "2026-12-06",
+        "p": 129.48
+      }
+    ],
+    "venum-iris": [
+      {
+        "d": "2026-12-06",
+        "p": 53.99
+      }
+    ],
+    "venum-evo-gojo-impact-jujutsu-kaisen-x": [
+      {
+        "d": "2026-12-06",
+        "p": 89.99
+      }
+    ],
+    "venum-evo-impact-itadori-jujutsu-kaisen-x": [
+      {
+        "d": "2026-12-06",
+        "p": 116.53
+      }
+    ],
+    "venum-jungle-ops": [
+      {
+        "d": "2026-12-06",
+        "p": 81.56
+      }
+    ],
+    "venum-dusky-elite-kaz-orchid": [
+      {
+        "d": "2026-12-06",
+        "p": 50
+      }
+    ],
+    "venum-alien-motorbike-mx-summer": [
+      {
+        "d": "2026-12-06",
+        "p": 64.73
+      }
+    ],
+    "venum-alien-mx-summer": [
+      {
+        "d": "2026-12-06",
+        "p": 49.99
+      }
+    ],
+    "venum-motorbike-mx-summer": [
+      {
+        "d": "2026-12-06",
+        "p": 64.73
+      }
+    ],
+    "venum-mx-summer": [
+      {
+        "d": "2026-12-06",
+        "p": 49.99
+      }
+    ],
+    "venum-motorbike-mx-winter": [
+      {
+        "d": "2026-12-06",
+        "p": 64.73
+      }
+    ],
+    "venum-mx-winter": [
+      {
+        "d": "2026-12-06",
+        "p": 49.99
+      }
+    ],
+    "venum-nexus": [
+      {
+        "d": "2026-12-06",
+        "p": 97.2
+      }
+    ],
+    "venum-fury-quetzal": [
+      {
+        "d": "2026-12-06",
+        "p": 84.15
+      }
+    ],
+    "venum-charger-ringhorns": [
+      {
+        "d": "2026-12-06",
+        "p": 42.72
+      }
+    ],
+    "venum-charger-ringhorns-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 45.31
+      }
+    ],
+    "venum-spectre": [
+      {
+        "d": "2026-12-06",
+        "p": 53.99
+      }
+    ],
+    "venum-8-king-tekken": [
+      {
+        "d": "2026-12-06",
+        "p": 60.38
+      }
+    ],
+    "venum-4-0-camp": [
+      {
+        "d": "2026-12-06",
+        "p": 56.06
+      }
+    ],
+    "venum-2-0-nappa-undisputed-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 84.99
+      }
+    ],
+    "venum-chimaev-x": [
+      {
+        "d": "2026-12-06",
+        "p": 59.99
+      }
+    ],
+    "venum-borz-chimaev-wild-x": [
+      {
+        "d": "2026-12-06",
+        "p": 108.01
+      }
+    ],
+    "venum-hurry-ixon-motorcycle-x": [
+      {
+        "d": "2026-12-06",
+        "p": 64.73
+      }
+    ],
+    "venum-mike-replica-tyson-x": [
+      {
+        "d": "2026-12-06",
+        "p": 108
+      }
+    ],
+    "venum-rajadamnern-x": [
+      {
+        "d": "2026-12-06",
+        "p": 65.78
+      }
+    ],
+    "venum-8-evo-impact-king-tekken-x": [
+      {
+        "d": "2026-12-06",
+        "p": 90.63
+      }
+    ],
+    "venum-hammer-rank-top-x": [
+      {
+        "d": "2026-12-06",
+        "p": 100
+      }
+    ],
+    "wayama-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 161.5
+      }
+    ],
+    "wayama-royal": [
+      {
+        "d": "2026-12-06",
+        "p": 161.5
+      }
+    ],
+    "wicked-one-raw": [
+      {
+        "d": "2026-12-06",
+        "p": 104.44
+      }
+    ],
+    "wicked-one-upset": [
+      {
+        "d": "2026-12-06",
+        "p": 104.44
+      }
+    ],
+    "windy-bgl-metallic-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 135.42
+      }
+    ],
+    "windy-elite": [
+      {
+        "d": "2026-12-06",
+        "p": 330.18
+      }
+    ],
+    "windy-elite-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 271.91
+      }
+    ],
+    "winning-custom": [
+      {
+        "d": "2026-12-06",
+        "p": 699.99
+      }
+    ],
+    "winning-classic-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 899.99
+      }
+    ],
+    "winning-classic": [
+      {
+        "d": "2026-12-06",
+        "p": 899.99
+      }
+    ],
+    "winning-co-ms-600-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 1344.72
+      }
+    ],
+    "winning-co-ms-600b": [
+      {
+        "d": "2026-12-06",
+        "p": 1452.73
+      }
+    ],
+    "winning-co-ms-600b-sunset": [
+      {
+        "d": "2026-12-06",
+        "p": 1452.73
+      }
+    ],
+    "winning-custom-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 899.99
+      }
+    ],
+    "winning-ms-series-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 689.64
+      }
+    ],
+    "winning-ms-300-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 1074.7
+      }
+    ],
+    "winning-ms-600-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 1128.7
+      }
+    ],
+    "winning-ms-600b": [
+      {
+        "d": "2026-12-06",
+        "p": 1074.7
+      }
+    ],
+    "xprt-fight-gear-v2-xprt": [
+      {
+        "d": "2026-12-06",
+        "p": 37.8
+      }
+    ],
+    "xprt-fight-gear-competitor-v1-xprt": [
+      {
+        "d": "2026-12-06",
+        "p": 42.12
+      }
+    ],
+    "xprt-fight-gear-conquest-darkness-v9-xprt": [
+      {
+        "d": "2026-12-06",
+        "p": 63.73
+      }
+    ],
+    "xprt-fight-gear-carnage-enforcer-v4-xprt": [
+      {
+        "d": "2026-12-06",
+        "p": 52.92
+      }
+    ],
+    "xprt-fight-gear-enforcer-phantom-v4-xprt": [
+      {
+        "d": "2026-12-06",
+        "p": 52.92
+      }
+    ],
+    "xprt-fight-gear-icon-mx-xprt": [
+      {
+        "d": "2026-12-06",
+        "p": 106.93
+      }
+    ],
+    "xprt-fight-gear-icon-koningsblauw-mx-xprt": [
+      {
+        "d": "2026-12-06",
+        "p": 106.93
+      }
+    ],
+    "xprt-fight-gear-icon-lava-mx-xprt": [
+      {
+        "d": "2026-12-06",
+        "p": 106.93
+      }
+    ],
+    "xprt-fight-gear-legend-pro-v3-xprt": [
+      {
+        "d": "2026-12-06",
+        "p": 106.93
+      }
+    ],
+    "xprt-fight-gear-legend-pro-retro-v3-xprt": [
+      {
+        "d": "2026-12-06",
+        "p": 106.93
+      }
+    ],
+    "xprt-fight-gear-amethyst-pro-v3-xprt": [
+      {
+        "d": "2026-12-06",
+        "p": 74.53
+      }
+    ],
+    "xprt-fight-gear-pro-v3-xprt": [
+      {
+        "d": "2026-12-06",
+        "p": 54.01
+      }
+    ],
+    "xprt-fight-gear-claymore-pro-v3-xprt": [
+      {
+        "d": "2026-12-06",
+        "p": 54.01
+      }
+    ],
+    "xprt-fight-gear-day-dead-pro-v3-xprt": [
+      {
+        "d": "2026-12-06",
+        "p": 106.93
+      }
+    ],
+    "xprt-fight-gear-hawaii-pro-tiki-v3-xprt": [
+      {
+        "d": "2026-12-06",
+        "p": 106.93
+      }
+    ],
+    "xprt-fight-gear-leger-pro-v3-xprt": [
+      {
+        "d": "2026-12-06",
+        "p": 106.93
+      }
+    ],
+    "xprt-fight-gear-mask-pro-samurai-v3-xprt": [
+      {
+        "d": "2026-12-06",
+        "p": 106.93
+      }
+    ],
+    "xprt-fight-gear-king-pro-spirit-v3-xprt": [
+      {
+        "d": "2026-12-06",
+        "p": 106.93
+      }
+    ],
+    "xprt-fight-gear-ii-king-pro-spirit-v3-xprt": [
+      {
+        "d": "2026-12-06",
+        "p": 106.93
+      }
+    ],
+    "xprt-fight-gear-striker-xprt": [
+      {
+        "d": "2026-12-06",
+        "p": 54.01
+      }
+    ],
+    "xprt-fight-gear-top-xprt": [
+      {
+        "d": "2026-12-06",
+        "p": 74.53
+      }
+    ],
+    "xprt-fight-gear-crush-pro-v3-xprt-women": [
+      {
+        "d": "2026-12-06",
+        "p": 106.93
+      }
+    ],
+    "xprt-fight-gear-v2-xprt-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 37.8
+      }
+    ],
+    "xprt-fight-gear-competitor-v1-xprt-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 32.4
+      }
+    ],
+    "xprt-fight-gear-duo-v1-xprt-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 37.8
+      }
+    ],
+    "xprt-fight-gear-bomber-enforcer-v4-xprt-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 37.8
+      }
+    ],
+    "xprt-fight-gear-carnage-enforcer-v4-xprt-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 37.8
+      }
+    ],
+    "xprt-fight-gear-enforcer-phantom-v4-xprt-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 42.12
+      }
+    ],
+    "xprt-fight-gear-dragon-fantasy-v2-xprt-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 42.12
+      }
+    ],
+    "xprt-fight-gear-nations-suriname-v2-xprt-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 42.12
+      }
+    ],
+    "xprt-fight-gear-top-xprt-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 52.92
+      }
+    ],
+    "xprt-fight-gear-v2-vision-xprt-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 37.8
+      }
+    ],
+    "xprt-fight-gear-v1-winner-xprt-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 42.12
+      }
+    ],
+    "xprt-fight-gear-fantasy-girl-v2-xprt-kids": [
+      {
+        "d": "2026-12-06",
+        "p": 42.12
+      }
+    ],
+    "yibuko-classic-lace-up-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "yibuko-coffee-lace-up-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "yibuko-lollipop-lace-up-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "yibuko-crawford-lace-up-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "yibuko-edition-hot-limited-lace-up-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 99.99
+      }
+    ],
+    "yibuko-full-grain-lace-up-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 199
+      }
+    ],
+    "yibuko-full-grain-vintage-lace-up-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 119
+      }
+    ],
+    "yokkao-institution": [
+      {
+        "d": "2026-12-06",
+        "p": 127.49
+      }
+    ],
+    "yokkao-lettering": [
+      {
+        "d": "2026-12-06",
+        "p": 129.99
+      }
+    ],
+    "yokkao-matrix": [
+      {
+        "d": "2026-12-06",
+        "p": 154.99
+      }
+    ],
+    "yokkao-ko": [
+      {
+        "d": "2026-12-06",
+        "p": 194.99
+      }
+    ],
+    "yokkao-ground-mma": [
+      {
+        "d": "2026-12-06",
+        "p": 109
+      }
+    ],
+    "yokkao-ii-khalifa-kush": [
+      {
+        "d": "2026-12-06",
+        "p": 159
+      }
+    ],
+    "yokkao-late-show": [
+      {
+        "d": "2026-12-06",
+        "p": 184.95
+      }
+    ],
+    "yokkao-matrix-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 155
+      }
+    ],
+    "yokkao-custom-power": [
+      {
+        "d": "2026-12-06",
+        "p": 159
+      }
+    ],
+    "yuth-line-sport": [
+      {
+        "d": "2026-12-06",
+        "p": 103.58
+      }
+    ],
+    "yuth-line-powder-sport": [
+      {
+        "d": "2026-12-06",
+        "p": 82.86
+      }
+    ],
+    "yuth-competition-lace-up": [
+      {
+        "d": "2026-12-06",
+        "p": 91.3
+      }
+    ],
+    "yuth-line-signature": [
+      {
+        "d": "2026-12-06",
+        "p": 91.3
+      }
+    ],
+    "yuth-line-powder": [
+      {
+        "d": "2026-12-06",
+        "p": 82.86
+      }
+    ]
+  }
 }

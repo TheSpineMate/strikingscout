@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-05T00:13:01.111Z",
+  "generatedAt": "2026-12-06T18:51:28.455Z",
   "multiTitleMerges": [
     {
       "slug": "fairtex-bgv1",
       "title": "Fairtex BGV1 Muay Thai Gloves",
       "brand": "Fairtex",
       "category": "muay-thai-gloves",
-      "inStockStoreCount": 18,
+      "inStockStoreCount": 17,
       "priceRangeUsd": [
-        63.88,
-        155.77
+        69.77,
+        155.37
       ],
       "distinctRawTitles": [
         "Fairtex BGV1 Muay Thai Gloves",
@@ -102,10 +102,10 @@
       "title": "Fairtex BGV14 Microfiber Muay Thai Gloves",
       "brand": "Fairtex",
       "category": "muay-thai-gloves",
-      "inStockStoreCount": 15,
+      "inStockStoreCount": 14,
       "priceRangeUsd": [
-        53.23,
-        162.26
+        58.14,
+        161.85
       ],
       "distinctRawTitles": [
         "Fairtex BGV14 'Solid Black' Muay Thai Gloves",
@@ -162,10 +162,10 @@
       "title": "Fairtex BGV19 Deluxe Tight-Fit Muay Thai Gloves",
       "brand": "Fairtex",
       "category": "muay-thai-gloves",
-      "inStockStoreCount": 15,
+      "inStockStoreCount": 14,
       "priceRangeUsd": [
-        67.87,
-        161.32
+        74.13,
+        160.93
       ],
       "distinctRawTitles": [
         "Fairtex BGV19 Muay Thai Gloves - Deluxe Tight-Fit",
@@ -203,10 +203,10 @@
       "title": "Fairtex BGV9 Mexican Style Gloves",
       "brand": "Fairtex",
       "category": "muay-thai-gloves",
-      "inStockStoreCount": 14,
+      "inStockStoreCount": 13,
       "priceRangeUsd": [
-        74.52,
-        181.74
+        81.4,
+        181.27
       ],
       "distinctRawTitles": [
         "Fairtex BGV9 Mexican Style 'Heavy Hitter' Muay Thai Gloves",
@@ -260,8 +260,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 13,
       "priceRangeUsd": [
-        85.76,
-        205.66
+        93.67,
+        205.16
       ],
       "distinctRawTitles": [
         "TWINS Special BGVL-3 Muay Thai Gloves",
@@ -414,8 +414,8 @@
       "category": "sparring-gloves",
       "inStockStoreCount": 15,
       "priceRangeUsd": [
-        182.32,
-        302.07
+        182.21,
+        301.35
       ],
       "distinctRawTitles": [
         "Rival RS100 Professional Sparring Gloves - Red & Silver",
@@ -454,8 +454,8 @@
       "category": "sparring-gloves",
       "inStockStoreCount": 14,
       "priceRangeUsd": [
-        140.25,
-        247.94
+        140.16,
+        247.34
       ],
       "distinctRawTitles": [
         "Rival RS11V 'Evolution' Sparring Boxing Gloves",
@@ -492,10 +492,10 @@
       "title": "Fairtex BGL6 Pro Lace-Up Boxing Gloves",
       "brand": "Fairtex",
       "category": "muay-thai-gloves",
-      "inStockStoreCount": 12,
+      "inStockStoreCount": 11,
       "priceRangeUsd": [
-        59.88,
-        155.77
+        65.41,
+        155.37
       ],
       "distinctRawTitles": [
         "Fairtex Lace Up BGL6 (Multiple Colors)",
@@ -532,10 +532,10 @@
       "title": "Fairtex FGV18 Super Sparring MMA Gloves",
       "brand": "Fairtex",
       "category": "mma-gloves",
-      "inStockStoreCount": 12,
+      "inStockStoreCount": 11,
       "priceRangeUsd": [
-        55.89,
-        118.01
+        61.05,
+        117.72
       ],
       "distinctRawTitles": [
         "Fairtex FGV18 'Super Sparring' MMA/Grappling Gloves",
@@ -570,7 +570,7 @@
       "category": "bag-gloves",
       "inStockStoreCount": 13,
       "priceRangeUsd": [
-        185.83,
+        185.71,
         259.99
       ],
       "distinctRawTitles": [
@@ -600,10 +600,10 @@
       "title": "Fairtex BGV22 Metallic Muay Thai Gloves",
       "brand": "Fairtex",
       "category": "muay-thai-gloves",
-      "inStockStoreCount": 11,
+      "inStockStoreCount": 10,
       "priceRangeUsd": [
-        67.87,
-        171.35
+        74.13,
+        170.91
       ],
       "distinctRawTitles": [
         "Fairtex BGV22 'Metallic' Muay Thai Gloves",
@@ -632,10 +632,10 @@
       "title": "Fairtex BGV20 Pastel Muay Thai Gloves",
       "brand": "Fairtex",
       "category": "muay-thai-gloves",
-      "inStockStoreCount": 11,
+      "inStockStoreCount": 10,
       "priceRangeUsd": [
-        73.19,
-        162.3
+        79.94,
+        155
       ],
       "distinctRawTitles": [
         "Fairtex BGV20 Pastel Blue",
@@ -661,8 +661,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 10,
       "priceRangeUsd": [
-        65.21,
-        162.26
+        71.22,
+        161.85
       ],
       "distinctRawTitles": [
         "Fairtex BGV21 'Legacy' Muay Thai Gloves",
@@ -684,8 +684,8 @@
       "category": "sparring-gloves",
       "inStockStoreCount": 12,
       "priceRangeUsd": [
-        203.36,
-        337.52
+        203.23,
+        336.66
       ],
       "distinctRawTitles": [
         "Rival RFX-Guerrero Sparring Gloves - HDE-F - Red",
@@ -710,8 +710,8 @@
       "category": "bag-gloves",
       "inStockStoreCount": 11,
       "priceRangeUsd": [
-        140.25,
-        194.72
+        140.16,
+        194.22
       ],
       "distinctRawTitles": [
         "Rival RB11 Evolution Bag Gloves",
@@ -736,49 +736,14 @@
       ]
     },
     {
-      "slug": "fairtex-fgv12-mma",
-      "title": "Fairtex FGV12 Combat MMA Gloves",
-      "brand": "Fairtex",
-      "category": "mma-gloves",
-      "inStockStoreCount": 10,
-      "priceRangeUsd": [
-        54.56,
-        108
-      ],
-      "distinctRawTitles": [
-        "Gloves MMA Fairtex FGV12 Red Black Ultimate Combat (Leather)",
-        "Gloves MMA Fairtex FGV12 Black Red Ultimate Combat (Leather)",
-        "Gloves MMA Fairtex FGV12 Black Ultimate Combat (Leather)",
-        "Gloves MMA Fairtex FGV12 Blue Black Ultimate Combat (Leather)",
-        "Fairtex Boxing Gloves MMA FGV12 Black",
-        "Fairtex Boxing Gloves MMA FGV12 Black White",
-        "Fairtex Boxing Gloves MMA FGV12 White Black",
-        "FAIRTEX FGV12 - Ultimate MMA Gloves",
-        "Fairtex FGV12 Ultimate MMA Gloves Blue/Black",
-        "Fairtex FGV12 Ultimate MMA Gloves Yellow",
-        "Fairtex FGV12 Ultimate MMA Gloves Black",
-        "Fairtex FGV12 Ultimate MMA Gloves Red",
-        "Fairtex FGV12 Ultimate MMA Gloves - Blue",
-        "Fairtex FGV12 Ultimate MMA Gloves - Yellow",
-        "Fairtex FGV12 Ultimate MMA Gloves - Red",
-        "Fairtex FGV12 Ultimate MMA Gloves - Black",
-        "Fairtex Ultimate MMA Gloves - Red (FGV12)",
-        "Fairtex MMA Gloves FGV12",
-        "Fairtex FGV12 MMA Gloves Open Thumb Black/Black",
-        "Fairtex Open Palm MMA Gloves (FGV12)",
-        "MMA gloves Fairtex 4 oz FGV12",
-        "Fairtex Ultimate Combat Grappling Gloves FGV12"
-      ]
-    },
-    {
       "slug": "fairtex-bgv16",
       "title": "Fairtex BGV16 Tight-Fit Muay Thai Gloves",
       "brand": "Fairtex",
       "category": "muay-thai-gloves",
       "inStockStoreCount": 9,
       "priceRangeUsd": [
-        62.55,
-        150.5
+        68.32,
+        150.13
       ],
       "distinctRawTitles": [
         "Fairtex BGV16 Muay Thai Gloves",
@@ -808,14 +773,49 @@
       ]
     },
     {
+      "slug": "fairtex-fgv12-mma",
+      "title": "Fairtex FGV12 Combat MMA Gloves",
+      "brand": "Fairtex",
+      "category": "mma-gloves",
+      "inStockStoreCount": 9,
+      "priceRangeUsd": [
+        59.59,
+        108
+      ],
+      "distinctRawTitles": [
+        "Gloves MMA Fairtex FGV12 Red Black Ultimate Combat (Leather)",
+        "Gloves MMA Fairtex FGV12 Black Red Ultimate Combat (Leather)",
+        "Gloves MMA Fairtex FGV12 Black Ultimate Combat (Leather)",
+        "Gloves MMA Fairtex FGV12 Blue Black Ultimate Combat (Leather)",
+        "Fairtex Boxing Gloves MMA FGV12 Black",
+        "Fairtex Boxing Gloves MMA FGV12 Black White",
+        "Fairtex Boxing Gloves MMA FGV12 White Black",
+        "FAIRTEX FGV12 - Ultimate MMA Gloves",
+        "Fairtex FGV12 Ultimate MMA Gloves Blue/Black",
+        "Fairtex FGV12 Ultimate MMA Gloves Yellow",
+        "Fairtex FGV12 Ultimate MMA Gloves Black",
+        "Fairtex FGV12 Ultimate MMA Gloves Red",
+        "Fairtex FGV12 Ultimate MMA Gloves - Blue",
+        "Fairtex FGV12 Ultimate MMA Gloves - Yellow",
+        "Fairtex FGV12 Ultimate MMA Gloves - Red",
+        "Fairtex FGV12 Ultimate MMA Gloves - Black",
+        "Fairtex Ultimate MMA Gloves - Red (FGV12)",
+        "Fairtex MMA Gloves FGV12",
+        "Fairtex FGV12 MMA Gloves Open Thumb Black/Black",
+        "Fairtex Open Palm MMA Gloves (FGV12)",
+        "MMA gloves Fairtex 4 oz FGV12",
+        "Fairtex Ultimate Combat Grappling Gloves FGV12"
+      ]
+    },
+    {
       "slug": "rival-rb100-bag",
       "title": "Rival RB100 Bag Gloves",
       "brand": "Rival",
       "category": "bag-gloves",
       "inStockStoreCount": 11,
       "priceRangeUsd": [
-        185.83,
-        292.08
+        185.71,
+        291.34
       ],
       "distinctRawTitles": [
         "Rival Rb100 Pro Bag Gloves",
@@ -838,8 +838,8 @@
       "category": "sparring-gloves",
       "inStockStoreCount": 11,
       "priceRangeUsd": [
-        140.25,
-        220.68
+        140.16,
+        220.12
       ],
       "distinctRawTitles": [
         "RIVAL RS1 ULTRA SPARRING GLOVES 2.0",
@@ -865,37 +865,13 @@
       ]
     },
     {
-      "slug": "fairtex-bgv11",
-      "title": "Fairtex BGV11 FDAY Boxing Gloves",
-      "brand": "Fairtex",
-      "category": "muay-thai-gloves",
-      "inStockStoreCount": 9,
-      "priceRangeUsd": [
-        123,
-        181.74
-      ],
-      "distinctRawTitles": [
-        "Fairtex BGV11 'F-DAY' Muay Thai Gloves",
-        "Boxing Gloves Fairtex BGV11 F-Day",
-        "FAIRTEX BGV11 - Boxing Gloves - F-Day",
-        "Fairtex BGV11 F-Day Boxing Gloves Olive Green",
-        "Fairtex BGV11 F-Day Boxing Gloves Green",
-        "Fairtex BGV11 F-Day Boxing Gloves - Olive Green",
-        "Fairtex Muay Thai Gloves - \"F Day\" (BGV11)",
-        "Fairtex BGV11 FDAY Boxing Gloves",
-        "Fairtex F-Day Green Army Boxing Gloves (BGV11)",
-        "Fairtex BGV11 F-Day Boxing Gloves",
-        "Fairtex Active Duty Boxing Gloves BGV11"
-      ]
-    },
-    {
       "slug": "fairtex-bgl7-lace-up",
       "title": "Fairtex BGL7 Mexican Style Lace-Up Gloves",
       "brand": "Fairtex",
       "category": "muay-thai-gloves",
       "inStockStoreCount": 8,
       "priceRangeUsd": [
-        82.51,
+        90.12,
         169
       ],
       "distinctRawTitles": [
@@ -927,8 +903,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 8,
       "priceRangeUsd": [
-        82.8,
-        205.66
+        90.44,
+        205.16
       ],
       "distinctRawTitles": [
         "Boxing Gloves Twins Special BGLL-1 Lace-Up Blue (Leather)",
@@ -951,14 +927,38 @@
       ]
     },
     {
+      "slug": "fairtex-bgv11",
+      "title": "Fairtex BGV11 FDAY Boxing Gloves",
+      "brand": "Fairtex",
+      "category": "muay-thai-gloves",
+      "inStockStoreCount": 8,
+      "priceRangeUsd": [
+        123,
+        181.27
+      ],
+      "distinctRawTitles": [
+        "Fairtex BGV11 'F-DAY' Muay Thai Gloves",
+        "Boxing Gloves Fairtex BGV11 F-Day",
+        "FAIRTEX BGV11 - Boxing Gloves - F-Day",
+        "Fairtex BGV11 F-Day Boxing Gloves Olive Green",
+        "Fairtex BGV11 F-Day Boxing Gloves Green",
+        "Fairtex BGV11 F-Day Boxing Gloves - Olive Green",
+        "Fairtex Muay Thai Gloves - \"F Day\" (BGV11)",
+        "Fairtex BGV11 FDAY Boxing Gloves",
+        "Fairtex F-Day Green Army Boxing Gloves (BGV11)",
+        "Fairtex BGV11 F-Day Boxing Gloves",
+        "Fairtex Active Duty Boxing Gloves BGV11"
+      ]
+    },
+    {
       "slug": "rival-2-0-rs2v-super",
       "title": "Rival RS2V Super Sparring Gloves 2.0",
       "brand": "Rival",
       "category": "sparring-gloves",
       "inStockStoreCount": 10,
       "priceRangeUsd": [
-        108.69,
-        193.8
+        108.62,
+        193.34
       ],
       "distinctRawTitles": [
         "Rival RS2V 'Super Sparring' Boxing Gloves 2.0",
@@ -986,7 +986,7 @@
       "category": "bag-gloves",
       "inStockStoreCount": 10,
       "priceRangeUsd": [
-        154.27,
+        154.17,
         269.99
       ],
       "distinctRawTitles": [
@@ -1011,8 +1011,8 @@
       "category": "bag-gloves",
       "inStockStoreCount": 10,
       "priceRangeUsd": [
-        35.06,
-        59.55
+        35.03,
+        59.41
       ],
       "distinctRawTitles": [
         "Rival RB5 Bag Mitts",
@@ -1035,8 +1035,8 @@
       "category": "sparring-gloves",
       "inStockStoreCount": 10,
       "priceRangeUsd": [
-        77.13,
-        129.82
+        77.08,
+        129.5
       ],
       "distinctRawTitles": [
         "Rival RS80V Impulse Sparring Gloves - Green & Black",
@@ -1059,10 +1059,10 @@
       "title": "Fairtex BGV6 Angular Sparring Muay Thai Gloves",
       "brand": "Fairtex",
       "category": "sparring-gloves",
-      "inStockStoreCount": 8,
+      "inStockStoreCount": 7,
       "priceRangeUsd": [
-        70.53,
-        182.4
+        77.04,
+        181.93
       ],
       "distinctRawTitles": [
         "Fairtex BGV6 Angular Sparring Gloves",
@@ -1086,9 +1086,9 @@
       "title": "Fairtex FGV17 Super Sparring Gloves",
       "brand": "Fairtex",
       "category": "mma-gloves",
-      "inStockStoreCount": 8,
+      "inStockStoreCount": 7,
       "priceRangeUsd": [
-        54.56,
+        59.59,
         110
       ],
       "distinctRawTitles": [
@@ -1110,41 +1110,6 @@
       ]
     },
     {
-      "slug": "fairtex-fgv15-mma",
-      "title": "Fairtex FGV15 MMA Gloves",
-      "brand": "Fairtex",
-      "category": "mma-gloves",
-      "inStockStoreCount": 8,
-      "priceRangeUsd": [
-        85,
-        115
-      ],
-      "distinctRawTitles": [
-        "Fairtex FGV15 MMA Sparring Glove",
-        "Gloves MMA Fairtex FGV15 Blue (Leather)",
-        "Gloves MMA Fairtex FGV15 Red (Leather)",
-        "Gloves MMA Fairtex FGV15 Black (Leather)",
-        "Fairtex Boxing Gloves MMA FGV15 Sparring Gloves - Double Wrist Wrap Closure",
-        "FAIRTEX FGV15 - MMA Sparring Gloves",
-        "Fairtex FGV15 MMA Sparring Gloves Blue",
-        "Fairtex FGV15 MMA Sparring Gloves Black",
-        "Fairtex FGV15 MMA Sparring Gloves Yellow",
-        "Fairtex FGV15 MMA Sparring Gloves Red",
-        "Fairtex FGV15 MMA Sparring Gloves - Yellow",
-        "Fairtex FGV15 MMA Sparring Gloves - Red",
-        "Fairtex FGV15 MMA Sparring Gloves - Blue",
-        "Fairtex FGV15 MMA Sparring Gloves - Black",
-        "Fairtex MMA Sparring Gloves - FGV15",
-        "Fairtex MMA Sparring Gloves FGV15 - Black",
-        "Fairtex FGV15 Sparring MMA Gloves Black",
-        "MMA Gloves Fairtex 7 oz FGV15 Yellow",
-        "MMA Gloves Fairtex 7 oz FGV15 Blue",
-        "MMA Gloves Fairtex 7 oz FGV15 Red",
-        "MMA gloves Fairtex 7 oz FGV15",
-        "Fairtex Open Palm Sparring Gloves FGV15 - Double Wrist Wrap Closure"
-      ]
-    },
-    {
       "slug": "cleto-reyes-classic",
       "title": "Cleto Reyes Hook & Loop Training Gloves",
       "brand": "Cleto Reyes",
@@ -1152,7 +1117,7 @@
       "inStockStoreCount": 7,
       "priceRangeUsd": [
         229.99,
-        379.06
+        378.09
       ],
       "distinctRawTitles": [
         "Cleto Reyes Hook & Loop Training Boxing Gloves",
@@ -1217,8 +1182,8 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 7,
       "priceRangeUsd": [
-        140.25,
-        206.41
+        140.16,
+        205.89
       ],
       "distinctRawTitles": [
         "Hayabusa T3 Boxing Gloves",
@@ -1254,8 +1219,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 7,
       "priceRangeUsd": [
-        150.58,
-        205.66
+        150.19,
+        205.16
       ],
       "distinctRawTitles": [
         "Twins Special [BGVL-4] Boxing Gloves",
@@ -1308,14 +1273,49 @@
       ]
     },
     {
+      "slug": "fairtex-fgv15-mma",
+      "title": "Fairtex FGV15 MMA Gloves",
+      "brand": "Fairtex",
+      "category": "mma-gloves",
+      "inStockStoreCount": 7,
+      "priceRangeUsd": [
+        85,
+        115
+      ],
+      "distinctRawTitles": [
+        "Fairtex FGV15 MMA Sparring Glove",
+        "Gloves MMA Fairtex FGV15 Blue (Leather)",
+        "Gloves MMA Fairtex FGV15 Red (Leather)",
+        "Gloves MMA Fairtex FGV15 Black (Leather)",
+        "Fairtex Boxing Gloves MMA FGV15 Sparring Gloves - Double Wrist Wrap Closure",
+        "FAIRTEX FGV15 - MMA Sparring Gloves",
+        "Fairtex FGV15 MMA Sparring Gloves Blue",
+        "Fairtex FGV15 MMA Sparring Gloves Black",
+        "Fairtex FGV15 MMA Sparring Gloves Yellow",
+        "Fairtex FGV15 MMA Sparring Gloves Red",
+        "Fairtex FGV15 MMA Sparring Gloves - Yellow",
+        "Fairtex FGV15 MMA Sparring Gloves - Red",
+        "Fairtex FGV15 MMA Sparring Gloves - Blue",
+        "Fairtex FGV15 MMA Sparring Gloves - Black",
+        "Fairtex MMA Sparring Gloves - FGV15",
+        "Fairtex MMA Sparring Gloves FGV15 - Black",
+        "Fairtex FGV15 Sparring MMA Gloves Black",
+        "MMA Gloves Fairtex 7 oz FGV15 Yellow",
+        "MMA Gloves Fairtex 7 oz FGV15 Blue",
+        "MMA Gloves Fairtex 7 oz FGV15 Red",
+        "MMA gloves Fairtex 7 oz FGV15",
+        "Fairtex Open Palm Sparring Gloves FGV15 - Double Wrist Wrap Closure"
+      ]
+    },
+    {
       "slug": "fairtex-bgv25",
       "title": "Fairtex BGV25 F-Day 2 Muay Thai Gloves",
       "brand": "Fairtex",
       "category": "muay-thai-gloves",
       "inStockStoreCount": 7,
       "priceRangeUsd": [
-        73.19,
-        168.12
+        79.94,
+        167.69
       ],
       "distinctRawTitles": [
         "Fairtex BGV25 'F-DAY 2' Muay Thai Gloves",
@@ -1334,8 +1334,8 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 9,
       "priceRangeUsd": [
-        154.27,
-        264.01
+        154.17,
+        262.08
       ],
       "distinctRawTitles": [
         "Rival RFX-Guerrero Pro Fight Gloves - HDE-F - White",
@@ -1361,8 +1361,8 @@
       "category": "bag-gloves",
       "inStockStoreCount": 9,
       "priceRangeUsd": [
-        84.15,
-        139.67
+        84.09,
+        139.33
       ],
       "distinctRawTitles": [
         "Rival RB50 Intelli-Shock Compact Bag Gloves",
@@ -1384,8 +1384,8 @@
       "category": "sparring-gloves",
       "inStockStoreCount": 8,
       "priceRangeUsd": [
-        157.78,
-        269.59
+        157.68,
+        268.94
       ],
       "distinctRawTitles": [
         "Rival RS1 (Leather)",
@@ -1406,8 +1406,8 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 8,
       "priceRangeUsd": [
-        154.27,
-        264.01
+        154.17,
+        262.08
       ],
       "distinctRawTitles": [
         "RFX-Guerrero Pro Fight Gloves - SF-H",
@@ -1430,8 +1430,8 @@
       "category": "bag-gloves",
       "inStockStoreCount": 8,
       "priceRangeUsd": [
-        77.13,
-        129.81
+        77.08,
+        129.48
       ],
       "distinctRawTitles": [
         "RB80 Impulse Bag Gloves",
@@ -1449,8 +1449,8 @@
       "category": "sparring-gloves",
       "inStockStoreCount": 7,
       "priceRangeUsd": [
-        217.39,
-        363.48
+        217.25,
+        362.55
       ],
       "distinctRawTitles": [
         "Rival RFX-Guerrero-V P4P Edition",
@@ -1465,14 +1465,34 @@
       ]
     },
     {
+      "slug": "rival-professional-rs100v",
+      "title": "Rival RS100V Professional Sparring Gloves",
+      "brand": "Rival",
+      "category": "sparring-gloves",
+      "inStockStoreCount": 7,
+      "priceRangeUsd": [
+        196.22,
+        278.39
+      ],
+      "distinctRawTitles": [
+        "RS100V Professional Sparring Gloves",
+        "RIVAL RS100V - Professional Sparring Gloves",
+        "Bokshandschoenen Rival Pro Sparring RS100V Zwart-Goud",
+        "Bokshandschoenen Rival Pro Sparring RS100V Blauw",
+        "Bokshandschoenen Rival Pro Sparring RS100V Groen",
+        "Bokshandschoenen Rival Pro Sparring RS100V Rood",
+        "Bokshandschoenen Rival Pro Sparring RS100V Wit"
+      ]
+    },
+    {
       "slug": "venum-challenger-mma",
       "title": "Venum Challenger MMA Gloves",
       "brand": "Venum",
       "category": "mma-gloves",
       "inStockStoreCount": 6,
       "priceRangeUsd": [
-        39.69,
-        58.41
+        39.4,
+        58.26
       ],
       "distinctRawTitles": [
         "Gloves MMA Venum Challenger Matte Black",
@@ -1495,7 +1515,7 @@
       "inStockStoreCount": 6,
       "priceRangeUsd": [
         87.99,
-        129.81
+        129.48
       ],
       "distinctRawTitles": [
         "Venum Elite Boxing Gloves",
@@ -1563,32 +1583,14 @@
       ]
     },
     {
-      "slug": "fairtex-bgv26-harmony-six",
-      "title": "Fairtex BGV26 Harmony Six Boxing Gloves",
-      "brand": "Fairtex",
-      "category": "muay-thai-gloves",
-      "inStockStoreCount": 6,
-      "priceRangeUsd": [
-        149,
-        197.84
-      ],
-      "distinctRawTitles": [
-        "Fairtex BGV26 'Harmony Six' Muay Thai Gloves",
-        "Black/Gold Fairtex BGV26 Harmony Six Boxing Gloves",
-        "Fairtex BGV26 Harmony Six Boxing Gloves",
-        "Muay Thai gloves Fairtex BGV26 Harmony Six",
-        "Fairtex Harmony Six Boxing Gloves BGV26"
-      ]
-    },
-    {
       "slug": "twins-special-bgvl4p-pastel",
       "title": "Twins Special BGVL4P Pastel Muay Thai Gloves",
       "brand": "Twins Special",
       "category": "muay-thai-gloves",
       "inStockStoreCount": 5,
       "priceRangeUsd": [
-        91.67,
-        194.72
+        100.13,
+        194.22
       ],
       "distinctRawTitles": [
         "Twins Special Boxing Gloves BGVL4P Sky Blue",
@@ -1626,8 +1628,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 5,
       "priceRangeUsd": [
-        100.55,
-        201.21
+        109.82,
+        200.69
       ],
       "distinctRawTitles": [
         "Twins Special [FBGVL4-52] ''NAGAS'' Boxing Gloves",
@@ -1647,8 +1649,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 5,
       "priceRangeUsd": [
-        130,
-        181.74
+        125,
+        181.27
       ],
       "distinctRawTitles": [
         "Primo Emblem 2.0 Boxing Gloves Onyx Black",
@@ -1664,8 +1666,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 5,
       "priceRangeUsd": [
-        130,
-        181.74
+        125,
+        181.27
       ],
       "distinctRawTitles": [
         "Primo Mamba Series Boxing Gloves Slate Grey",
@@ -1701,7 +1703,7 @@
       "inStockStoreCount": 5,
       "priceRangeUsd": [
         109,
-        141.5
+        141.14
       ],
       "distinctRawTitles": [
         "Hayabusa T3 Hybrid",
@@ -1721,7 +1723,7 @@
       "inStockStoreCount": 5,
       "priceRangeUsd": [
         115,
-        164.76
+        163.55
       ],
       "distinctRawTitles": [
         "Fairtex BGV1C-PLUS Muay Thai Gloves",
@@ -1753,14 +1755,32 @@
       ]
     },
     {
+      "slug": "fairtex-bgv26-harmony-six",
+      "title": "Fairtex BGV26 Harmony Six Boxing Gloves",
+      "brand": "Fairtex",
+      "category": "muay-thai-gloves",
+      "inStockStoreCount": 5,
+      "priceRangeUsd": [
+        149,
+        196.39
+      ],
+      "distinctRawTitles": [
+        "Fairtex BGV26 'Harmony Six' Muay Thai Gloves",
+        "Black/Gold Fairtex BGV26 Harmony Six Boxing Gloves",
+        "Fairtex BGV26 Harmony Six Boxing Gloves",
+        "Muay Thai gloves Fairtex BGV26 Harmony Six",
+        "Fairtex Harmony Six Boxing Gloves BGV26"
+      ]
+    },
+    {
       "slug": "rival-2-0-rb1-ultra-bag",
       "title": "Rival RB1 Ultra Bag Gloves 2.0",
       "brand": "Rival",
       "category": "bag-gloves",
       "inStockStoreCount": 7,
       "priceRangeUsd": [
-        80.64,
-        142.79
+        80.59,
+        142.42
       ],
       "distinctRawTitles": [
         "RB1 Ultra Bag Gloves 2.0",
@@ -1775,8 +1795,8 @@
       "category": "bag-gloves",
       "inStockStoreCount": 7,
       "priceRangeUsd": [
-        49.08,
-        85.36
+        49.05,
+        84.73
       ],
       "distinctRawTitles": [
         "Rival RB7 Fitness Plus Bag Gloves Blue/Grey",
@@ -1799,7 +1819,7 @@
       "category": "bag-gloves",
       "inStockStoreCount": 6,
       "priceRangeUsd": [
-        80.64,
+        80.59,
         144.95
       ],
       "distinctRawTitles": [
@@ -1811,26 +1831,6 @@
       ]
     },
     {
-      "slug": "rival-professional-rs100v",
-      "title": "Rival RS100V Professional Sparring Gloves",
-      "brand": "Rival",
-      "category": "sparring-gloves",
-      "inStockStoreCount": 6,
-      "priceRangeUsd": [
-        196.35,
-        279.1
-      ],
-      "distinctRawTitles": [
-        "RS100V Professional Sparring Gloves",
-        "RIVAL RS100V - Professional Sparring Gloves",
-        "Bokshandschoenen Rival Pro Sparring RS100V Zwart-Goud",
-        "Bokshandschoenen Rival Pro Sparring RS100V Blauw",
-        "Bokshandschoenen Rival Pro Sparring RS100V Groen",
-        "Bokshandschoenen Rival Pro Sparring RS100V Rood",
-        "Bokshandschoenen Rival Pro Sparring RS100V Wit"
-      ]
-    },
-    {
       "slug": "venum-4-0-challenger",
       "title": "Venum Challenger 4.0 Boxing Gloves",
       "brand": "Venum",
@@ -1838,7 +1838,7 @@
       "inStockStoreCount": 5,
       "priceRangeUsd": [
         31.99,
-        86.01
+        85.38
       ],
       "distinctRawTitles": [
         "Venum Challenger 4.0 Boxing Gloves Royal Blue",
@@ -1895,7 +1895,7 @@
       "inStockStoreCount": 5,
       "priceRangeUsd": [
         38.49,
-        71.4
+        71.22
       ],
       "distinctRawTitles": [
         "Boxing Gloves Venum Contender 1.5 XT 3D Black Gold Muay Thai Style (Synthetic Leather)",
@@ -1933,7 +1933,7 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 5,
       "priceRangeUsd": [
-        151.47,
+        151.11,
         249.99
       ],
       "distinctRawTitles": [
@@ -1945,36 +1945,14 @@
       ]
     },
     {
-      "slug": "fairtex-bgv14pt-painter",
-      "title": "Fairtex BGV14PT Painter Muay Thai Gloves",
-      "brand": "Fairtex",
-      "category": "muay-thai-gloves",
-      "inStockStoreCount": 5,
-      "priceRangeUsd": [
-        110,
-        161.63
-      ],
-      "distinctRawTitles": [
-        "Boxing Gloves Fairtex BGV14PT Painter Black (Synthetic Leather)",
-        "Fairtex Muay Thai Gloves - Painter Black (BGV14PT)",
-        "Fairtex Muay Thai Gloves - Painter White (BGV14PT)",
-        "Boxing gloves Fairtex BGV14PT Painter",
-        "Fairtex Painter Boxing Gloves BGV14PT - Black",
-        "Fairtex Painter Boxing Gloves BGV14PT - Black/White",
-        "Fairtex Painter Boxing Gloves BGV14PT",
-        "Fairtex Painter Boxing Gloves - BGV14PT Black/White",
-        "Fairtex Painter Boxing Gloves - BGV14PT Black"
-      ]
-    },
-    {
       "slug": "venum-1-5-contender-kids",
       "title": "Venum Contender 1.5 Kids Boxing Gloves",
       "brand": "Venum",
       "category": "boxing-gloves",
       "inStockStoreCount": 5,
       "priceRangeUsd": [
-        36.34,
-        58.41
+        36.24,
+        58.26
       ],
       "distinctRawTitles": [
         "Venum Contender 1.5 Kids Boxing Gloves White/Silver",
@@ -1997,7 +1975,7 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 5,
       "priceRangeUsd": [
-        99.95,
+        99.69,
         110
       ],
       "distinctRawTitles": [
@@ -2023,7 +2001,7 @@
       "inStockStoreCount": 5,
       "priceRangeUsd": [
         44.99,
-        66.16
+        65.68
       ],
       "distinctRawTitles": [
         "Venum Contender 1.5 Boxing Gloves Grey/Gold",
@@ -2067,7 +2045,7 @@
       "inStockStoreCount": 5,
       "priceRangeUsd": [
         59.99,
-        77.88
+        77.68
       ],
       "distinctRawTitles": [
         "Boxing Gloves Venum Challenger 2.5 White/Silver (Synthetic Leather)",
@@ -2104,7 +2082,7 @@
       "inStockStoreCount": 5,
       "priceRangeUsd": [
         99.99,
-        142.79
+        142.42
       ],
       "distinctRawTitles": [
         "Venum Elite Evo Boxing Gloves Black/Bronze",
@@ -2136,7 +2114,7 @@
       "inStockStoreCount": 5,
       "priceRangeUsd": [
         149.99,
-        194.72
+        194.22
       ],
       "distinctRawTitles": [
         "Boxing Gloves Venum Giant 3.0 - Nappa Leather Black",
@@ -2165,7 +2143,7 @@
       "inStockStoreCount": 5,
       "priceRangeUsd": [
         41.99,
-        77.88
+        77.68
       ],
       "distinctRawTitles": [
         "Impact Evo MMA Sparring gloves",
@@ -2183,30 +2161,14 @@
       ]
     },
     {
-      "slug": "fairtex-beauty-bgv24-edition-limited-survival",
-      "title": "Fairtex Beauty of Survival Boxing Gloves BGV24 - Limited Edition",
-      "brand": "Fairtex",
-      "category": "muay-thai-gloves",
-      "inStockStoreCount": 5,
-      "priceRangeUsd": [
-        149,
-        194.72
-      ],
-      "distinctRawTitles": [
-        "Fairtex BGV24 'The Beauty of Survival' Limited Edition Muay Thai Gloves",
-        "Fairtex BGV24 The Beauty of Survival Limited Edition Boxing Gloves",
-        "Fairtex Beauty of Survival Boxing Gloves BGV24 - Limited Edition"
-      ]
-    },
-    {
       "slug": "yuth-line",
       "title": "Yuth Gold Line Boxing Gloves",
       "brand": "Yuth",
       "category": "muay-thai-gloves",
       "inStockStoreCount": 4,
       "priceRangeUsd": [
-        65.51,
-        103.84
+        65.03,
+        103.58
       ],
       "distinctRawTitles": [
         "Yuth Sport Line Boxing Gloves - Blue",
@@ -2225,14 +2187,36 @@
       ]
     },
     {
+      "slug": "fairtex-bgv14pt-painter",
+      "title": "Fairtex BGV14PT Painter Muay Thai Gloves",
+      "brand": "Fairtex",
+      "category": "muay-thai-gloves",
+      "inStockStoreCount": 4,
+      "priceRangeUsd": [
+        110,
+        161.21
+      ],
+      "distinctRawTitles": [
+        "Boxing Gloves Fairtex BGV14PT Painter Black (Synthetic Leather)",
+        "Fairtex Muay Thai Gloves - Painter Black (BGV14PT)",
+        "Fairtex Muay Thai Gloves - Painter White (BGV14PT)",
+        "Boxing gloves Fairtex BGV14PT Painter",
+        "Fairtex Painter Boxing Gloves BGV14PT - Black",
+        "Fairtex Painter Boxing Gloves BGV14PT - Black/White",
+        "Fairtex Painter Boxing Gloves BGV14PT",
+        "Fairtex Painter Boxing Gloves - BGV14PT Black/White",
+        "Fairtex Painter Boxing Gloves - BGV14PT Black"
+      ]
+    },
+    {
       "slug": "sting-armaplus",
       "title": "Sting Armaplus Boxing Gloves",
       "brand": "Sting",
       "category": "boxing-gloves",
       "inStockStoreCount": 4,
       "priceRangeUsd": [
-        59.52,
-        84.37
+        59.08,
+        84.15
       ],
       "distinctRawTitles": [
         "Sting Armaplus Boxing Glove",
@@ -2251,8 +2235,8 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 4,
       "priceRangeUsd": [
-        33.08,
-        46.56
+        32.84,
+        46.44
       ],
       "distinctRawTitles": [
         "Adidas Combat 50 Boxing Gloves",
@@ -2263,30 +2247,14 @@
       ]
     },
     {
-      "slug": "fairtex-bgv1-falcon",
-      "title": "Fairtex BGV1 Falcon Gloves",
-      "brand": "Fairtex",
-      "category": "muay-thai-gloves",
-      "inStockStoreCount": 4,
-      "priceRangeUsd": [
-        133,
-        181.3
-      ],
-      "distinctRawTitles": [
-        "Boxing Gloves Fairtex BGV1 Falcon Muay Thai Style (Leather)",
-        "Fairtex BGV1 Falcon Gloves",
-        "Fairtex BGV1 Gold Falcon Boxing Gloves"
-      ]
-    },
-    {
       "slug": "hayabusa-kanpeki-t3",
       "title": "Hayabusa Kanpeki T3 Boxing Gloves",
       "brand": "Hayabusa",
       "category": "boxing-gloves",
       "inStockStoreCount": 4,
       "priceRangeUsd": [
-        161.29,
-        221.63
+        161.18,
+        220.01
       ],
       "distinctRawTitles": [
         "Hayabusa T3 'Kanpeki' Boxing Gloves",
@@ -2302,6 +2270,22 @@
       ]
     },
     {
+      "slug": "fairtex-bgv1-falcon",
+      "title": "Fairtex BGV1 Falcon Gloves",
+      "brand": "Fairtex",
+      "category": "muay-thai-gloves",
+      "inStockStoreCount": 4,
+      "priceRangeUsd": [
+        133,
+        179.97
+      ],
+      "distinctRawTitles": [
+        "Boxing Gloves Fairtex BGV1 Falcon Muay Thai Style (Leather)",
+        "Fairtex BGV1 Falcon Gloves",
+        "Fairtex BGV1 Gold Falcon Boxing Gloves"
+      ]
+    },
+    {
       "slug": "cleto-reyes-classic-lace-up",
       "title": "Cleto Reyes Traditional Lace-Up Training Gloves",
       "brand": "Cleto Reyes",
@@ -2309,7 +2293,7 @@
       "inStockStoreCount": 4,
       "priceRangeUsd": [
         269,
-        323.73
+        322.95
       ],
       "distinctRawTitles": [
         "Cleto Reyes Traditional Boxing Gloves - Lace",
@@ -2352,8 +2336,8 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 4,
       "priceRangeUsd": [
-        49.08,
-        62.85
+        49.05,
+        62.39
       ],
       "distinctRawTitles": [
         "Engage E-Series Boxing Gloves",
@@ -2372,7 +2356,7 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 4,
       "priceRangeUsd": [
-        39.67,
+        39.38,
         50
       ],
       "distinctRawTitles": [
@@ -2390,7 +2374,7 @@
       "category": "sparring-gloves",
       "inStockStoreCount": 4,
       "priceRangeUsd": [
-        198.47,
+        197.02,
         249.99
       ],
       "distinctRawTitles": [
@@ -2414,7 +2398,7 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 4,
       "priceRangeUsd": [
-        33.05,
+        32.81,
         40
       ],
       "distinctRawTitles": [
@@ -2432,8 +2416,8 @@
       "category": "sparring-gloves",
       "inStockStoreCount": 4,
       "priceRangeUsd": [
-        198.47,
-        233.66
+        197.02,
+        233.07
       ],
       "distinctRawTitles": [
         "Sting Viper X Sparring Glove Hook & Loop",
@@ -2445,26 +2429,6 @@
       ]
     },
     {
-      "slug": "fairtex-bgvg3-glory-x",
-      "title": "Fairtex x Glory BGVG3 Boxing Gloves",
-      "brand": "Fairtex",
-      "category": "muay-thai-gloves",
-      "inStockStoreCount": 4,
-      "priceRangeUsd": [
-        138.29,
-        193.8
-      ],
-      "distinctRawTitles": [
-        "Fairtex X Glory BGVG3 Boxing Gloves Black/Gold",
-        "Fairtex X Glory BGVG3 Velcro Boxing Gloves - Black-Gold",
-        "Fairtex x Glory BGVG3 Boxing Gloves",
-        "Boxing gloves Fairtex x Glory BGVG3 Black-gold",
-        "Boxing gloves Fairtex x Glory BGVG3 Black-silver",
-        "Boxing gloves Fairtex x Glory BGVG3 White-gold",
-        "Fairtex x Glory Kickboxing Gloves BGVG3"
-      ]
-    },
-    {
       "slug": "fly-2-pro-superlace-x-lace-up",
       "title": "Fly Superlace Pro X 2 Gloves (Lace-Up)",
       "brand": "Fly",
@@ -2472,7 +2436,7 @@
       "inStockStoreCount": 4,
       "priceRangeUsd": [
         219.99,
-        246.66
+        246.03
       ],
       "distinctRawTitles": [
         "Fly Superlace X (Pro X 2)",
@@ -2523,7 +2487,7 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 4,
       "priceRangeUsd": [
-        173.23,
+        172.82,
         219
       ],
       "distinctRawTitles": [
@@ -2540,12 +2504,28 @@
       "inStockStoreCount": 4,
       "priceRangeUsd": [
         245,
-        259.63
+        258.96
       ],
       "distinctRawTitles": [
         "Fairtex “Yamantaka” Limited Edition",
         "Fairtex YAMANTAKA Limited Edition Boxing Gloves",
         "Fairtex Yamantaka Limited Edition Boxing Gloves"
+      ]
+    },
+    {
+      "slug": "fairtex-beauty-bgv24-edition-limited-survival",
+      "title": "Fairtex Beauty of Survival Boxing Gloves BGV24 - Limited Edition",
+      "brand": "Fairtex",
+      "category": "muay-thai-gloves",
+      "inStockStoreCount": 4,
+      "priceRangeUsd": [
+        149,
+        194.22
+      ],
+      "distinctRawTitles": [
+        "Fairtex BGV24 'The Beauty of Survival' Limited Edition Muay Thai Gloves",
+        "Fairtex BGV24 The Beauty of Survival Limited Edition Boxing Gloves",
+        "Fairtex Beauty of Survival Boxing Gloves BGV24 - Limited Edition"
       ]
     },
     {
@@ -2555,8 +2535,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 4,
       "priceRangeUsd": [
-        204.46,
-        233.66
+        202.96,
+        233.07
       ],
       "distinctRawTitles": [
         "Fairtex Yamantaka Boxing Gloves",
@@ -2570,8 +2550,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 4,
       "priceRangeUsd": [
-        100.55,
-        220.88
+        109.82,
+        220.35
       ],
       "distinctRawTitles": [
         "Twins Special Fancy Boxing Gloves FBGVL4-66",
@@ -2587,8 +2567,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 4,
       "priceRangeUsd": [
-        106.46,
-        201.21
+        116.28,
+        200.69
       ],
       "distinctRawTitles": [
         "Twins Special Fancy FBGVL4-54 Grass",
@@ -2603,8 +2583,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 4,
       "priceRangeUsd": [
-        100.55,
-        201.21
+        109.82,
+        200.69
       ],
       "distinctRawTitles": [
         "Twins Special Fancy FBGVL4-53 Skull Orange/Black Boxing Gloves",
@@ -2622,8 +2602,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 4,
       "priceRangeUsd": [
-        109.42,
-        201.21
+        119.51,
+        200.69
       ],
       "distinctRawTitles": [
         "Twins Special Fancy Boxing Gloves FBGVL4-55/GY Demon",
@@ -2638,8 +2618,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 4,
       "priceRangeUsd": [
-        103.5,
-        201.21
+        113.05,
+        200.69
       ],
       "distinctRawTitles": [
         "Twins Special Fancy Boxing Gloves FBGVL4-58 \"Kabuki\"",
@@ -2655,8 +2635,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 4,
       "priceRangeUsd": [
-        109.42,
-        201.21
+        119.51,
+        200.69
       ],
       "distinctRawTitles": [
         "Twins Special Fancy Boxing Gloves FBGVL4-59 \"Barong\"",
@@ -2671,8 +2651,8 @@
       "category": "sparring-gloves",
       "inStockStoreCount": 6,
       "priceRangeUsd": [
-        52.59,
-        91.97
+        52.55,
+        91.3
       ],
       "distinctRawTitles": [
         "Rival RS60V 2.0 Workout Sparring Gloves Black",
@@ -2689,8 +2669,8 @@
       "category": "bag-gloves",
       "inStockStoreCount": 6,
       "priceRangeUsd": [
-        35.06,
-        58.89
+        35.03,
+        58.46
       ],
       "distinctRawTitles": [
         "Rival RB4 Aero Bag Gloves Aqua",
@@ -2711,8 +2691,8 @@
       "category": "sparring-gloves",
       "inStockStoreCount": 6,
       "priceRangeUsd": [
-        203.36,
-        334.55
+        203.23,
+        333.75
       ],
       "distinctRawTitles": [
         "Rival RFX Guerrero SF-H",
@@ -2728,8 +2708,8 @@
       "category": "bag-gloves",
       "inStockStoreCount": 6,
       "priceRangeUsd": [
-        154.27,
-        246.65
+        154.17,
+        246.01
       ],
       "distinctRawTitles": [
         "Rival RFX-Guerrero-V Bag Glove SF-H",
@@ -2744,8 +2724,8 @@
       "category": "bag-gloves",
       "inStockStoreCount": 6,
       "priceRangeUsd": [
-        161.29,
-        258.77
+        161.18,
+        258.14
       ],
       "distinctRawTitles": [
         "Rival RFX-Guerrero Intelli-Shock Bag Gloves Cyber Edition",
@@ -2761,8 +2741,8 @@
       "category": "bag-gloves",
       "inStockStoreCount": 5,
       "priceRangeUsd": [
-        42.07,
-        78.74
+        42.04,
+        78.16
       ],
       "distinctRawTitles": [
         "Rival RB60 Workout Bag Gloves 2.0",
@@ -2772,28 +2752,22 @@
       ]
     },
     {
-      "slug": "venum-3-0-edition-giant-special",
-      "title": "Venum Giant 3.0 - Special Edition Boxing Gloves",
+      "slug": "venum-classic-impact",
+      "title": "Venum Impact Classic Boxing Gloves",
       "brand": "Venum",
       "category": "boxing-gloves",
       "inStockStoreCount": 4,
       "priceRangeUsd": [
-        108.16,
-        233.66
+        84.15,
+        129.48
       ],
       "distinctRawTitles": [
-        "Boxing Gloves Venum Giant 3.0 - Special Edition Dark Purple/Gold",
-        "Boxing Gloves Venum Giant 3.0 - Special Edition Navy Blue/Red",
-        "Boxing Gloves Venum Giant 3.0 - Special Edition Khaki/Bronze",
-        "Boxing Gloves Venum Giant 3.0 - Special Edition Red/Silver",
-        "Boxing Gloves Venum Giant 3.0 - Special Edition Navy/Gold",
-        "Boxing gloves Venum Giant 3.0 Special Edition Purple-gold",
-        "Boxing gloves Venum Giant 3.0 Special Edition Navy blue-red",
-        "Venum Giant 3.0 Boxing gloves - Dark Purple/Gold - Special Edition",
-        "Venum Giant 3.0 Boxing gloves - Navy/Gold - Special Edition",
-        "Venum Giant 3.0 Boxing gloves - Navy Blue/Red - Special Edition",
-        "Venum Giant 3.0 Boxing gloves - Red/Silver - Special Edition",
-        "Venum Giant 3.0 Boxing gloves - Khaki/Bronze - Special Edition"
+        "Venum Impact Classic Boxing Gloves Black",
+        "Venum Impact Classic Boxing Gloves Ivory",
+        "Venum Impact Classic Boxing Gloves",
+        "Venum Impact Classic Boxing Gloves - Ivory",
+        "Venum Impact Classic Boxing Gloves - Black",
+        "Venum Impact Impact Classic Boxing Gloves - Ivory"
       ]
     },
     {
@@ -2804,7 +2778,7 @@
       "inStockStoreCount": 4,
       "priceRangeUsd": [
         65.99,
-        108.26
+        108
       ],
       "distinctRawTitles": [
         "Impact Evo Boxing Gloves",
@@ -2828,7 +2802,7 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 4,
       "priceRangeUsd": [
-        145.39,
+        145.01,
         166
       ],
       "distinctRawTitles": [
@@ -2876,22 +2850,28 @@
       ]
     },
     {
-      "slug": "venum-classic-impact",
-      "title": "Venum Impact Classic Boxing Gloves",
+      "slug": "venum-3-0-edition-giant-special",
+      "title": "Venum Giant 3.0 - Special Edition Boxing Gloves",
       "brand": "Venum",
       "category": "boxing-gloves",
       "inStockStoreCount": 4,
       "priceRangeUsd": [
-        99.99,
-        129.81
+        179.99,
+        233.07
       ],
       "distinctRawTitles": [
-        "Venum Impact Classic Boxing Gloves Black",
-        "Venum Impact Classic Boxing Gloves Ivory",
-        "Venum Impact Classic Boxing Gloves",
-        "Venum Impact Classic Boxing Gloves - Ivory",
-        "Venum Impact Classic Boxing Gloves - Black",
-        "Venum Impact Impact Classic Boxing Gloves - Ivory"
+        "Boxing Gloves Venum Giant 3.0 - Special Edition Dark Purple/Gold",
+        "Boxing Gloves Venum Giant 3.0 - Special Edition Navy Blue/Red",
+        "Boxing Gloves Venum Giant 3.0 - Special Edition Khaki/Bronze",
+        "Boxing Gloves Venum Giant 3.0 - Special Edition Red/Silver",
+        "Boxing Gloves Venum Giant 3.0 - Special Edition Navy/Gold",
+        "Boxing gloves Venum Giant 3.0 Special Edition Purple-gold",
+        "Boxing gloves Venum Giant 3.0 Special Edition Navy blue-red",
+        "Venum Giant 3.0 Boxing gloves - Dark Purple/Gold - Special Edition",
+        "Venum Giant 3.0 Boxing gloves - Navy/Gold - Special Edition",
+        "Venum Giant 3.0 Boxing gloves - Navy Blue/Red - Special Edition",
+        "Venum Giant 3.0 Boxing gloves - Red/Silver - Special Edition",
+        "Venum Giant 3.0 Boxing gloves - Khaki/Bronze - Special Edition"
       ]
     },
     {
@@ -2901,8 +2881,8 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 4,
       "priceRangeUsd": [
-        116.84,
-        194.72
+        116.54,
+        194.22
       ],
       "distinctRawTitles": [
         "Venum Giant 3.0 Boxing Gloves Black/Gold",
@@ -2929,7 +2909,7 @@
       "inStockStoreCount": 4,
       "priceRangeUsd": [
         94.95,
-        110.33
+        110.05
       ],
       "distinctRawTitles": [
         "Red Rival RS4 Aero 2.0 Sparring Gloves",
@@ -2947,7 +2927,7 @@
       "inStockStoreCount": 4,
       "priceRangeUsd": [
         54.99,
-        58.41
+        58.26
       ],
       "distinctRawTitles": [
         "Gloves MMA Venum Challenger 2.0 Black/Silver",
@@ -2958,53 +2938,19 @@
       ]
     },
     {
-      "slug": "venum-hurricane",
-      "title": "Venum Hurricane Boxing Gloves",
-      "brand": "Venum",
-      "category": "boxing-gloves",
-      "inStockStoreCount": 3,
-      "priceRangeUsd": [
-        38,
-        123.32
-      ],
-      "distinctRawTitles": [
-        "Venum Hurricane Boxing Gloves Midnight Blue/White",
-        "Venum Hurricane Boxing Gloves Havana/White",
-        "Venum Hurricane Boxing Gloves",
-        "Venum Hurricane Boxing Gloves - Midnight Blue/ White",
-        "Venum Hurricane Boxing Gloves - Havana/ White"
-      ]
-    },
-    {
       "slug": "twins-special-fbgvl3-63",
       "title": "Twins Special [FBGVL3-63] ''YAK'' Boxing Gloves",
       "brand": "Twins Special",
       "category": "muay-thai-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        88.72,
-        220.88
+        96.9,
+        220.35
       ],
       "distinctRawTitles": [
         "Twins Special [FBGVL3-63] ''YAK'' Boxing Gloves",
         "Twins Special Fancy Boxing Gloves FBGVL3-63 Black",
         "Muay Thai gloves Twins Special FBGVL3-63 Yaktai"
-      ]
-    },
-    {
-      "slug": "fairtex-bgv1-edition-falcon-limited",
-      "title": "Fairtex Gold Falcon Limited Edition BGV1 Muay Thai Gloves",
-      "brand": "Fairtex",
-      "category": "muay-thai-gloves",
-      "inStockStoreCount": 3,
-      "priceRangeUsd": [
-        77.18,
-        179
-      ],
-      "distinctRawTitles": [
-        "Fairtex BGV1 'Falcon' Limited Edition Muay Thai Gloves",
-        "Fairtex Gold Falcon Limited Edition BGV1",
-        "Fairtex BGV1 Falcon Limited Edition Boxing Gloves - Gold"
       ]
     },
     {
@@ -3015,7 +2961,7 @@
       "inStockStoreCount": 3,
       "priceRangeUsd": [
         36,
-        81.77
+        81.56
       ],
       "distinctRawTitles": [
         "Venum Adrenaline Boxing Gloves Black/Red",
@@ -3029,14 +2975,65 @@
       ]
     },
     {
+      "slug": "venum-hurricane",
+      "title": "Venum Hurricane Boxing Gloves",
+      "brand": "Venum",
+      "category": "boxing-gloves",
+      "inStockStoreCount": 3,
+      "priceRangeUsd": [
+        38,
+        86.1
+      ],
+      "distinctRawTitles": [
+        "Venum Hurricane Boxing Gloves Midnight Blue/White",
+        "Venum Hurricane Boxing Gloves Havana/White",
+        "Venum Hurricane Boxing Gloves",
+        "Venum Hurricane Boxing Gloves - Midnight Blue/ White",
+        "Venum Hurricane Boxing Gloves - Havana/ White"
+      ]
+    },
+    {
+      "slug": "fairtex-bgv1-edition-falcon-limited",
+      "title": "Fairtex Gold Falcon Limited Edition BGV1 Muay Thai Gloves",
+      "brand": "Fairtex",
+      "category": "muay-thai-gloves",
+      "inStockStoreCount": 3,
+      "priceRangeUsd": [
+        84.3,
+        179
+      ],
+      "distinctRawTitles": [
+        "Fairtex BGV1 'Falcon' Limited Edition Muay Thai Gloves",
+        "Fairtex Gold Falcon Limited Edition BGV1",
+        "Fairtex BGV1 Falcon Limited Edition Boxing Gloves - Gold"
+      ]
+    },
+    {
+      "slug": "revgear-ms1-pro-mma",
+      "title": "Revgear Pro Series MS1 MMA Training & Sparring Gloves",
+      "brand": "Revgear",
+      "category": "mma-gloves",
+      "inStockStoreCount": 3,
+      "priceRangeUsd": [
+        59.99,
+        103.58
+      ],
+      "distinctRawTitles": [
+        "Gloves MMA Revgear Pro Series MS1 Training and Sparring Black (Leather)",
+        "REVGEAR - PRO SERIES MS1 MMA TRAINING AND SPARRING GLOVE - Yellow",
+        "REVGEAR - PRO SERIES MS1 MMA TRAINING AND SPARRING GLOVES - Colours Collection",
+        "Revgear Pro Series MS1 MMA Training & Sparring Gloves"
+      ]
+    },
+    {
       "slug": "twins-special-fbgvl4-61",
       "title": "Twins Special Fancy Boxing Gloves FBGVL4-61",
       "brand": "Twins Special",
       "category": "muay-thai-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        100.55,
-        201.21
+        109.82,
+        200.69
       ],
       "distinctRawTitles": [
         "Twins Special Fancy Boxing Gloves FBGVL4-61 Candy Black Green",
@@ -3048,31 +3045,14 @@
       ]
     },
     {
-      "slug": "revgear-ms1-pro-mma",
-      "title": "Revgear Pro Series MS1 MMA Training & Sparring Gloves",
-      "brand": "Revgear",
-      "category": "mma-gloves",
-      "inStockStoreCount": 3,
-      "priceRangeUsd": [
-        59.99,
-        103.84
-      ],
-      "distinctRawTitles": [
-        "Gloves MMA Revgear Pro Series MS1 Training and Sparring Black (Leather)",
-        "REVGEAR - PRO SERIES MS1 MMA TRAINING AND SPARRING GLOVE - Yellow",
-        "REVGEAR - PRO SERIES MS1 MMA TRAINING AND SPARRING GLOVES - Colours Collection",
-        "Revgear Pro Series MS1 MMA Training & Sparring Gloves"
-      ]
-    },
-    {
       "slug": "pro-box-essential",
       "title": "Pro-Box Pro Box Essential Leather Glove",
       "brand": "Pro-Box",
       "category": "boxing-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        38.93,
-        46.72
+        38.83,
+        46.6
       ],
       "distinctRawTitles": [
         "Pro-Box PU Essential Boxing Gloves Blue",
@@ -3092,8 +3072,8 @@
       "category": "sparring-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        52.59,
-        86.62
+        52.55,
+        86.41
       ],
       "distinctRawTitles": [
         "Rival RS60V Sparring Gloves",
@@ -3110,8 +3090,8 @@
       "category": "sparring-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        166.9,
-        246.66
+        166.79,
+        246.03
       ],
       "distinctRawTitles": [
         "Phenom SG-202S Sparring Gloves",
@@ -3126,8 +3106,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        79.4,
-        116.19
+        78.82,
+        115.89
       ],
       "distinctRawTitles": [
         "SKS Velcro Leather Boxing Gloves",
@@ -3150,8 +3130,8 @@
       "category": "sparring-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        178.12,
-        253.15
+        178.01,
+        252.5
       ],
       "distinctRawTitles": [
         "Phenom Elite SG-210S Velcro",
@@ -3167,8 +3147,8 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        376.47,
-        529.31
+        375.5,
+        525.44
       ],
       "distinctRawTitles": [
         "Leone Orlando Classico Laced Boxing Gloves Black",
@@ -3188,8 +3168,8 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        136.31,
-        191.85
+        135.98,
+        190.45
       ],
       "distinctRawTitles": [
         "Leone The Greatest Boxing Gloves White",
@@ -3207,7 +3187,7 @@
       "inStockStoreCount": 3,
       "priceRangeUsd": [
         139,
-        165.41
+        164.2
       ],
       "distinctRawTitles": [
         "YOKKAO 'The Flame' Muay Thai Gloves",
@@ -3228,13 +3208,31 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        93.46,
-        125.06
+        93.22,
+        124.14
       ],
       "distinctRawTitles": [
         "Yuth Supportive Boxing Gloves - Black/Silver",
         "Yuth Supportive Boxing Gloves",
         "Yuth Boxing Gloves - Supportive Black-Silver"
+      ]
+    },
+    {
+      "slug": "sting-approved-competition-world",
+      "title": "Sting Competition World Boxing Approved Boxing Gloves",
+      "brand": "Sting",
+      "category": "boxing-gloves",
+      "inStockStoreCount": 3,
+      "priceRangeUsd": [
+        118.22,
+        155.37
+      ],
+      "distinctRawTitles": [
+        "Sting Competition World Boxing Approved Boxing Gloves",
+        "Sting World Boxing Competition Approved Boxing Gloves Blue",
+        "Sting World Boxing Competition Approved Boxing Gloves Red",
+        "Boxing gloves Sting Competition Approved World Boxing Blue",
+        "Boxing gloves Sting Competition Approved World Boxing Red"
       ]
     },
     {
@@ -3245,7 +3243,7 @@
       "inStockStoreCount": 3,
       "priceRangeUsd": [
         60,
-        79.37
+        78.79
       ],
       "distinctRawTitles": [
         "Sting Taipan MMA Sparring Gloves",
@@ -3266,8 +3264,8 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        129.81,
-        168.72
+        129.48,
+        167.49
       ],
       "distinctRawTitles": [
         "Adidas Speed Tilt 350 Boxing Gloves",
@@ -3285,7 +3283,7 @@
       "inStockStoreCount": 3,
       "priceRangeUsd": [
         45,
-        116.83
+        116.53
       ],
       "distinctRawTitles": [
         "Venum Stealth Boxing Gloves",
@@ -3300,8 +3298,8 @@
       "category": "bag-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        45.66,
-        58.41
+        45.32,
+        58.26
       ],
       "distinctRawTitles": [
         "Rival Rb-Ftr1 Future Kids Bag Gloves",
@@ -3316,8 +3314,8 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        51.92,
-        64.9
+        51.78,
+        64.73
       ],
       "distinctRawTitles": [
         "Pro-Box Speed Spar Boxing Gloves Black/Blue",
@@ -3335,7 +3333,7 @@
       "inStockStoreCount": 3,
       "priceRangeUsd": [
         269.99,
-        337.52
+        336.66
       ],
       "distinctRawTitles": [
         "Rival RFX-Guerrero SF-H Lace Up Sparring Boxing Gloves",
@@ -3351,8 +3349,8 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        90.86,
-        112.45
+        90.63,
+        111.63
       ],
       "distinctRawTitles": [
         "Hayabusa S4 Boxing Gloves Black",
@@ -3375,80 +3373,6 @@
       ]
     },
     {
-      "slug": "leone-1947-classico-orlando",
-      "title": "Leone 1947 Leone Orlando Classico Boxing Gloves",
-      "brand": "Leone 1947",
-      "category": "boxing-gloves",
-      "inStockStoreCount": 3,
-      "priceRangeUsd": [
-        368.01,
-        529.31
-      ],
-      "distinctRawTitles": [
-        "Leone Orlando Classico Boxing Gloves Black",
-        "Leone Sport Orlando Classico Boxing Gloves Velcro Red",
-        "Leone Sport Orlando Classico Boxing Gloves Velcro Green",
-        "Leone Sport Orlando Classico Boxing Gloves Velcro Gold",
-        "Leone Sport Orlando Classico Boxing Gloves Velcro White",
-        "Leone Sport Orlando Classico Boxing Gloves Velcro Black",
-        "Boxing gloves Leone Sport Orlando Classico with Velcro Red",
-        "Boxing gloves Leone Sport Orlando Classico with Velcro Gold"
-      ]
-    },
-    {
-      "slug": "sting-aurora-women",
-      "title": "Sting Aurora Women's Boxing Gloves",
-      "brand": "Sting",
-      "category": "boxing-gloves",
-      "inStockStoreCount": 3,
-      "priceRangeUsd": [
-        49,
-        59.54
-      ],
-      "distinctRawTitles": [
-        "Sting Aurora Womens Boxing Glove",
-        "Sting Aurora Womens Boxing Gloves",
-        "Sting Aurora Womens Boxing Gloves Light Blue",
-        "Sting Aurora Womens Boxing Gloves Black/Peach",
-        "Aurora Women's Boxing Gloves"
-      ]
-    },
-    {
-      "slug": "adidas-250-hybrid",
-      "title": "Adidas Hybrid 250 Boxing Gloves",
-      "brand": "Adidas",
-      "category": "boxing-gloves",
-      "inStockStoreCount": 3,
-      "priceRangeUsd": [
-        63.6,
-        76.58
-      ],
-      "distinctRawTitles": [
-        "Adidas Hybrid 250 Boxing Gloves",
-        "Boxing gloves Adidas Hybrid 250 Training"
-      ]
-    },
-    {
-      "slug": "cleto-reyes-bag-core",
-      "title": "Cleto Reyes Bag Gloves",
-      "brand": "Cleto Reyes",
-      "category": "bag-gloves",
-      "inStockStoreCount": 3,
-      "priceRangeUsd": [
-        137.71,
-        165.39
-      ],
-      "distinctRawTitles": [
-        "Cleto Reyes Hook and Loop Bag Gloves",
-        "Cleto Reyes Hook and Loop Bag Gloves Black",
-        "Cleto Reyes Hook and Loop Bag Gloves Red",
-        "Zakhandschoenen Cleto Reyes Jet Black",
-        "Bag gloves Cleto Reyes with velcro",
-        "Bag gloves Cleto Reyes Red",
-        "Bag gloves Cleto Reyes Black"
-      ]
-    },
-    {
       "slug": "everlast-og-powerlock-pro",
       "title": "Everlast Powerlock OG Pro Fight Glove",
       "brand": "Everlast",
@@ -3456,7 +3380,7 @@
       "inStockStoreCount": 3,
       "priceRangeUsd": [
         149.99,
-        165.41
+        164.2
       ],
       "distinctRawTitles": [
         "Powerlock OG Pro Fight Glove",
@@ -3472,14 +3396,68 @@
       ]
     },
     {
+      "slug": "leone-1947-classico-orlando",
+      "title": "Leone 1947 Leone Orlando Classico Boxing Gloves",
+      "brand": "Leone 1947",
+      "category": "boxing-gloves",
+      "inStockStoreCount": 3,
+      "priceRangeUsd": [
+        367.13,
+        525.44
+      ],
+      "distinctRawTitles": [
+        "Leone Orlando Classico Boxing Gloves Black",
+        "Leone Sport Orlando Classico Boxing Gloves Velcro Red",
+        "Leone Sport Orlando Classico Boxing Gloves Velcro Green",
+        "Leone Sport Orlando Classico Boxing Gloves Velcro Gold",
+        "Leone Sport Orlando Classico Boxing Gloves Velcro White",
+        "Leone Sport Orlando Classico Boxing Gloves Velcro Black",
+        "Boxing gloves Leone Sport Orlando Classico with Velcro Red",
+        "Boxing gloves Leone Sport Orlando Classico with Velcro Gold"
+      ]
+    },
+    {
+      "slug": "adidas-250-hybrid",
+      "title": "Adidas Hybrid 250 Boxing Gloves",
+      "brand": "Adidas",
+      "category": "boxing-gloves",
+      "inStockStoreCount": 3,
+      "priceRangeUsd": [
+        63.44,
+        76.39
+      ],
+      "distinctRawTitles": [
+        "Adidas Hybrid 250 Boxing Gloves",
+        "Boxing gloves Adidas Hybrid 250 Training"
+      ]
+    },
+    {
+      "slug": "sting-aurora-women",
+      "title": "Sting Aurora Women's Boxing Gloves",
+      "brand": "Sting",
+      "category": "boxing-gloves",
+      "inStockStoreCount": 3,
+      "priceRangeUsd": [
+        49,
+        59.11
+      ],
+      "distinctRawTitles": [
+        "Sting Aurora Womens Boxing Glove",
+        "Sting Aurora Womens Boxing Gloves",
+        "Sting Aurora Womens Boxing Gloves Light Blue",
+        "Sting Aurora Womens Boxing Gloves Black/Peach",
+        "Aurora Women's Boxing Gloves"
+      ]
+    },
+    {
       "slug": "venum-2-0-challenger-kids",
       "title": "Venum Challenger 2.0 Kids Boxing Gloves",
       "brand": "Venum",
       "category": "boxing-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        38.97,
-        46.72
+        38.87,
+        46.6
       ],
       "distinctRawTitles": [
         "Venum Challenger 2.0 Kids Boxing Gloves Black/Black",
@@ -3497,8 +3475,8 @@
       "category": "mma-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        54.12,
-        64.9
+        53.99,
+        64.73
       ],
       "distinctRawTitles": [
         "Venum Challenger 3.0 MMA Sparring Gloves",
@@ -3517,6 +3495,26 @@
       ]
     },
     {
+      "slug": "cleto-reyes-bag-core",
+      "title": "Cleto Reyes Bag Gloves",
+      "brand": "Cleto Reyes",
+      "category": "bag-gloves",
+      "inStockStoreCount": 3,
+      "priceRangeUsd": [
+        137.38,
+        164.18
+      ],
+      "distinctRawTitles": [
+        "Cleto Reyes Hook and Loop Bag Gloves",
+        "Cleto Reyes Hook and Loop Bag Gloves Black",
+        "Cleto Reyes Hook and Loop Bag Gloves Red",
+        "Zakhandschoenen Cleto Reyes Jet Black",
+        "Bag gloves Cleto Reyes with velcro",
+        "Bag gloves Cleto Reyes Red",
+        "Bag gloves Cleto Reyes Black"
+      ]
+    },
+    {
       "slug": "fairtex-bgv14blu-wave",
       "title": "Fairtex Blue Wave Boxing Gloves BGV14BLU",
       "brand": "Fairtex",
@@ -3524,7 +3522,7 @@
       "inStockStoreCount": 3,
       "priceRangeUsd": [
         135,
-        161.63
+        161.21
       ],
       "distinctRawTitles": [
         "Fairtex Muay Thai Gloves - Blue Wave (BGV14BLU)",
@@ -3540,7 +3538,7 @@
       "inStockStoreCount": 3,
       "priceRangeUsd": [
         125,
-        148.64
+        148.26
       ],
       "distinctRawTitles": [
         "TKB Super Star",
@@ -3552,31 +3550,14 @@
       ]
     },
     {
-      "slug": "yokkao-power",
-      "title": "Yokkao Power Boxing Gloves",
-      "brand": "Yokkao",
-      "category": "muay-thai-gloves",
-      "inStockStoreCount": 3,
-      "priceRangeUsd": [
-        139,
-        165.39
-      ],
-      "distinctRawTitles": [
-        "YOKKAO 'Power' Muay Thai Gloves",
-        "Yokkao Power Boxing Gloves Black",
-        "Yokkao Power Boxing Gloves White",
-        "Power Boxing Gloves"
-      ]
-    },
-    {
       "slug": "rival-future-rs-ftr-kids",
       "title": "Rival RS-FTR Future Sparring Gloves - Youth",
       "brand": "Rival",
       "category": "sparring-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        58.89,
-        69.29
+        58.46,
+        69.13
       ],
       "distinctRawTitles": [
         "Rival RS-FTR Future Sparring Gloves (Kids)",
@@ -3589,6 +3570,23 @@
       ]
     },
     {
+      "slug": "yokkao-power",
+      "title": "Yokkao Power Boxing Gloves",
+      "brand": "Yokkao",
+      "category": "muay-thai-gloves",
+      "inStockStoreCount": 3,
+      "priceRangeUsd": [
+        139,
+        164.18
+      ],
+      "distinctRawTitles": [
+        "YOKKAO 'Power' Muay Thai Gloves",
+        "Yokkao Power Boxing Gloves Black",
+        "Yokkao Power Boxing Gloves White",
+        "Power Boxing Gloves"
+      ]
+    },
+    {
       "slug": "fairtex-bgv18",
       "title": "Fairtex Super Sparring Gloves BGV18",
       "brand": "Fairtex",
@@ -3596,7 +3594,7 @@
       "inStockStoreCount": 3,
       "priceRangeUsd": [
         129,
-        150.5
+        150.13
       ],
       "distinctRawTitles": [
         "FAIRTEX BGV18 - Super Sparring Boxing Gloves - Black/Gold",
@@ -3609,31 +3607,14 @@
       ]
     },
     {
-      "slug": "leone-1947-2-lace-up",
-      "title": "Leone 1947 Boxing gloves Leone Authentic 2 GN116L (Lace-Up)",
-      "brand": "Leone 1947",
-      "category": "boxing-gloves",
-      "inStockStoreCount": 3,
-      "priceRangeUsd": [
-        102.75,
-        150.46
-      ],
-      "distinctRawTitles": [
-        "Leone Authentic 2 Lace-Up Boxing Gloves White/Gold",
-        "Leone Authentic 2 Lace-Up Boxing Gloves Dark Grey",
-        "Leone 1947 Authentic 2 Boxing Gloves Lace Up White",
-        "Boxing gloves Leone Authentic 2 GN116L"
-      ]
-    },
-    {
       "slug": "hayabusa-t3-mma",
       "title": "Hayabusa T3 MMA Glove",
       "brand": "Hayabusa",
       "category": "mma-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        112.45,
-        129.82
+        111.63,
+        129.49
       ],
       "distinctRawTitles": [
         "Hayabusa T3 7oz MMA Glove",
@@ -3648,14 +3629,51 @@
       ]
     },
     {
+      "slug": "fairtex-bgvg3-glory-x",
+      "title": "Fairtex x Glory BGVG3 Boxing Gloves",
+      "brand": "Fairtex",
+      "category": "muay-thai-gloves",
+      "inStockStoreCount": 3,
+      "priceRangeUsd": [
+        137.28,
+        193.34
+      ],
+      "distinctRawTitles": [
+        "Fairtex X Glory BGVG3 Boxing Gloves Black/Gold",
+        "Fairtex X Glory BGVG3 Velcro Boxing Gloves - Black-Gold",
+        "Fairtex x Glory BGVG3 Boxing Gloves",
+        "Boxing gloves Fairtex x Glory BGVG3 Black-gold",
+        "Boxing gloves Fairtex x Glory BGVG3 Black-silver",
+        "Boxing gloves Fairtex x Glory BGVG3 White-gold",
+        "Fairtex x Glory Kickboxing Gloves BGVG3"
+      ]
+    },
+    {
+      "slug": "leone-1947-2-lace-up",
+      "title": "Leone 1947 Boxing gloves Leone Authentic 2 GN116L (Lace-Up)",
+      "brand": "Leone 1947",
+      "category": "boxing-gloves",
+      "inStockStoreCount": 3,
+      "priceRangeUsd": [
+        102.5,
+        150.08
+      ],
+      "distinctRawTitles": [
+        "Leone Authentic 2 Lace-Up Boxing Gloves White/Gold",
+        "Leone Authentic 2 Lace-Up Boxing Gloves Dark Grey",
+        "Leone 1947 Authentic 2 Boxing Gloves Lace Up White",
+        "Boxing gloves Leone Authentic 2 GN116L"
+      ]
+    },
+    {
       "slug": "fly-2-0-shadow-mma",
       "title": "Fly Shadow M 2.0 MMA Gloves",
       "brand": "Fly",
       "category": "mma-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        97.37,
-        110.33
+        97.12,
+        110.05
       ],
       "distinctRawTitles": [
         "Fly Shadow M 2.0 MMA Gloves",
@@ -3667,6 +3685,22 @@
       ]
     },
     {
+      "slug": "cleto-reyes-blackmamba-mma",
+      "title": "Cleto Reyes Black Mamba MMA Training Gloves",
+      "brand": "Cleto Reyes",
+      "category": "mma-gloves",
+      "inStockStoreCount": 3,
+      "priceRangeUsd": [
+        139.99,
+        183.51
+      ],
+      "distinctRawTitles": [
+        "Cleto Reyes 'Black Mamba' MMA Training Gloves",
+        "Cleto Reyes Black Mamba MMA Training Gloves",
+        "MMA gloves Cleto Reyes Black Mamba Training"
+      ]
+    },
+    {
       "slug": "fly-superloop-x",
       "title": "Fly Superloop X Boxing Gloves",
       "brand": "Fly",
@@ -3674,7 +3708,7 @@
       "inStockStoreCount": 3,
       "priceRangeUsd": [
         220,
-        246.66
+        246.03
       ],
       "distinctRawTitles": [
         "Fly Superloop X",
@@ -3695,8 +3729,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        146.06,
-        162.26
+        145.71,
+        161.85
       ],
       "distinctRawTitles": [
         "8 Weapons Big 8 Premium Boxing Gloves Black",
@@ -3719,30 +3753,14 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        35.04,
-        43.22
+        34.95,
+        43.11
       ],
       "distinctRawTitles": [
         "Adidas Speed 50 Boxing Gloves",
         "Adidas Speed 50 Boxing Gloves - Black/Gold",
         "Boxing gloves Adidas Speed 50 White",
         "Boxing gloves Adidas Speed 50 Black"
-      ]
-    },
-    {
-      "slug": "cleto-reyes-blackmamba-mma",
-      "title": "Cleto Reyes Black Mamba MMA Training Gloves",
-      "brand": "Cleto Reyes",
-      "category": "mma-gloves",
-      "inStockStoreCount": 3,
-      "priceRangeUsd": [
-        139.99,
-        183.95
-      ],
-      "distinctRawTitles": [
-        "Cleto Reyes 'Black Mamba' MMA Training Gloves",
-        "Cleto Reyes Black Mamba MMA Training Gloves",
-        "MMA gloves Cleto Reyes Black Mamba Training"
       ]
     },
     {
@@ -3753,7 +3771,7 @@
       "inStockStoreCount": 3,
       "priceRangeUsd": [
         179,
-        188.54
+        187.17
       ],
       "distinctRawTitles": [
         "YOKKAO 'Khalifa Kush' Muay Thai Gloves",
@@ -3768,7 +3786,7 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        165.39,
+        164.18,
         185
       ],
       "distinctRawTitles": [
@@ -3790,7 +3808,7 @@
       "inStockStoreCount": 3,
       "priceRangeUsd": [
         249,
-        251.43
+        249.59
       ],
       "distinctRawTitles": [
         "All Day 24oz Conditioning Glove",
@@ -3805,6 +3823,37 @@
       ]
     },
     {
+      "slug": "hit-n-move-all-day-balance-lace-up",
+      "title": "Hit N Move All Day Pro Balance Lace-Up Gloves",
+      "brand": "Hit N Move",
+      "category": "boxing-gloves",
+      "inStockStoreCount": 3,
+      "priceRangeUsd": [
+        249.59,
+        259
+      ],
+      "distinctRawTitles": [
+        "Hit N' Move Balance Lace Up",
+        "Hit N Move All Day Pro Balance Lace Up Gloves",
+        "Hit N Move All Day Pro Balance - Yellow/Black - Lace",
+        "Hit N Move All Day Pro Balance - Blue/Copper/Orange - Lace",
+        "Hit N Move All Day Pro Balance - Black - Lace",
+        "Hit N Move All Day Pro Balance - White - Lace",
+        "Hit N Move All Day Pro Balance Lace Up Boxing Gloves Blue/Copper/Orange (B16X)",
+        "Hit N Move All Day Pro Balance Lace Up Boxing Gloves Gold (LE-1X)",
+        "Hit N Move All Day Pro Balance Lace Up Boxing Gloves Orange",
+        "Hit N Move All Day Pro Balance Lace Up Boxing Gloves White Black (B10x)",
+        "Hit N Move All Day Pro Balance Lace Up Boxing Gloves Sky Blue",
+        "Hit N Move All Day Pro Balance Lace Up Boxing Gloves Red White",
+        "Hit N Move All Day Pro Balance Lace Up Boxing Gloves Neon",
+        "Hit N Move All Day Pro Balance Lace Up Boxing Gloves White Blue",
+        "Hit N Move All Day Pro Balance Lace Up Boxing Gloves Blue (B9X)",
+        "Hit N Move All Day Pro Balance Lace Up Boxing Gloves Red",
+        "Hit N Move All Day Pro Balance Lace Up Boxing Gloves White (B3X)",
+        "Hit N Move All Day Pro Balance Lace Up Boxing Gloves Black (B1X)"
+      ]
+    },
+    {
       "slug": "hit-n-move-all-day-balance",
       "title": "Hit N Move All Day Pro Balance Gloves",
       "brand": "Hit N Move",
@@ -3812,7 +3861,7 @@
       "inStockStoreCount": 3,
       "priceRangeUsd": [
         249,
-        258.34
+        257.68
       ],
       "distinctRawTitles": [
         "Hitnmove Pro balance Hook and Loop",
@@ -3839,81 +3888,14 @@
       ]
     },
     {
-      "slug": "hit-n-move-all-day-balance-lace-up",
-      "title": "Hit N Move All Day Pro Balance Lace-Up Gloves",
-      "brand": "Hit N Move",
-      "category": "boxing-gloves",
-      "inStockStoreCount": 3,
-      "priceRangeUsd": [
-        251.43,
-        259
-      ],
-      "distinctRawTitles": [
-        "Hit N' Move Balance Lace Up",
-        "Hit N Move All Day Pro Balance Lace Up Gloves",
-        "Hit N Move All Day Pro Balance - Yellow/Black - Lace",
-        "Hit N Move All Day Pro Balance - Blue/Copper/Orange - Lace",
-        "Hit N Move All Day Pro Balance - Black - Lace",
-        "Hit N Move All Day Pro Balance - White - Lace",
-        "Hit N Move All Day Pro Balance Lace Up Boxing Gloves Blue/Copper/Orange (B16X)",
-        "Hit N Move All Day Pro Balance Lace Up Boxing Gloves Gold (LE-1X)",
-        "Hit N Move All Day Pro Balance Lace Up Boxing Gloves Orange",
-        "Hit N Move All Day Pro Balance Lace Up Boxing Gloves White Black (B10x)",
-        "Hit N Move All Day Pro Balance Lace Up Boxing Gloves Sky Blue",
-        "Hit N Move All Day Pro Balance Lace Up Boxing Gloves Red White",
-        "Hit N Move All Day Pro Balance Lace Up Boxing Gloves Neon",
-        "Hit N Move All Day Pro Balance Lace Up Boxing Gloves White Blue",
-        "Hit N Move All Day Pro Balance Lace Up Boxing Gloves Blue (B9X)",
-        "Hit N Move All Day Pro Balance Lace Up Boxing Gloves Red",
-        "Hit N Move All Day Pro Balance Lace Up Boxing Gloves White (B3X)",
-        "Hit N Move All Day Pro Balance Lace Up Boxing Gloves Black (B1X)"
-      ]
-    },
-    {
-      "slug": "sting-python-kids-mma",
-      "title": "Sting Python Junior MMA Sparring Gloves",
-      "brand": "Sting",
-      "category": "mma-gloves",
-      "inStockStoreCount": 3,
-      "priceRangeUsd": [
-        32,
-        33.08
-      ],
-      "distinctRawTitles": [
-        "Sting Python Junior MMA Sparring Gloves",
-        "Python Junior MMA Sparring Gloves"
-      ]
-    },
-    {
-      "slug": "sting-python-mma",
-      "title": "Sting Python MMA Fight Gloves",
-      "brand": "Sting",
-      "category": "mma-gloves",
-      "inStockStoreCount": 3,
-      "priceRangeUsd": [
-        48,
-        49.62
-      ],
-      "distinctRawTitles": [
-        "Sting Python MMA Sparring Gloves",
-        "Sting Python MMA Sparring Gloves - White",
-        "Sting Python MMA Sparring Gloves - Black",
-        "Sting Python MMA Fight Gloves",
-        "Sting Python MMA Sparring Gloves Black/White",
-        "Sting Python MMA Sparring Gloves White/Black",
-        "Python MMA Sparring Gloves",
-        "Python MMA Fight Gloves"
-      ]
-    },
-    {
       "slug": "engage-w-i-p",
       "title": "Engage W.I.P Series Boxing Gloves",
       "brand": "Engage",
       "category": "boxing-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        105.84,
-        105.86
+        105.06,
+        105.09
       ],
       "distinctRawTitles": [
         "Engage W.I.P Series Boxing Gloves",
@@ -3931,8 +3913,8 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        105.84,
-        105.86
+        105.06,
+        105.09
       ],
       "distinctRawTitles": [
         "Engage W.I.P Series Boxing Gloves Lace Up - Black",
@@ -3949,8 +3931,8 @@
       "category": "mma-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        79.37,
-        79.39
+        78.79,
+        78.81
       ],
       "distinctRawTitles": [
         "Engage W.I.P Series MMA Grappling Gloves - Black",
@@ -3967,8 +3949,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        129.81,
-        129.81
+        129.48,
+        129.48
       ],
       "distinctRawTitles": [
         "Fairtex BGV1C-PLUS Microfibre Boxing Gloves Black",
@@ -3992,8 +3974,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        129.81,
-        129.81
+        129.48,
+        129.48
       ],
       "distinctRawTitles": [
         "Fairtex BGV1C-PLUS Microfibre Boxing Gloves Gun Metallic",
@@ -4008,8 +3990,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        188.24,
-        191.22
+        187.76,
+        189.83
       ],
       "distinctRawTitles": [
         "Fairtex Muay Thai Gloves - The Beauty of Survival (BGV24)",
@@ -4024,7 +4006,7 @@
       "inStockStoreCount": 3,
       "priceRangeUsd": [
         110,
-        144.91
+        143.85
       ],
       "distinctRawTitles": [
         "Fairtex BGV14Y 'Grunge Art' Muay Thai Gloves",
@@ -4039,8 +4021,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        204.46,
-        227.37
+        202.96,
+        226.82
       ],
       "distinctRawTitles": [
         "Fairtex Heart Of The Warrior Boxing Gloves",
@@ -4054,8 +4036,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        204.46,
-        227.37
+        202.96,
+        226.82
       ],
       "distinctRawTitles": [
         "Fairtex Resurrection Boxing Gloves",
@@ -4069,7 +4051,7 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        204.46,
+        202.96,
         245
       ],
       "distinctRawTitles": [
@@ -4085,8 +4067,8 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        90.86,
-        90.87
+        90.63,
+        90.64
       ],
       "distinctRawTitles": [
         "Fly Kids Team Gloves",
@@ -4105,7 +4087,7 @@
       "inStockStoreCount": 3,
       "priceRangeUsd": [
         464,
-        519.27
+        517.94
       ],
       "distinctRawTitles": [
         "Fly Superlace 2",
@@ -4121,8 +4103,8 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        246.65,
-        246.66
+        246.01,
+        246.03
       ],
       "distinctRawTitles": [
         "Fly Superloop Pro X 2 Boxing Gloves Grey",
@@ -4155,8 +4137,8 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        246.65,
-        246.66
+        246.01,
+        246.03
       ],
       "distinctRawTitles": [
         "Fly Superloop Pro X 2 Boxing Gloves Space Blue/Gold",
@@ -4172,8 +4154,8 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        123.32,
-        123.33
+        123,
+        123.01
       ],
       "distinctRawTitles": [
         "Fly Superloop Team Boxing Gloves White",
@@ -4192,7 +4174,7 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        258.05,
+        256.16,
         260
       ],
       "distinctRawTitles": [
@@ -4224,8 +4206,8 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        103.79,
-        103.84
+        103.53,
+        103.58
       ],
       "distinctRawTitles": [
         "Ringside Club Boxing Glove Black/White",
@@ -4246,8 +4228,8 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        142.74,
-        142.8
+        142.37,
+        142.44
       ],
       "distinctRawTitles": [
         "Ringside Pro Training G1 Boxing Gloves Blue/Red",
@@ -4270,8 +4252,8 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        155.72,
-        155.77
+        155.32,
+        155.37
       ],
       "distinctRawTitles": [
         "Ringside Pro Training G2 Boxing Gloves Volt/Black",
@@ -4300,7 +4282,7 @@
       "inStockStoreCount": 3,
       "priceRangeUsd": [
         144,
-        145.56
+        144.5
       ],
       "distinctRawTitles": [
         "Sting Evolution Boxing Gloves - Lace Up",
@@ -4312,13 +4294,49 @@
       ]
     },
     {
+      "slug": "sting-python-kids-mma",
+      "title": "Sting Python Junior MMA Sparring Gloves",
+      "brand": "Sting",
+      "category": "mma-gloves",
+      "inStockStoreCount": 3,
+      "priceRangeUsd": [
+        32,
+        32.84
+      ],
+      "distinctRawTitles": [
+        "Sting Python Junior MMA Sparring Gloves",
+        "Python Junior MMA Sparring Gloves"
+      ]
+    },
+    {
+      "slug": "sting-python-mma",
+      "title": "Sting Python MMA Fight Gloves",
+      "brand": "Sting",
+      "category": "mma-gloves",
+      "inStockStoreCount": 3,
+      "priceRangeUsd": [
+        48,
+        49.26
+      ],
+      "distinctRawTitles": [
+        "Sting Python MMA Sparring Gloves",
+        "Sting Python MMA Sparring Gloves - White",
+        "Sting Python MMA Sparring Gloves - Black",
+        "Sting Python MMA Fight Gloves",
+        "Sting Python MMA Sparring Gloves Black/White",
+        "Sting Python MMA Sparring Gloves White/Black",
+        "Python MMA Sparring Gloves",
+        "Python MMA Fight Gloves"
+      ]
+    },
+    {
       "slug": "title-classic",
       "title": "Title Boxeo Velcro Boxing Gloves",
       "brand": "Title",
       "category": "boxing-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        46.31,
+        45.97,
         109.99
       ],
       "distinctRawTitles": [
@@ -4363,8 +4381,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        194.72,
-        194.72
+        194.22,
+        194.22
       ],
       "distinctRawTitles": [
         "Twins Special BGVLA2-2T Air Flow Boxing Gloves - Black/White/Red",
@@ -4380,14 +4398,30 @@
       ]
     },
     {
+      "slug": "twins-special-bgvl15",
+      "title": "Twins Special Boxing Gloves BGVL15",
+      "brand": "Twins Special",
+      "category": "muay-thai-gloves",
+      "inStockStoreCount": 3,
+      "priceRangeUsd": [
+        106.59,
+        194.22
+      ],
+      "distinctRawTitles": [
+        "Twins Special Boxing Gloves BGVL15",
+        "Twins Special BGVL15 Boxing Gloves Black",
+        "Twins Special BGVL15 Boxing Gloves - Black"
+      ]
+    },
+    {
       "slug": "twins-special-fbgvl4-67",
       "title": "Twins Special Boxing Gloves FBGVL4-67",
       "brand": "Twins Special",
       "category": "muay-thai-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        100.55,
-        201.21
+        109.82,
+        200.69
       ],
       "distinctRawTitles": [
         "Twins Special [FBGVL4-67] ''SAK YANT'' Boxing Gloves",
@@ -4403,8 +4437,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        100.55,
-        201.21
+        109.82,
+        200.69
       ],
       "distinctRawTitles": [
         "Twins Special [FBGVL4-68] ''Graffiti'' Boxing Gloves",
@@ -4420,8 +4454,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        70.97,
-        188.24
+        77.52,
+        187.76
       ],
       "distinctRawTitles": [
         "Twins Special Weed Boxing Gloves FBGVL3-54 Cannabis Grass Green (Leather)",
@@ -4436,8 +4470,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        100.55,
-        201.21
+        109.82,
+        200.69
       ],
       "distinctRawTitles": [
         "Twins Special Fancy FBGVL4-49 Black/White Boxing Gloves",
@@ -4456,8 +4490,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        201.21,
-        201.21
+        200.69,
+        200.69
       ],
       "distinctRawTitles": [
         "Twins Special FBGVL4-57 Boxing Gloves - Aztec",
@@ -4471,8 +4505,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        100.55,
-        201.21
+        109.82,
+        200.69
       ],
       "distinctRawTitles": [
         "Twins Special Fancy Boxing Gloves FBGVL4-63 Black",
@@ -4486,8 +4520,8 @@
       "category": "muay-thai-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        201.21,
-        201.21
+        200.69,
+        200.69
       ],
       "distinctRawTitles": [
         "Twins Special FBGVL4-65 Boxing Gloves - Chess",
@@ -4501,8 +4535,8 @@
       "category": "bag-gloves",
       "inStockStoreCount": 5,
       "priceRangeUsd": [
-        66.61,
-        110.33
+        66.57,
+        110.05
       ],
       "distinctRawTitles": [
         "Rival RB2 Super 2.0 Bag Gloves White",
@@ -4519,8 +4553,8 @@
       "category": "bag-gloves",
       "inStockStoreCount": 5,
       "priceRangeUsd": [
-        175.31,
-        280.42
+        175.2,
+        279.75
       ],
       "distinctRawTitles": [
         "Bag gloves 10 Oz Rival RFX-Guerrero Intelli-Shock RJJ Edition",
@@ -4534,8 +4568,8 @@
       "category": "bag-gloves",
       "inStockStoreCount": 4,
       "priceRangeUsd": [
-        31.55,
-        51.92
+        31.53,
+        51.78
       ],
       "distinctRawTitles": [
         "Rival RB60C Workout Compact 2.0 Bag Gloves Black",
@@ -4550,8 +4584,8 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 4,
       "priceRangeUsd": [
-        112.2,
-        165.41
+        112.12,
+        164.2
       ],
       "distinctRawTitles": [
         "Rival Amateur Competition Fight Gloves (RFX-AC)",
@@ -4565,8 +4599,8 @@
       "category": "bag-gloves",
       "inStockStoreCount": 4,
       "priceRangeUsd": [
-        84.15,
-        125.06
+        84.09,
+        124.14
       ],
       "distinctRawTitles": [
         "Rival RB2 Super Bag Gloves",
@@ -4581,7 +4615,7 @@
       "inStockStoreCount": 3,
       "priceRangeUsd": [
         44.99,
-        97.34
+        97.09
       ],
       "distinctRawTitles": [
         "MMA gloves Venum Galactic 3.0 Red-silver",
@@ -4600,7 +4634,7 @@
       "inStockStoreCount": 3,
       "priceRangeUsd": [
         34.99,
-        54.12
+        64.73
       ],
       "distinctRawTitles": [
         "MMA gloves Venum Contender 1.5 XT 3D Black-gold",
@@ -4623,7 +4657,7 @@
       "inStockStoreCount": 3,
       "priceRangeUsd": [
         46.74,
-        59.54
+        64.73
       ],
       "distinctRawTitles": [
         "Venum Challenger 3.0 Boxing Gloves Black/Silver",
@@ -4653,8 +4687,8 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        227.17,
-        324.55
+        226.59,
+        323.72
       ],
       "distinctRawTitles": [
         "Venum Shield Pro Boxing Gloves",
@@ -4673,8 +4707,8 @@
       "category": "boxing-gloves",
       "inStockStoreCount": 3,
       "priceRangeUsd": [
-        227.17,
-        324.55
+        226.59,
+        323.72
       ],
       "distinctRawTitles": [
         "Venum Shield Pro Boxing Gloves with Laces Black/White",
@@ -4692,7 +4726,7 @@
       "inStockStoreCount": 3,
       "priceRangeUsd": [
         64.99,
-        84.37
+        84.15
       ],
       "distinctRawTitles": [
         "Amazonia Reborn Black-Red MMA Gloves Venum",
@@ -4711,7 +4745,7 @@
       "inStockStoreCount": 3,
       "priceRangeUsd": [
         54.99,
-        71.4
+        71.22
       ],
       "distinctRawTitles": [
         "Venum Contender 1.5 XT 3D Boxing Gloves Storm Blue",
@@ -4726,7 +4760,7 @@
       "inStockStoreCount": 3,
       "priceRangeUsd": [
         79.99,
-        103.84
+        103.58
       ],
       "distinctRawTitles": [
         "Boxing gloves Venum Impact Amazonia Reborn Black-Green",
@@ -4745,7 +4779,7 @@
       "inStockStoreCount": 3,
       "priceRangeUsd": [
         209.95,
-        259.63
+        258.96
       ],
       "distinctRawTitles": [
         "Rival RFX-Guerrero Intelli-shock Bag Gloves Croc Skin Edition",
@@ -4760,7 +4794,7 @@
       "inStockStoreCount": 3,
       "priceRangeUsd": [
         209.95,
-        259.63
+        258.96
       ],
       "distinctRawTitles": [
         "Rival RFX-Guerrero Intelli-shock Bag Gloves Snake Skin Edition",
@@ -4775,7 +4809,7 @@
       "inStockStoreCount": 3,
       "priceRangeUsd": [
         39.99,
-        44.14
+        44.03
       ],
       "distinctRawTitles": [
         "Venum Contender 1.5 XT Kids Boxing Gloves White Burgundy",
@@ -4803,7 +4837,7 @@
       "inStockStoreCount": 3,
       "priceRangeUsd": [
         79.99,
-        90.87
+        90.64
       ],
       "distinctRawTitles": [
         "Venum Impact Boxing Gloves Dark Camo/ Sand",
@@ -4814,47 +4848,6 @@
         "Venum Impact Stealth Boxing Gloves - Black/White",
         "Venum Impact Boxing Gloves - Black/Bronze",
         "Venum Impact Boxing Gloves - Khaki/Black"
-      ]
-    },
-    {
-      "slug": "venum-2-0-giant-mike-pro-tyson-lace-up",
-      "title": "Venum Giant 2.0 Mike Tyson Pro Boxing Gloves with Laces",
-      "brand": "Venum",
-      "category": "boxing-gloves",
-      "inStockStoreCount": 3,
-      "priceRangeUsd": [
-        227.17,
-        249.99
-      ],
-      "distinctRawTitles": [
-        "Venum Giant 2.0 Mike Tyson Pro Laced Boxing Gloves Deep Black/Optical White",
-        "Venum Giant 2.0 Mike Tyson Pro Boxing Gloves with Laces - Black/Gold",
-        "Venum Giant 2.0 Mike Tyson Pro Boxing Gloves with Laces - Black/Red",
-        "Venum Giant 2.0 Mike Tyson Pro Boxing Gloves with Laces - Deep Black/Optical White"
-      ]
-    },
-    {
-      "slug": "venum-reverso",
-      "title": "Venum Reverso Boxing Gloves",
-      "brand": "Venum",
-      "category": "boxing-gloves",
-      "inStockStoreCount": 3,
-      "priceRangeUsd": [
-        60,
-        136.3
-      ],
-      "distinctRawTitles": [
-        "Venum Reverso Boxing Gloves Dark Purple/Gold",
-        "Venum Reverso Boxing Gloves – Black/Gold",
-        "Venum Reverso Boxing Gloves – Black/Silver",
-        "Venum Reverso Boxing Gloves – Black/Red",
-        "Venum Reverso Boxing Gloves - Chocolate/Gold",
-        "Venum Reverso Boxing Gloves - Emerald Green/Gold",
-        "Venum Reverso Boxing Gloves - Cherry Red/Gold",
-        "Venum Reverso Boxing Gloves - Camel/Royal Blue",
-        "Venum Reverso Boxing Gloves - Snow White/Black",
-        "Venum Reverso Boxing Gloves - Black/Black",
-        "Venum Reverso Boxing Gloves - Dark Purple/Gold"
       ]
     }
   ],
@@ -6102,11 +6095,11 @@
       "similarity": 0.86
     },
     {
-      "slugA": "everlast-mx2-lace-up",
-      "titleA": "Everlast Mx2 Training Gloves (Lace-Up)",
+      "slugA": "everlast-edition-limited-mx2-pro-lace-up",
+      "titleA": "Everlast Mx2 Pro Training Lace Up Gloves",
       "closureA": "lace-up",
-      "slugB": "everlast-edition-limited-mx2-pro-lace-up",
-      "titleB": "Everlast Mx2 Pro Training Lace Up Gloves",
+      "slugB": "everlast-mx2-lace-up",
+      "titleB": "Everlast Mx2 Training Gloves (Lace-Up)",
       "closureB": "lace-up",
       "similarity": 0.86
     },
