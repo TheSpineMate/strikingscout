@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T04:49:30.671Z",
+  "generatedAt": "2026-12-07T15:25:41.625Z",
   "totalComparedProducts": 402,
   "stores": [
     {
@@ -9,11 +9,11 @@
       "country": "GB",
       "currency": "GBP",
       "type": "retailer",
-      "totalGloves": 871,
-      "inStockGloves": 525,
-      "participatesInComparisons": 136,
-      "uniqueComparisonsEnabled": 51,
-      "bestPriceCount": 39
+      "totalGloves": 872,
+      "inStockGloves": 527,
+      "participatesInComparisons": 137,
+      "uniqueComparisonsEnabled": 52,
+      "bestPriceCount": 40
     },
     {
       "storeId": "thefightfactory",
@@ -23,9 +23,9 @@
       "currency": "AUD",
       "type": "retailer",
       "totalGloves": 484,
-      "inStockGloves": 406,
-      "participatesInComparisons": 122,
-      "uniqueComparisonsEnabled": 56,
+      "inStockGloves": 407,
+      "participatesInComparisons": 124,
+      "uniqueComparisonsEnabled": 57,
       "bestPriceCount": 24
     },
     {
@@ -35,8 +35,8 @@
       "country": "IT",
       "currency": "EUR",
       "type": "retailer",
-      "totalGloves": 447,
-      "inStockGloves": 370,
+      "totalGloves": 449,
+      "inStockGloves": 369,
       "participatesInComparisons": 100,
       "uniqueComparisonsEnabled": 27,
       "bestPriceCount": 22
@@ -48,10 +48,10 @@
       "country": "GB",
       "currency": "GBP",
       "type": "retailer",
-      "totalGloves": 498,
-      "inStockGloves": 341,
-      "participatesInComparisons": 86,
-      "uniqueComparisonsEnabled": 31,
+      "totalGloves": 502,
+      "inStockGloves": 342,
+      "participatesInComparisons": 85,
+      "uniqueComparisonsEnabled": 30,
       "bestPriceCount": 28
     },
     {
@@ -127,10 +127,10 @@
       "currency": "USD",
       "type": "brand",
       "totalGloves": 225,
-      "inStockGloves": 225,
-      "participatesInComparisons": 44,
-      "uniqueComparisonsEnabled": 21,
-      "bestPriceCount": 32
+      "inStockGloves": 224,
+      "participatesInComparisons": 43,
+      "uniqueComparisonsEnabled": 20,
+      "bestPriceCount": 31
     },
     {
       "storeId": "muaythaifightgear",
@@ -179,7 +179,7 @@
       "currency": "GBP",
       "type": "brand",
       "totalGloves": 542,
-      "inStockGloves": 234,
+      "inStockGloves": 235,
       "participatesInComparisons": 36,
       "uniqueComparisonsEnabled": 14,
       "bestPriceCount": 7
@@ -208,7 +208,7 @@
       "inStockGloves": 47,
       "participatesInComparisons": 34,
       "uniqueComparisonsEnabled": 6,
-      "bestPriceCount": 9
+      "bestPriceCount": 10
     },
     {
       "storeId": "rival-ca",
@@ -263,6 +263,19 @@
       "bestPriceCount": 22
     },
     {
+      "storeId": "fightstorepro",
+      "name": "FightstorePro",
+      "domain": "fightstorepro.com",
+      "country": "GB",
+      "currency": "GBP",
+      "type": "retailer",
+      "totalGloves": 64,
+      "inStockGloves": 54,
+      "participatesInComparisons": 29,
+      "uniqueComparisonsEnabled": 3,
+      "bestPriceCount": 0
+    },
+    {
       "storeId": "titleboxing",
       "name": "TITLE Boxing",
       "domain": "titleboxing.com",
@@ -287,19 +300,6 @@
       "participatesInComparisons": 28,
       "uniqueComparisonsEnabled": 8,
       "bestPriceCount": 5
-    },
-    {
-      "storeId": "fightstorepro",
-      "name": "FightstorePro",
-      "domain": "fightstorepro.com",
-      "country": "GB",
-      "currency": "GBP",
-      "type": "retailer",
-      "totalGloves": 63,
-      "inStockGloves": 49,
-      "participatesInComparisons": 25,
-      "uniqueComparisonsEnabled": 3,
-      "bestPriceCount": 0
     },
     {
       "storeId": "rival-eu",
@@ -442,7 +442,7 @@
       "inStockGloves": 36,
       "participatesInComparisons": 6,
       "uniqueComparisonsEnabled": 4,
-      "bestPriceCount": 2
+      "bestPriceCount": 1
     },
     {
       "storeId": "punchequipment",
@@ -530,7 +530,7 @@
       "currency": "EUR",
       "type": "brand",
       "totalGloves": 154,
-      "inStockGloves": 144,
+      "inStockGloves": 145,
       "participatesInComparisons": 1,
       "uniqueComparisonsEnabled": 0,
       "bestPriceCount": 0
