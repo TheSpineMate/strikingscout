@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T16:49:37.101Z",
+  "generatedAt": "2026-12-09T17:57:25.512Z",
   "totalComparedProducts": 403,
   "stores": [
     {
@@ -36,7 +36,7 @@
       "currency": "EUR",
       "type": "retailer",
       "totalGloves": 449,
-      "inStockGloves": 367,
+      "inStockGloves": 368,
       "participatesInComparisons": 99,
       "uniqueComparisonsEnabled": 26,
       "bestPriceCount": 22
