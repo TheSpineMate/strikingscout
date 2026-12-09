@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T15:32:16.144Z",
-  "totalComparedProducts": 403,
+  "generatedAt": "2026-12-09T01:53:23.247Z",
+  "totalComparedProducts": 404,
   "stores": [
     {
       "storeId": "made4fighters",
@@ -10,7 +10,7 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 872,
-      "inStockGloves": 524,
+      "inStockGloves": 522,
       "participatesInComparisons": 137,
       "uniqueComparisonsEnabled": 52,
       "bestPriceCount": 45
@@ -49,7 +49,7 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 502,
-      "inStockGloves": 342,
+      "inStockGloves": 343,
       "participatesInComparisons": 85,
       "uniqueComparisonsEnabled": 30,
       "bestPriceCount": 28
@@ -100,7 +100,7 @@
       "country": "US",
       "currency": "USD",
       "type": "retailer",
-      "totalGloves": 222,
+      "totalGloves": 234,
       "inStockGloves": 216,
       "participatesInComparisons": 51,
       "uniqueComparisonsEnabled": 14,
@@ -115,9 +115,9 @@
       "type": "retailer",
       "totalGloves": 349,
       "inStockGloves": 324,
-      "participatesInComparisons": 45,
-      "uniqueComparisonsEnabled": 11,
-      "bestPriceCount": 45
+      "participatesInComparisons": 46,
+      "uniqueComparisonsEnabled": 12,
+      "bestPriceCount": 46
     },
     {
       "storeId": "venum-us",
@@ -126,7 +126,7 @@
       "country": "US",
       "currency": "USD",
       "type": "brand",
-      "totalGloves": 231,
+      "totalGloves": 224,
       "inStockGloves": 224,
       "participatesInComparisons": 43,
       "uniqueComparisonsEnabled": 20,
@@ -172,6 +172,19 @@
       "bestPriceCount": 3
     },
     {
+      "storeId": "fightstorepro",
+      "name": "FightstorePro",
+      "domain": "fightstorepro.com",
+      "country": "GB",
+      "currency": "GBP",
+      "type": "retailer",
+      "totalGloves": 79,
+      "inStockGloves": 69,
+      "participatesInComparisons": 38,
+      "uniqueComparisonsEnabled": 5,
+      "bestPriceCount": 2
+    },
+    {
       "storeId": "venum-uk",
       "name": "Venum UK",
       "domain": "uk.venum.com",
@@ -179,7 +192,7 @@
       "currency": "GBP",
       "type": "brand",
       "totalGloves": 542,
-      "inStockGloves": 235,
+      "inStockGloves": 237,
       "participatesInComparisons": 36,
       "uniqueComparisonsEnabled": 14,
       "bestPriceCount": 7
@@ -209,19 +222,6 @@
       "participatesInComparisons": 34,
       "uniqueComparisonsEnabled": 6,
       "bestPriceCount": 10
-    },
-    {
-      "storeId": "fightstorepro",
-      "name": "FightstorePro",
-      "domain": "fightstorepro.com",
-      "country": "GB",
-      "currency": "GBP",
-      "type": "retailer",
-      "totalGloves": 74,
-      "inStockGloves": 64,
-      "participatesInComparisons": 34,
-      "uniqueComparisonsEnabled": 4,
-      "bestPriceCount": 1
     },
     {
       "storeId": "rival-ca",
@@ -283,7 +283,7 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 165,
-      "inStockGloves": 153,
+      "inStockGloves": 152,
       "participatesInComparisons": 28,
       "uniqueComparisonsEnabled": 8,
       "bestPriceCount": 7
@@ -530,7 +530,7 @@
       "currency": "EUR",
       "type": "brand",
       "totalGloves": 154,
-      "inStockGloves": 144,
+      "inStockGloves": 142,
       "participatesInComparisons": 1,
       "uniqueComparisonsEnabled": 0,
       "bestPriceCount": 0
