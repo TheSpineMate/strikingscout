@@ -569,7 +569,8 @@ async function runTests() {
   assert.ok(!homeHtml.includes('Plus+Jakarta+Sans') && !homeHtml.includes('Barlow+Condensed'), 'Legacy fonts must not be loaded');
   assert.ok(homeHtml.includes('class="sp-pill-search"') && homeHtml.includes('data-hero-search-form'), 'Homepage hero must render Superprof signature pill search form');
   assert.ok(homeHtml.includes('class="zones-grid"') && (homeHtml.match(/class="zone-tile"/g) || []).length === 6, 'Homepage must render 3x2 Preply grid of 6 zone tiles');
-  assert.ok(homeHtml.includes('class="minimal-steps"'), 'Homepage must render 3-column SVG minimal steps band');
+  assert.ok(homeHtml.includes('class="minimal-steps"') && homeHtml.includes('Exact Oz Weight &amp; Color Match'), 'Homepage must render 3-column SVG minimal steps band with human copy');
+  assert.ok(!homeHtml.includes('?variant=ID') && !bgv1Html.includes('?variant=ID'), 'Technical ?variant=ID jargon must never appear in visible visitor copy');
   assert.ok(homeHtml.includes('data-global-region'), 'Header & hero pill must include global shipping region selector');
   assert.ok(homeHtml.includes('data-region-offers='), 'Product cards must embed precomputed data-region-offers');
   assert.ok(bgv1Html.includes('class="price-sub-warn"'), 'PDP #best-price-sub must render amber .price-sub-warn pill');

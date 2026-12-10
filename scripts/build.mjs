@@ -945,7 +945,7 @@ export function buildSite(options = {}) {
           </div>
           <div class="min-step">
             <div class="min-step-icon">${SVGS.stepVerify}</div>
-            <h3>Exact ?variant=ID Oz Match</h3>
+            <h3>Exact Oz Weight &amp; Color Match</h3>
             <p>Every link opens your exact in-stock ounce weight and colorway.</p>
           </div>
           <div class="min-step">
@@ -1550,7 +1550,7 @@ export function buildSite(options = {}) {
         <section class="offers-card pdp-offers-card">
           <div class="offers-card-header">
             <h2>Store Prices (${p.inStockStoreCount} in stock of ${p.offers.length} ${p.offers.length === 1 ? 'shop' : 'shops'})</h2>
-            <span class="ranking-guarantee">Lowest price ranks #1 · Direct ?variant=ID links</span>
+            <span class="ranking-guarantee">Lowest price ranks #1 · Exact oz &amp; color links</span>
           </div>
           <div class="table-wrap">
             <table class="offers-table">
