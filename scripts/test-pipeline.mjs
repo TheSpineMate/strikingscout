@@ -605,6 +605,7 @@ async function runTests() {
 
   const rawCssCheck = fs.readFileSync(path.join(ROOT_DIR, 'src', 'style.css'), 'utf8');
   assert.ok(rawCssCheck.includes('--brand:#e11d48') && rawCssCheck.includes('--emerald:#047857') && rawCssCheck.includes('--bg-subtle:#f7f8fc'), 'CSS must preserve StrikingScout crimson + emerald palette on light portal background');
+  assert.ok(!rawCssCheck.includes('margin-top:-'), 'Zones section must never use negative margin-top overlap under .home-hero');
   assert.ok(!/Consolas|Cascadia|monospace|--font-mono/i.test(rawCssCheck), 'Zero monospace fonts allowed in style.css');
 
   const llmsContent = fs.readFileSync(path.join(tempDist, 'llms.txt'), 'utf8');
