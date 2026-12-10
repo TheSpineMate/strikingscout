@@ -1,18 +1,18 @@
 {
   "/": {
-    "hash": "38c77a9b1de9062f2135",
+    "hash": "9a06b5bdd34c499ac5dc",
     "date": "2026-12-10"
   },
   "/boxing-gloves/": {
-    "hash": "c45d76fbdd2b6a508aa4",
+    "hash": "98206b019b249277e889",
     "date": "2026-12-10"
   },
   "/muay-thai-gloves/": {
-    "hash": "7f5a0f9e4c5d93b80a70",
+    "hash": "83f0bc15d150793ef591",
     "date": "2026-12-10"
   },
   "/sparring-gloves/": {
-    "hash": "c595716dd60f83d9cad0",
+    "hash": "63fcacf7c72b5a579796",
     "date": "2026-12-10"
   },
   "/bag-gloves/": {
@@ -20,107 +20,107 @@
     "date": "2026-12-09"
   },
   "/mma-gloves/": {
-    "hash": "7d43195931359f2724c5",
+    "hash": "a7154ea1888d5bb14e52",
     "date": "2026-12-10"
   },
   "/boxing-gloves/8-oz/": {
-    "hash": "f25537e2d04c0d6a35ba",
+    "hash": "124fe0414d8cb7a15819",
     "date": "2026-12-10"
   },
   "/boxing-gloves/10-oz/": {
-    "hash": "2c05a4444e3e48a84169",
+    "hash": "623c2226d0cc89409391",
     "date": "2026-12-10"
   },
   "/boxing-gloves/12-oz/": {
-    "hash": "8d3725c841b37236f9f3",
+    "hash": "1ea01c7741de7a7465d8",
     "date": "2026-12-10"
   },
   "/boxing-gloves/14-oz/": {
-    "hash": "904f52ae0997f0ceec0a",
+    "hash": "e819b3120ac4e9b0cee1",
     "date": "2026-12-10"
   },
   "/boxing-gloves/16-oz/": {
-    "hash": "69fdff955e31b85f5768",
+    "hash": "d7c22804954a63134a6c",
     "date": "2026-12-10"
   },
   "/boxing-gloves/18-oz/": {
-    "hash": "bde7117fef203be25b2f",
-    "date": "2026-12-09"
+    "hash": "0e994224f7ace8b6e825",
+    "date": "2026-12-10"
   },
   "/boxing-gloves/velcro/": {
-    "hash": "e3ec6070228b5d2eed23",
+    "hash": "0c00e8a8d57309b0eda7",
     "date": "2026-12-10"
   },
   "/boxing-gloves/lace-up/": {
-    "hash": "60c0dc44cc7d3b63950e",
+    "hash": "9b8c2474c64d1d45854e",
     "date": "2026-12-10"
   },
   "/boxing-gloves/leather/": {
-    "hash": "7dd93433dce9bdae3461",
+    "hash": "a82f483725d1d003ee89",
     "date": "2026-12-10"
   },
   "/boxing-gloves/microfiber/": {
-    "hash": "c9e5344b31473b59a4ef",
+    "hash": "43e911fc4d5eeb58a0a1",
     "date": "2026-12-10"
   },
   "/boxing-gloves/kids/": {
-    "hash": "8eb761b3bdb805bf89f5",
-    "date": "2026-12-09"
+    "hash": "9a3f527f4dbe911fa990",
+    "date": "2026-12-10"
   },
   "/boxing-gloves/under-75/": {
-    "hash": "5e2863139df1886663e4",
+    "hash": "2468a9fd8966ee66f622",
     "date": "2026-12-10"
   },
   "/boxing-gloves/under-100/": {
-    "hash": "809625fa1167f145f4d3",
+    "hash": "ddc1973b3960e4506499",
     "date": "2026-12-10"
   },
   "/boxing-gloves/under-150/": {
-    "hash": "a161a90eb4586e8260b2",
+    "hash": "0a2b9e9edc87ae356afa",
     "date": "2026-12-10"
   },
   "/boxing-gloves/pro-tier-200-plus/": {
-    "hash": "749f907801bf08b15c83",
+    "hash": "1dbd5c6166857004bce0",
     "date": "2026-12-10"
   },
   "/boxing-gloves/black/": {
-    "hash": "8efe147f851581217dc5",
+    "hash": "c4b0042931ebcb52786d",
     "date": "2026-12-10"
   },
   "/boxing-gloves/white/": {
-    "hash": "a136bf7352a84efbae80",
+    "hash": "421f2c437291dcd611d6",
     "date": "2026-12-10"
   },
   "/boxing-gloves/red/": {
-    "hash": "be51a37169cff81196fa",
+    "hash": "6fcf52131ccd247449b9",
     "date": "2026-12-10"
   },
   "/boxing-gloves/blue/": {
-    "hash": "5b94f7749a232502d913",
+    "hash": "3f478d848f272851b9a5",
     "date": "2026-12-10"
   },
   "/boxing-gloves/gold/": {
-    "hash": "c6866ccd909fa9f96127",
+    "hash": "73d8d51398bf9121ac67",
     "date": "2026-12-10"
   },
   "/boxing-gloves/pink/": {
-    "hash": "f0127c236e257d4b4efb",
-    "date": "2026-12-09"
+    "hash": "5f8c4fd3e606a25d042f",
+    "date": "2026-12-10"
   },
   "/boxing-gloves/green/": {
-    "hash": "1011dc2b2d404824bcc1",
+    "hash": "f21d952b6ce9f45416c5",
     "date": "2026-12-10"
   },
   "/boxing-gloves/navy/": {
-    "hash": "89b11ef98f329240708a",
+    "hash": "55057fb4aa793b4bdf04",
     "date": "2026-12-10"
   },
   "/boxing-gloves/black-16-oz/": {
-    "hash": "628727fe8f2d2a2d7fab",
+    "hash": "a4d28dade4557f5a7e3b",
     "date": "2026-12-10"
   },
   "/boxing-gloves/white-16-oz/": {
-    "hash": "3258461749f4ace92a2c",
+    "hash": "96e4e1e57d5e17d18edb",
     "date": "2026-12-10"
   },
   "/boxing-gloves/red-16-oz/": {
@@ -128,39 +128,39 @@
     "date": "2026-12-10"
   },
   "/boxing-gloves/16-oz-leather/": {
-    "hash": "0f5c9382f1cd5daa4b3e",
+    "hash": "52b85d53af0d3f40c523",
     "date": "2026-12-10"
   },
   "/boxing-gloves/12-oz-leather/": {
-    "hash": "9aa48db569db9faffdac",
+    "hash": "171cfd9bdbc94832a69d",
     "date": "2026-12-10"
   },
   "/boxing-gloves/16-oz-lace-up/": {
-    "hash": "9e9a98ed5aca8df25831",
-    "date": "2026-12-09"
+    "hash": "a7507c4f94fb55dddc97",
+    "date": "2026-12-10"
   },
   "/boxing-gloves/16-oz-velcro/": {
-    "hash": "212e0b9401c9493eba0d",
+    "hash": "de6e1c2d09e66aa7416b",
     "date": "2026-12-10"
   },
   "/muay-thai-gloves/8-oz/": {
-    "hash": "b1b989082e23ed0ec77d",
+    "hash": "867d01586f649f6d65ae",
     "date": "2026-12-10"
   },
   "/muay-thai-gloves/10-oz/": {
-    "hash": "890da3ac12b7d89b80ea",
+    "hash": "ac6c68a4d4ea3535d065",
     "date": "2026-12-10"
   },
   "/muay-thai-gloves/12-oz/": {
-    "hash": "6ebce2fc43fea89ea528",
+    "hash": "fabf075ce4fecb6eb259",
     "date": "2026-12-10"
   },
   "/muay-thai-gloves/14-oz/": {
-    "hash": "d756a7171b74497bad4b",
+    "hash": "fe590f9ec443542574e2",
     "date": "2026-12-10"
   },
   "/muay-thai-gloves/16-oz/": {
-    "hash": "bb398a40776cb5669e84",
+    "hash": "e390859b40f0e2398890",
     "date": "2026-12-10"
   },
   "/muay-thai-gloves/18-oz/": {
@@ -168,15 +168,15 @@
     "date": "2026-12-09"
   },
   "/muay-thai-gloves/velcro/": {
-    "hash": "fdaedf7a74a4b9d124e7",
+    "hash": "b9fd4c7b5218a31ee8e8",
     "date": "2026-12-10"
   },
   "/muay-thai-gloves/lace-up/": {
-    "hash": "c09539d6cca139343ea8",
+    "hash": "775777e822811bf20a20",
     "date": "2026-12-10"
   },
   "/muay-thai-gloves/leather/": {
-    "hash": "4fe9ef7d0151897fb587",
+    "hash": "68e7f44e80a2c7f05c82",
     "date": "2026-12-10"
   },
   "/muay-thai-gloves/microfiber/": {
@@ -184,15 +184,15 @@
     "date": "2026-12-10"
   },
   "/muay-thai-gloves/under-75/": {
-    "hash": "88be0f4f8f7d5722a03d",
+    "hash": "0aa172180612038d255b",
     "date": "2026-12-10"
   },
   "/muay-thai-gloves/under-100/": {
-    "hash": "ef32953bd854f28535b3",
+    "hash": "67b955f6c505f3d439eb",
     "date": "2026-12-10"
   },
   "/muay-thai-gloves/under-150/": {
-    "hash": "3a2b752b9d59c58ddd37",
+    "hash": "0511b193ba7f2b4a9f17",
     "date": "2026-12-10"
   },
   "/muay-thai-gloves/pro-tier-200-plus/": {
@@ -200,19 +200,19 @@
     "date": "2026-12-08"
   },
   "/muay-thai-gloves/black/": {
-    "hash": "6131b2d99ea1d922a310",
+    "hash": "e99f9d6118a890280b57",
     "date": "2026-12-10"
   },
   "/muay-thai-gloves/white/": {
-    "hash": "afe21396f9eaaa517401",
+    "hash": "486c8cb84712b44df675",
     "date": "2026-12-10"
   },
   "/muay-thai-gloves/red/": {
-    "hash": "c88a93c081d1d3ecf7a8",
+    "hash": "b980696fd9eed524fbaf",
     "date": "2026-12-10"
   },
   "/muay-thai-gloves/blue/": {
-    "hash": "3b3df85b7a6a07c163d8",
+    "hash": "463027ede7ad263d418f",
     "date": "2026-12-10"
   },
   "/muay-thai-gloves/gold/": {
@@ -220,8 +220,8 @@
     "date": "2026-12-10"
   },
   "/muay-thai-gloves/pink/": {
-    "hash": "3f4326a266edc030fdbd",
-    "date": "2026-12-09"
+    "hash": "69a3a2205c14212201ff",
+    "date": "2026-12-10"
   },
   "/muay-thai-gloves/green/": {
     "hash": "f57d9b67ef80385950d3",
@@ -232,43 +232,43 @@
     "date": "2026-12-09"
   },
   "/muay-thai-gloves/black-16-oz/": {
-    "hash": "9178207d87ebca232b34",
+    "hash": "a356016779916d47bb47",
     "date": "2026-12-10"
   },
   "/muay-thai-gloves/white-16-oz/": {
-    "hash": "0bec150fa025d445c005",
+    "hash": "ef28b218a490f683dcbf",
     "date": "2026-12-10"
   },
   "/muay-thai-gloves/red-16-oz/": {
-    "hash": "49c191be0e40d8ef2eba",
+    "hash": "99a5964d56c50c3751d3",
     "date": "2026-12-10"
   },
   "/muay-thai-gloves/16-oz-leather/": {
-    "hash": "9a6ea3fc4bd5b2cccd14",
+    "hash": "b18091e22c90950aec43",
     "date": "2026-12-10"
   },
   "/muay-thai-gloves/12-oz-leather/": {
-    "hash": "e54a031c7a99b103aa93",
+    "hash": "94d173fa9815d3e1df39",
     "date": "2026-12-10"
   },
   "/muay-thai-gloves/16-oz-lace-up/": {
-    "hash": "e0ff18ca5c148a362979",
+    "hash": "32f5c02ecc714e653599",
     "date": "2026-12-10"
   },
   "/muay-thai-gloves/16-oz-velcro/": {
-    "hash": "671fa1601f14cabd22a9",
+    "hash": "ebcdeb9b197ad50cef83",
     "date": "2026-12-10"
   },
   "/sparring-gloves/12-oz/": {
-    "hash": "938d3e60e32025e57cb5",
+    "hash": "0fdb9bb2277ddb3adeeb",
     "date": "2026-12-10"
   },
   "/sparring-gloves/14-oz/": {
-    "hash": "ab4705b04cd4e85048a4",
+    "hash": "4185ee198d197ca6ecd4",
     "date": "2026-12-10"
   },
   "/sparring-gloves/16-oz/": {
-    "hash": "4cc65a8bf2bf15f28398",
+    "hash": "264e8bde1fed53c41544",
     "date": "2026-12-10"
   },
   "/sparring-gloves/18-oz/": {
@@ -276,7 +276,7 @@
     "date": "2026-12-09"
   },
   "/sparring-gloves/velcro/": {
-    "hash": "cb3280f0442384a676d3",
+    "hash": "5904cb8c4793de77032f",
     "date": "2026-12-10"
   },
   "/sparring-gloves/lace-up/": {
@@ -284,7 +284,7 @@
     "date": "2026-12-10"
   },
   "/sparring-gloves/leather/": {
-    "hash": "c01db95feb3c32a80905",
+    "hash": "d43616c064ad60bf498a",
     "date": "2026-12-10"
   },
   "/sparring-gloves/microfiber/": {
@@ -292,15 +292,15 @@
     "date": "2026-12-09"
   },
   "/sparring-gloves/under-75/": {
-    "hash": "316b8512a134f384d7ad",
+    "hash": "8e4b68a8b9ae3d9263e3",
     "date": "2026-12-10"
   },
   "/sparring-gloves/under-100/": {
-    "hash": "6cc1fa9e8b913c4fbc87",
+    "hash": "c7759d4b616dc3ada0df",
     "date": "2026-12-10"
   },
   "/sparring-gloves/under-150/": {
-    "hash": "dc9fc1de9cf2c313edf8",
+    "hash": "e526e4c8cd31b9922198",
     "date": "2026-12-10"
   },
   "/sparring-gloves/pro-tier-200-plus/": {
@@ -308,7 +308,7 @@
     "date": "2026-12-06"
   },
   "/sparring-gloves/black/": {
-    "hash": "8cc4ebc9bd9c2d3f3899",
+    "hash": "8f8deba5e0a42c2557bc",
     "date": "2026-12-10"
   },
   "/sparring-gloves/white/": {
@@ -316,7 +316,7 @@
     "date": "2026-12-10"
   },
   "/sparring-gloves/red/": {
-    "hash": "521c6a5a1a9950168a37",
+    "hash": "e6b4326e624f202d3608",
     "date": "2026-12-10"
   },
   "/sparring-gloves/blue/": {
@@ -336,7 +336,7 @@
     "date": "2026-12-07"
   },
   "/sparring-gloves/black-16-oz/": {
-    "hash": "2d9aa8ddb29d1f05ba12",
+    "hash": "1e7df3e16129f9d1d991",
     "date": "2026-12-10"
   },
   "/sparring-gloves/white-16-oz/": {
@@ -344,7 +344,7 @@
     "date": "2026-12-09"
   },
   "/sparring-gloves/red-16-oz/": {
-    "hash": "2637c3fe7455a23d631c",
+    "hash": "890fc6f564f7cb789466",
     "date": "2026-12-10"
   },
   "/sparring-gloves/16-oz-leather/": {
@@ -360,8 +360,8 @@
     "date": "2026-12-10"
   },
   "/sparring-gloves/16-oz-velcro/": {
-    "hash": "70f1c67214de3e23b483",
-    "date": "2026-12-09"
+    "hash": "4bcbee1d55cacc2d8db6",
+    "date": "2026-12-10"
   },
   "/bag-gloves/10-oz/": {
     "hash": "e8703270d947002dfd5b",
@@ -392,8 +392,8 @@
     "date": "2026-12-09"
   },
   "/bag-gloves/white/": {
-    "hash": "0ba4230d42ffd8e3ef2c",
-    "date": "2026-12-09"
+    "hash": "8a633ce0125a0819b8d9",
+    "date": "2026-12-10"
   },
   "/bag-gloves/red/": {
     "hash": "853cca762abbbd726825",
@@ -416,23 +416,23 @@
     "date": "2026-12-09"
   },
   "/mma-gloves/leather/": {
-    "hash": "ebadfb833bad7be7a07f",
+    "hash": "e823fe92d7cb8f446b58",
     "date": "2026-12-10"
   },
   "/mma-gloves/microfiber/": {
-    "hash": "b9b978dd33628a61b5bc",
+    "hash": "3069c72059787cbf1f1b",
     "date": "2026-12-10"
   },
   "/mma-gloves/under-75/": {
-    "hash": "402f09810b5c9b2c84d4",
+    "hash": "7ecac5552541366a9424",
     "date": "2026-12-10"
   },
   "/mma-gloves/under-100/": {
-    "hash": "c04389359e30bb13fa6c",
+    "hash": "06e3e650492e5568ec8d",
     "date": "2026-12-10"
   },
   "/mma-gloves/black/": {
-    "hash": "c1ef3d245a34b68da4e7",
+    "hash": "338597b7725661b5394d",
     "date": "2026-12-10"
   },
   "/mma-gloves/white/": {
@@ -440,11 +440,11 @@
     "date": "2026-12-10"
   },
   "/mma-gloves/red/": {
-    "hash": "d60e4e2d560c29d65e09",
+    "hash": "049fbcaef0e3f2ae00ee",
     "date": "2026-12-10"
   },
   "/mma-gloves/blue/": {
-    "hash": "53d4f026c60a9e00e3cf",
+    "hash": "b010447dd066ec754133",
     "date": "2026-12-10"
   },
   "/mma-gloves/gold/": {
@@ -452,7 +452,7 @@
     "date": "2026-12-10"
   },
   "/mma-gloves/green/": {
-    "hash": "489f8e09629d5e555d8c",
+    "hash": "78b5ead5ca8cde70f1ab",
     "date": "2026-12-10"
   },
   "/sparring-gloves/rival/": {
@@ -464,7 +464,7 @@
     "date": "2026-12-06"
   },
   "/mma-gloves/fairtex/": {
-    "hash": "c3155c700660b3fb5766",
+    "hash": "c2e671343f48baa95f44",
     "date": "2026-12-10"
   },
   "/sparring-gloves/fairtex/": {
@@ -480,16 +480,16 @@
     "date": "2026-12-06"
   },
   "/mma-gloves/venum/": {
-    "hash": "a07df5129f72449e6ef2",
+    "hash": "cb1e0419b0209655a4db",
     "date": "2026-12-10"
   },
   "/boxing-gloves/venum/": {
-    "hash": "b1a1645ab0a2fc7bcf81",
+    "hash": "8b413f4ae5dd7b7c611b",
     "date": "2026-12-10"
   },
   "/boxing-gloves/sting/": {
-    "hash": "671085a08ac24f6b8d1f",
-    "date": "2026-12-06"
+    "hash": "b2f022a602fbdfee3f40",
+    "date": "2026-12-10"
   },
   "/boxing-gloves/engage/": {
     "hash": "4ebec27e8c8c9bfd39ca",
@@ -504,11 +504,11 @@
     "date": "2026-12-04"
   },
   "/boxing-gloves/leone-1947/": {
-    "hash": "581ea30e09fe78229d8c",
-    "date": "2026-12-07"
+    "hash": "f024323968275d60c208",
+    "date": "2026-12-10"
   },
   "/boxing-gloves/title/": {
-    "hash": "a997c54a856a5651369c",
+    "hash": "32093dc703ff81ef4b94",
     "date": "2026-12-10"
   },
   "/mma-gloves/engage/": {
@@ -536,15 +536,15 @@
     "date": "2026-12-09"
   },
   "/brands/": {
-    "hash": "abecf6156a3573d4bde3",
+    "hash": "cde8957adadba224b5f2",
     "date": "2026-12-10"
   },
   "/brands/fairtex/": {
-    "hash": "7ecaa87e6e93e44b810e",
+    "hash": "d8eb63802501efde11ee",
     "date": "2026-12-10"
   },
   "/brands/venum/": {
-    "hash": "e6658319839453ac1398",
+    "hash": "318ed7ac0876afa37f29",
     "date": "2026-12-10"
   },
   "/brands/rival/": {
@@ -552,16 +552,16 @@
     "date": "2026-12-09"
   },
   "/brands/twins-special/": {
-    "hash": "b794242e4bf5aa90d868",
-    "date": "2026-12-09"
+    "hash": "29bd3f0b97a93b4a2ad0",
+    "date": "2026-12-10"
   },
   "/brands/phenom/": {
     "hash": "369823520f8dd90cdbc8",
     "date": "2026-12-10"
   },
   "/brands/leone-1947/": {
-    "hash": "0e970efc5cdcd74fc076",
-    "date": "2026-12-07"
+    "hash": "a83afb465e04af412c04",
+    "date": "2026-12-10"
   },
   "/brands/adidas/": {
     "hash": "66599a45e6ed5bcf069b",
@@ -572,8 +572,8 @@
     "date": "2026-12-04"
   },
   "/brands/sting/": {
-    "hash": "b2290a1168375ffec07d",
-    "date": "2026-12-07"
+    "hash": "a55eec850cb26e2c9bd7",
+    "date": "2026-12-10"
   },
   "/brands/yokkao/": {
     "hash": "4b04004eebc9d6a9750a",
@@ -584,8 +584,8 @@
     "date": "2026-12-08"
   },
   "/brands/hit-n-move/": {
-    "hash": "033afa21b87a42f484b7",
-    "date": "2026-12-09"
+    "hash": "dc703b9ad2248e141967",
+    "date": "2026-12-10"
   },
   "/brands/rdx/": {
     "hash": "d8aff2566b15bf25249b",
@@ -600,20 +600,20 @@
     "date": "2026-12-08"
   },
   "/brands/title/": {
-    "hash": "6422f97e356b5796ce7e",
+    "hash": "85ace2f6ad17800d9339",
     "date": "2026-12-10"
   },
   "/brands/pro-box/": {
     "hash": "861c40c37fef87da27b2",
     "date": "2026-12-08"
   },
-  "/brands/8-weapons/": {
-    "hash": "ae9f0f8c5d8914d16a3d",
-    "date": "2026-12-09"
-  },
   "/brands/fumetsu/": {
     "hash": "31a559f7b688adb8138a",
     "date": "2026-12-09"
+  },
+  "/brands/8-weapons/": {
+    "hash": "c77e216537d5ac80e3e3",
+    "date": "2026-12-10"
   },
   "/brands/punch-equipment/": {
     "hash": "7ff42aaddf9677e4e6bf",
@@ -640,8 +640,8 @@
     "date": "2026-12-06"
   },
   "/brands/boon/": {
-    "hash": "2c003cd8f042229a78a8",
-    "date": "2026-12-09"
+    "hash": "72fa3f6a672290591dfa",
+    "date": "2026-12-10"
   },
   "/brands/sandee/": {
     "hash": "f274d3ee2bfb33d5a912",
@@ -652,12 +652,12 @@
     "date": "2026-12-06"
   },
   "/brands/yuth/": {
-    "hash": "e8a4ddca3bba13a26cb3",
-    "date": "2026-12-04"
+    "hash": "b8560de74efc28d15f35",
+    "date": "2026-12-10"
   },
   "/p/fairtex-bgv1/": {
-    "hash": "88b3a6771e889a2b48c1",
-    "date": "2026-12-09"
+    "hash": "0871f14d65c7259fbc01",
+    "date": "2026-12-10"
   },
   "/p/fairtex-bgv14/": {
     "hash": "34a72b08d4a3104632de",
@@ -696,8 +696,8 @@
     "date": "2026-12-07"
   },
   "/p/rival-intelli-shock-rb10-bag/": {
-    "hash": "ac5e7d8ef717be85fb58",
-    "date": "2026-12-09"
+    "hash": "5a4493ef12e5aebdb0a9",
+    "date": "2026-12-10"
   },
   "/p/fairtex-bgv21/": {
     "hash": "2a1bf8741388bc1bec88",
@@ -735,6 +735,10 @@
     "hash": "df4be4460cc8ab8bf459",
     "date": "2026-12-07"
   },
+  "/p/fairtex-fgv15-mma/": {
+    "hash": "6e1a361165c1440bcfbf",
+    "date": "2026-12-10"
+  },
   "/p/fairtex-bgv25/": {
     "hash": "a3793595f9a3e2f82a06",
     "date": "2026-12-08"
@@ -748,20 +752,16 @@
     "date": "2026-12-05"
   },
   "/p/rival-rb5-bag/": {
-    "hash": "0746231d283dddfbc45f",
-    "date": "2026-12-09"
+    "hash": "a86aa8085de28304bcae",
+    "date": "2026-12-10"
   },
   "/p/rival-impulse-rs80v/": {
-    "hash": "fb0b15a39302b3e41265",
-    "date": "2026-12-09"
+    "hash": "2d491bbf2a44f0480ebd",
+    "date": "2026-12-10"
   },
   "/p/fairtex-bgv6/": {
     "hash": "1385e9e285aee90dee77",
     "date": "2026-12-06"
-  },
-  "/p/twins-special-bgll1-lace-up/": {
-    "hash": "473f40f8c163fab0a982",
-    "date": "2026-12-09"
   },
   "/p/fairtex-fgv17-mma/": {
     "hash": "313c98844881690f5646",
@@ -783,10 +783,6 @@
     "hash": "5d9d4ec5f1ab5ede70d0",
     "date": "2026-12-05"
   },
-  "/p/fairtex-fgv15-mma/": {
-    "hash": "4eb88a3d8f4380748b84",
-    "date": "2026-12-08"
-  },
   "/p/rival-guerrero-hde-f-pro-rfx/": {
     "hash": "b6e946a4304253604a5b",
     "date": "2026-12-05"
@@ -796,8 +792,12 @@
     "date": "2026-12-06"
   },
   "/p/rival-rs1-ultra-lace-up/": {
-    "hash": "3a98eb47dc8521f9403e",
-    "date": "2026-12-09"
+    "hash": "3581c056706be9f332d6",
+    "date": "2026-12-10"
+  },
+  "/p/twins-special-bgll1-lace-up/": {
+    "hash": "3a9173f4d5d82aa12718",
+    "date": "2026-12-10"
   },
   "/p/rival-impulse-rb80-bag/": {
     "hash": "c6f405e9a2667d1053c5",
@@ -860,7 +860,7 @@
     "date": "2026-12-08"
   },
   "/p/fairtex-bgv26-harmony-six/": {
-    "hash": "e5e717ecf9eca0518b49",
+    "hash": "7b551012399c94a5adcc",
     "date": "2026-12-10"
   },
   "/p/rival-2-0-rb1-ultra-bag/": {
@@ -872,12 +872,12 @@
     "date": "2026-12-05"
   },
   "/p/rival-rb1-ultra-bag/": {
-    "hash": "225a8277b07d960b9457",
-    "date": "2026-12-05"
+    "hash": "808592ca92aae41aae82",
+    "date": "2026-12-10"
   },
   "/p/venum-4-0-challenger/": {
-    "hash": "245c45742126e1ac45e5",
-    "date": "2026-12-09"
+    "hash": "0ab551c0eecfb3bb91d5",
+    "date": "2026-12-10"
   },
   "/p/venum-4-0-challenger-scales/": {
     "hash": "4e7dccf30ea266b3f398",
@@ -888,16 +888,20 @@
     "date": "2026-12-10"
   },
   "/p/venum-1-5-contender-kids/": {
-    "hash": "ba09bfc13df9cdd3f708",
-    "date": "2026-12-09"
+    "hash": "e0211c619556e2d6338d",
+    "date": "2026-12-10"
   },
   "/p/venum-evo-impact-scales/": {
     "hash": "58994d42d13fa93c9f81",
     "date": "2026-12-05"
   },
   "/p/venum-1-5-contender/": {
-    "hash": "18f56bc4d38a52397b8a",
-    "date": "2026-12-05"
+    "hash": "dbd8ccc3ee93dc1e6d00",
+    "date": "2026-12-10"
+  },
+  "/p/venum-3-0-giant-nappa/": {
+    "hash": "30a0512e44555b876124",
+    "date": "2026-12-10"
   },
   "/p/venum-2-5-challenger-pu/": {
     "hash": "09c00741ac2165e8cd47",
@@ -907,17 +911,9 @@
     "hash": "8c7a91d2472177d0808f",
     "date": "2026-12-06"
   },
-  "/p/venum-3-0-giant-nappa/": {
-    "hash": "03e22e28463f005c3b35",
-    "date": "2026-12-09"
-  },
-  "/p/venum-evo-impact-mma/": {
-    "hash": "88f201eb585c24182d77",
-    "date": "2026-12-10"
-  },
   "/p/twins-special-fbgvl3-63/": {
-    "hash": "338c34c53f30c5411cce",
-    "date": "2026-12-08"
+    "hash": "a90e037453e5c7ce4909",
+    "date": "2026-12-10"
   },
   "/p/rival-rs60v/": {
     "hash": "0a4022df537f8ad13d41",
@@ -1024,8 +1020,8 @@
     "date": "2026-12-06"
   },
   "/p/rival-2-0-rs60v/": {
-    "hash": "561d88745ca09c9b8cfa",
-    "date": "2026-12-08"
+    "hash": "b7e9094b7e9c73e3c84f",
+    "date": "2026-12-10"
   },
   "/p/rival-aero-rb4-bag/": {
     "hash": "04f0881c05542e6dca98",
@@ -1048,16 +1044,16 @@
     "date": "2026-12-10"
   },
   "/p/venum-2-0-giant-mike-pro-tyson/": {
-    "hash": "276de29456b2aa9918c0",
-    "date": "2026-12-09"
+    "hash": "ee991f1a35ce1dad9f23",
+    "date": "2026-12-10"
   },
   "/p/venum-classic-impact/": {
     "hash": "cb692c1dcd68033bdede",
     "date": "2026-12-10"
   },
   "/p/venum-evo-impact/": {
-    "hash": "fc38b033b4a8b0571795",
-    "date": "2026-12-09"
+    "hash": "8bd2e67742edf1821df2",
+    "date": "2026-12-10"
   },
   "/p/venum-2-0-power/": {
     "hash": "452e62e70f189280dff7",
@@ -1068,20 +1064,24 @@
     "date": "2026-12-10"
   },
   "/p/venum-1-5-contender-xt/": {
-    "hash": "a3006c7705da6636bb86",
-    "date": "2026-12-05"
+    "hash": "2336c9826022c52ebea9",
+    "date": "2026-12-10"
   },
   "/p/venum-3-0-edition-giant-special/": {
     "hash": "00d01ba3a49786cc0088",
     "date": "2026-12-06"
   },
+  "/p/venum-evo-impact-mma/": {
+    "hash": "1964e5d0ea509c5f1f2d",
+    "date": "2026-12-10"
+  },
   "/p/venum-3-0-giant/": {
-    "hash": "1562358f3963e769bec2",
-    "date": "2026-12-05"
+    "hash": "b4023975eff1f86e3e07",
+    "date": "2026-12-10"
   },
   "/p/rival-2-0-aero-rs4/": {
-    "hash": "6c822f38e1bed4616a47",
-    "date": "2026-12-05"
+    "hash": "9527ddbca451da75f671",
+    "date": "2026-12-10"
   },
   "/p/venum-2-0-challenger-mma/": {
     "hash": "375b142f599e1cc85dcf",
@@ -1151,16 +1151,16 @@
     "hash": "6c83cd233847642afbe8",
     "date": "2026-12-05"
   },
-  "/p/rival-future-rb-ftr1-kids-bag/": {
-    "hash": "61181128fcdcd20de148",
+  "/p/adidas-350-speed-tilt/": {
+    "hash": "24e58114489815420515",
     "date": "2026-12-05"
   },
   "/p/venum-classic/": {
     "hash": "3e9799e5367b7aa4cd8b",
     "date": "2026-12-10"
   },
-  "/p/adidas-350-speed-tilt/": {
-    "hash": "24e58114489815420515",
+  "/p/rival-future-rb-ftr1-kids-bag/": {
+    "hash": "61181128fcdcd20de148",
     "date": "2026-12-05"
   },
   "/p/pro-box-speed/": {
@@ -1171,12 +1171,16 @@
     "hash": "3d6920d09e3954c64a4d",
     "date": "2026-12-05"
   },
+  "/p/hayabusa-s4/": {
+    "hash": "db40bcc883269a1a134e",
+    "date": "2026-12-05"
+  },
   "/p/everlast-og-powerlock-pro/": {
     "hash": "427170cb14862d2d327c",
     "date": "2026-12-05"
   },
-  "/p/hayabusa-s4/": {
-    "hash": "db40bcc883269a1a134e",
+  "/p/leone-1947-classico-orlando/": {
+    "hash": "cb1de9672001df45e7c0",
     "date": "2026-12-05"
   },
   "/p/adidas-250-hybrid/": {
@@ -1185,10 +1189,6 @@
   },
   "/p/fairtex-bgv14blu-wave/": {
     "hash": "5f3f9ccd596dcbc6357a",
-    "date": "2026-12-05"
-  },
-  "/p/leone-1947-classico-orlando/": {
-    "hash": "cb1de9672001df45e7c0",
     "date": "2026-12-05"
   },
   "/p/sting-aurora-women/": {
@@ -1255,6 +1255,10 @@
     "hash": "69a746a1866810243002",
     "date": "2026-12-10"
   },
+  "/p/hit-n-move-suvari-lace-up/": {
+    "hash": "21db4f3c221733b51f5d",
+    "date": "2026-12-07"
+  },
   "/p/yokkao-classic/": {
     "hash": "a311b3c0615cae9f2928",
     "date": "2026-12-05"
@@ -1268,12 +1272,8 @@
     "date": "2026-12-05"
   },
   "/p/hit-n-move-all-day-balance-lace-up/": {
-    "hash": "f602585b008e47929f3d",
-    "date": "2026-12-09"
-  },
-  "/p/hit-n-move-suvari-lace-up/": {
-    "hash": "21db4f3c221733b51f5d",
-    "date": "2026-12-07"
+    "hash": "bf50a4eec7bd5db6a4bd",
+    "date": "2026-12-10"
   },
   "/p/sting-python-kids-mma/": {
     "hash": "f3bd88ca993fe8ee1629",
@@ -1296,8 +1296,8 @@
     "date": "2026-12-05"
   },
   "/p/fairtex-bgv1c-plus-microfibre/": {
-    "hash": "5ccd3e96af4848f0e6e2",
-    "date": "2026-12-05"
+    "hash": "37bd9f8d4e737ca7b7bc",
+    "date": "2026-12-10"
   },
   "/p/fairtex-bgv1c-plus-gun-metallic-microfibre/": {
     "hash": "bfd2ce185c0b39997a6a",
@@ -1420,8 +1420,8 @@
     "date": "2026-12-05"
   },
   "/p/rival-future-rb-ftr2-bag/": {
-    "hash": "bff483b93b9669bf28f6",
-    "date": "2026-12-05"
+    "hash": "4d66deb5f162009fd494",
+    "date": "2026-12-10"
   },
   "/p/rival-2-0-compact-rb60c-bag/": {
     "hash": "c571371635801347aafa",
@@ -1439,9 +1439,9 @@
     "hash": "798fcc8cb62cf2b8c610",
     "date": "2026-12-05"
   },
-  "/p/venum-2-0-giant-mike-pro-tyson-lace-up/": {
-    "hash": "934ef0f885b369c460e3",
-    "date": "2026-12-09"
+  "/p/venum-1-5-3d-contender-xt-mma/": {
+    "hash": "f2af2f7aff694cb0d11f",
+    "date": "2026-12-08"
   },
   "/p/venum-pro-shield/": {
     "hash": "52eb80dec40d56c0dad3",
@@ -1458,10 +1458,6 @@
   "/p/venum-1-5-3d-contender-storm-xt/": {
     "hash": "1df74617d045334762b3",
     "date": "2026-12-06"
-  },
-  "/p/venum-1-5-3d-contender-xt-mma/": {
-    "hash": "f2af2f7aff694cb0d11f",
-    "date": "2026-12-08"
   },
   "/p/venum-amazonia-impact-reborn/": {
     "hash": "171128c2f62774858b0d",
@@ -1480,20 +1476,24 @@
     "date": "2026-12-05"
   },
   "/p/venum-1-5-contender-xt-kids/": {
-    "hash": "602196ea6a65e10b6bc0",
-    "date": "2026-12-09"
+    "hash": "0f03972a41025314228c",
+    "date": "2026-12-10"
   },
   "/p/venum-impact/": {
     "hash": "6c8c329ee2ca97d6712c",
     "date": "2026-12-08"
+  },
+  "/p/venum-2-0-giant-mike-pro-tyson-lace-up/": {
+    "hash": "1dfe8bc2b22b86a2f56e",
+    "date": "2026-12-10"
   },
   "/p/venum-g-core-mma/": {
     "hash": "8e96264d70f3efe22831",
     "date": "2026-12-10"
   },
   "/p/venum-reverso/": {
-    "hash": "0ab771f6c8c184e65fdf",
-    "date": "2026-12-09"
+    "hash": "f548f9e6c9f9581227d8",
+    "date": "2026-12-10"
   },
   "/p/fly-superloop-x-kids/": {
     "hash": "dd9defddda17e690db22",
@@ -1518,6 +1518,10 @@
   "/p/venum-3-0-galactic/": {
     "hash": "492669e03ad130439e47",
     "date": "2026-12-05"
+  },
+  "/p/venum-2-0-giant-pro-lace-up/": {
+    "hash": "307ef1639026e784d149",
+    "date": "2026-12-10"
   },
   "/p/rival-guerrero-hde-f-pro-rfx-lace-up/": {
     "hash": "33e9c9a37fa630ce5faa",
@@ -1599,16 +1603,16 @@
     "hash": "f963e2233c7362e7a002",
     "date": "2026-12-05"
   },
+  "/p/combat-corner-hmit/": {
+    "hash": "4a6ba21304874a340a8f",
+    "date": "2026-12-05"
+  },
   "/p/leone-1947-edition-mma/": {
     "hash": "07c59011d9a0479a49b9",
     "date": "2026-12-05"
   },
   "/p/venum-amazonia/": {
     "hash": "059c9a07dcc61dbe64c2",
-    "date": "2026-12-05"
-  },
-  "/p/combat-corner-hmit/": {
-    "hash": "4a6ba21304874a340a8f",
     "date": "2026-12-05"
   },
   "/p/windy-bgvh/": {
@@ -1635,6 +1639,10 @@
     "hash": "f3295617396e8604783e",
     "date": "2026-12-05"
   },
+  "/p/windy-bgp-proline/": {
+    "hash": "5b15203dfc1e9c8336be",
+    "date": "2026-12-05"
+  },
   "/p/yokkao-essential/": {
     "hash": "a5b62f73c9524d3d3f7b",
     "date": "2026-12-05"
@@ -1651,9 +1659,9 @@
     "hash": "35f3c593564880310e44",
     "date": "2026-12-05"
   },
-  "/p/windy-bgp-proline/": {
-    "hash": "5b15203dfc1e9c8336be",
-    "date": "2026-12-05"
+  "/p/8-weapons-hanuman-yant/": {
+    "hash": "5fe503d90432a2803145",
+    "date": "2026-12-07"
   },
   "/p/boon-bag-core/": {
     "hash": "5b49fe5ec6ae877549bb",
@@ -1662,14 +1670,6 @@
   "/p/fairtex-bgv13-coach/": {
     "hash": "83b84c9448c1b3b4fe24",
     "date": "2026-12-06"
-  },
-  "/p/venum-2-0-giant-pro-lace-up/": {
-    "hash": "3ee1e025e54e9480530c",
-    "date": "2026-12-05"
-  },
-  "/p/8-weapons-hanuman-yant/": {
-    "hash": "5fe503d90432a2803145",
-    "date": "2026-12-07"
   },
   "/p/leone-1947-shock-x/": {
     "hash": "3eb811da35636cb5976b",
@@ -1719,10 +1719,6 @@
     "hash": "483fc3b3a61a22fd2fef",
     "date": "2026-12-05"
   },
-  "/p/boon-classic-lace-up/": {
-    "hash": "c9910dfd1b746ee231f1",
-    "date": "2026-12-05"
-  },
   "/p/boon-classic/": {
     "hash": "a5a9712dca20c174c198",
     "date": "2026-12-05"
@@ -1745,6 +1741,10 @@
   },
   "/p/yokkao-legacy/": {
     "hash": "50b5c58ce3c3214cb3f9",
+    "date": "2026-12-05"
+  },
+  "/p/boon-classic-lace-up/": {
+    "hash": "c9910dfd1b746ee231f1",
     "date": "2026-12-05"
   },
   "/p/phenom-sg-300-lace-up/": {
@@ -1771,21 +1771,21 @@
     "hash": "437643f3115d5c7bfd35",
     "date": "2026-12-06"
   },
-  "/p/pro-box-pro/": {
-    "hash": "33826970f2154cd251e7",
-    "date": "2026-12-05"
-  },
   "/p/techniques-dst2/": {
     "hash": "08ce449ac4139150a5f9",
+    "date": "2026-12-05"
+  },
+  "/p/venum-reverso-storm/": {
+    "hash": "f06acec1949d7c998103",
+    "date": "2026-12-05"
+  },
+  "/p/pro-box-pro/": {
+    "hash": "33826970f2154cd251e7",
     "date": "2026-12-05"
   },
   "/p/title-ko-lace-up/": {
     "hash": "c46a87b37569b1a0629c",
     "date": "2026-12-10"
-  },
-  "/p/venum-reverso-storm/": {
-    "hash": "f06acec1949d7c998103",
-    "date": "2026-12-05"
   },
   "/p/cleto-reyes-mexican/": {
     "hash": "e2acc92d56a5a22b2fab",
@@ -1795,6 +1795,10 @@
     "hash": "c75e36aea0bd4f708875",
     "date": "2026-12-05"
   },
+  "/p/yokkao-matrix/": {
+    "hash": "159a76033ad8ba0b4750",
+    "date": "2026-12-10"
+  },
   "/p/cimac-safety-super/": {
     "hash": "ff526e3b89af23f27cef",
     "date": "2026-12-07"
@@ -1802,10 +1806,6 @@
   "/p/fumetsu-eyes-snake/": {
     "hash": "7230677148f195b04890",
     "date": "2026-12-05"
-  },
-  "/p/yokkao-matrix/": {
-    "hash": "159a76033ad8ba0b4750",
-    "date": "2026-12-10"
   },
   "/p/bytomic-carbon-evo-performer/": {
     "hash": "c8528172d53df6e4a551",
@@ -1827,10 +1827,6 @@
     "hash": "58c95b766e08fd0dfe6e",
     "date": "2026-12-05"
   },
-  "/p/sting-orion/": {
-    "hash": "be250d8d6b8e23052945",
-    "date": "2026-12-05"
-  },
   "/p/yokkao-thaicamo/": {
     "hash": "ed228788d11238143677",
     "date": "2026-12-05"
@@ -1843,8 +1839,8 @@
     "hash": "15955b8e37bce30a3564",
     "date": "2026-12-07"
   },
-  "/p/8-weapons-cyber-shift/": {
-    "hash": "6e0c037b608644727ed2",
+  "/p/sting-orion/": {
+    "hash": "be250d8d6b8e23052945",
     "date": "2026-12-05"
   },
   "/p/8-weapons-big-sak-tiger-yant/": {
@@ -2288,7 +2284,7 @@
     "date": "2026-12-05"
   },
   "/deals/": {
-    "hash": "4506cca7fc33a95e0d88",
+    "hash": "fd01830cb7d1561bf78a",
     "date": "2026-12-10"
   },
   "/guides/": {
@@ -2296,19 +2292,19 @@
     "date": "2026-12-10"
   },
   "/guides/boxing-glove-size-weight-guide/": {
-    "hash": "47cf518cda10838c1dbe",
+    "hash": "bef674df60eaea0b2584",
     "date": "2026-12-10"
   },
   "/guides/boxing-vs-muay-thai-gloves/": {
-    "hash": "497ad5029d806c9aeda9",
+    "hash": "45ce08f64ab8c78fe37d",
     "date": "2026-12-10"
   },
   "/guides/velcro-vs-lace-up-leather-vs-microfiber/": {
-    "hash": "1e1684f4ed7242cd171d",
+    "hash": "2fe24c466f84f8aeb75b",
     "date": "2026-12-10"
   },
   "/stores/": {
-    "hash": "3a557c131d3ea2777a4e",
+    "hash": "faa71b101552bd830eaf",
     "date": "2026-12-10"
   },
   "/about/": {
