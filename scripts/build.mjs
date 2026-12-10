@@ -567,6 +567,9 @@ function renderLayout({
     ? `\n  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "${cfTokenClean}"}'></script><!-- End Cloudflare Web Analytics -->`
     : '';
   const ogUrlMeta = isIndexable ? `\n  <meta property="og:url" content="${escapeHtml(canonicalUrl)}">` : '';
+  const heroPreload = cleanPath === '/'
+    ? '\n  <link rel="preload" as="image" href="/assets/hero-ring.jpg" fetchpriority="high">'
+    : '';
   const resolvedOgImage = ogImage || `${config.siteUrl.replace(/\/+$/, '')}/logo.png`;
   const fontsUrl = 'https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Figtree:wght@400;500;600;700&amp;display=swap';
 
@@ -616,7 +619,7 @@ function renderLayout({
   <meta property="og:type" content="${escapeHtml(ogType)}">${ogUrlMeta}
   <meta property="og:image" content="${escapeHtml(resolvedOgImage)}">
   <link rel="icon" href="/favicon.ico" sizes="32x32">
-  <link rel="apple-touch-icon" href="/logo.png">
+  <link rel="apple-touch-icon" href="/logo.png">${heroPreload}
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="${fontsUrl}" onload="this.onload=null;this.rel='stylesheet'">
@@ -751,6 +754,16 @@ export function buildSite(options = {}) {
 
   writeUtf8(path.join(outDir, 'assets', 'style.css'), compactCss(readUtf8(path.join(rootDir, 'src', 'style.css'))));
   writeUtf8(path.join(outDir, 'assets', 'app.js'), compactJs(readUtf8(path.join(rootDir, 'src', 'app.js'))));
+  const srcImagesDir = path.join(rootDir, 'src', 'images');
+  if (fs.existsSync(srcImagesDir)) {
+    fs.mkdirSync(path.join(outDir, 'assets'), { recursive: true });
+    for (const imgFile of fs.readdirSync(srcImagesDir)) {
+      const fullSrc = path.join(srcImagesDir, imgFile);
+      if (fs.statSync(fullSrc).isFile()) {
+        fs.copyFileSync(fullSrc, path.join(outDir, 'assets', imgFile));
+      }
+    }
+  }
   generateBrandIcons(outDir);
 
   const sitemapEntries = [];
@@ -892,6 +905,7 @@ export function buildSite(options = {}) {
   const homeBody = `
     <section class="home-hero">
       <div class="container">
+        <span class="hero-kicker">BOXING · MUAY THAI · MMA GLOVE COMPARISON</span>
         <h1>Find the best price on your <span>next fight gloves.</span></h1>
         <p>${totalStoresCount} boxing, Muay Thai, and MMA shops checked morning and evening, matched to your exact oz weight and region.</p>
         <form class="sp-pill-search" action="/deals/" method="get" data-hero-search-form>
@@ -935,23 +949,28 @@ export function buildSite(options = {}) {
       </div>
     </section>` : ''}
 
-    <section class="minimal-steps" aria-label="How StrikingScout works">
+    <section class="craft-section" aria-label="How StrikingScout works">
       <div class="container">
-        <div class="minimal-steps-grid">
-          <div class="min-step">
-            <div class="min-step-icon">${SVGS.stepClock}</div>
-            <h3>${totalStoresCount} Fight Shops Checked 2× Daily</h3>
-            <p>Morning and evening price checks in native USD, GBP, EUR, CAD, AUD, and THB.</p>
-          </div>
-          <div class="min-step">
-            <div class="min-step-icon">${SVGS.stepVerify}</div>
-            <h3>Exact Oz Weight &amp; Color Match</h3>
-            <p>Every link opens your exact in-stock ounce weight and colorway.</p>
-          </div>
-          <div class="min-step">
-            <div class="min-step-icon">${SVGS.stepGlobe}</div>
-            <h3>US, CA, UK, EU, AU &amp; TH Regions</h3>
-            <p>Filter stores by shipping region so cross-border duties never catch you off guard.</p>
+        <div class="craft-card">
+          <span class="hero-kicker">BUILT FOR STRIKERS</span>
+          <h2 class="craft-title">Lace-Up Boxing, Thai Clinch &amp; Open-Palm MMA Gloves</h2>
+          <p class="craft-sub">Compare genuine cowhide leather and pro microfiber models across ${totalStoresCount} specialist fight shops.</p>
+          <div class="minimal-steps-grid">
+            <div class="min-step">
+              <div class="min-step-icon">${SVGS.stepClock}</div>
+              <h3>${totalStoresCount} Fight Shops Checked 2× Daily</h3>
+              <p>Morning and evening price checks in native USD, GBP, EUR, CAD, AUD, and THB.</p>
+            </div>
+            <div class="min-step">
+              <div class="min-step-icon">${SVGS.stepVerify}</div>
+              <h3>Exact Oz Weight &amp; Color Match</h3>
+              <p>Every link opens your exact in-stock ounce weight and colorway.</p>
+            </div>
+            <div class="min-step">
+              <div class="min-step-icon">${SVGS.stepGlobe}</div>
+              <h3>US, CA, UK, EU, AU &amp; TH Regions</h3>
+              <p>Filter stores by shipping region so cross-border duties never catch you off guard.</p>
+            </div>
           </div>
         </div>
       </div>
