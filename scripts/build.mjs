@@ -10,7 +10,7 @@ import {
   normalizeUrlPath,
   buildCanonicalUrl
 } from './lib/fs-utf8.mjs';
-import { formatMoney } from './lib/rates.mjs';
+import { formatMoney, convertCurrency } from './lib/rates.mjs';
 import { indexAffiliates, applyStoreAffiliate } from './lib/affiliates.mjs';
 import { buildCollections } from './lib/collections.mjs';
 import { buildGuides } from './lib/guides.mjs';
@@ -57,6 +57,61 @@ function sha256Short(payload) {
   return crypto.createHash('sha256').update(String(payload), 'utf8').digest('hex').slice(0, 20);
 }
 
+function stripEmDash(str) {
+  return String(str ?? '')
+    .replace(/\s*\u2014\s*/g, ' - ')
+    .replace(/\p{Emoji_Presentation}/gu, '')
+    .replace(/[\u2600-\u27BF]/g, '')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+}
+
+function formatSsrPrice(amount, nativeCur, defaultCur, ratesData, opts) {
+  const targetCur = String(defaultCur || 'USD').toUpperCase();
+  if (!ratesData) return formatMoney(amount, nativeCur, opts);
+  const converted = convertCurrency(amount, nativeCur, targetCur, ratesData);
+  return formatMoney(converted, targetCur, opts);
+}
+
+const REGION_COUNTRIES = {
+  usca: ['US', 'CA'],
+  uk: ['GB'],
+  eu: ['EU', 'NL', 'IT', 'ES', 'AT', 'DE', 'FR', 'PL', 'BE', 'PT', 'SE', 'NO', 'CH'],
+  au: ['AU', 'NZ'],
+  th: ['TH']
+};
+
+const REGION_LABELS = {
+  usca: 'US & CA',
+  uk: 'UK',
+  eu: 'Europe',
+  au: 'Australia',
+  th: 'Thailand'
+};
+
+function countryToRegion(country) {
+  const c = String(country || '').toUpperCase();
+  for (const [rk, list] of Object.entries(REGION_COUNTRIES)) {
+    if (list.includes(c)) return rk;
+  }
+  return '';
+}
+
+const SVGS = {
+  search: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>',
+  pin: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.8 7-11a7 7 0 1 0-14 0c0 5.2 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>',
+  arrowRight: '<svg class="zone-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>',
+  'boxing-gloves': '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 15V9.5a5.5 5.5 0 0 1 11 0v3.5a3 3 0 0 1-3 3H8z"/><path d="M8 10.5H6.5a2.5 2.5 0 0 0 0 5H8"/><path d="M8 16h8v4a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1v-4z"/><path d="M8 18.5h8"/></svg>',
+  'muay-thai-gloves': '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4.5 13.5h6.5L10 22l9.5-11.5h-6.5L13 2z"/></svg>',
+  'sparring-gloves': '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L4.5 6v5.6c0 4.9 3.2 9.2 7.5 10.4 4.3-1.2 7.5-5.5 7.5-10.4V6L12 3z"/><path d="M9 12h6"/><path d="M12 9v6"/></svg>',
+  'bag-gloves': '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3l3 3 3-3"/><path d="M12 6v2"/><rect x="7.5" y="8" width="9" height="13" rx="3"/><path d="M7.5 12.5h9"/><path d="M7.5 16.5h9"/></svg>',
+  'mma-gloves': '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11V6.5a1 1 0 0 1 2 0V10"/><path d="M9 10V5.5a1 1 0 0 1 2 0V10"/><path d="M11 10V5.5a1 1 0 0 1 2 0V10"/><path d="M13 10V6.5a1 1 0 0 1 2 0v4.5"/><path d="M7 11a5 5 0 0 0 10 0v3.5a3.5 3.5 0 0 1-3.5 3.5h-3A3.5 3.5 0 0 1 7 14.5V11z"/><path d="M5 12.5h2"/><path d="M8.5 18v3h5v-3"/></svg>',
+  deals: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.6 3H6a3 3 0 0 0-3 3v6.6a2 2 0 0 0 .6 1.4l7.4 7.4a2 2 0 0 0 2.8 0l6.6-6.6a2 2 0 0 0 0-2.8L14 4.6A2 2 0 0 0 12.6 3z"/><circle cx="7.5" cy="7.5" r="1"/><path d="M10 14l4-4"/></svg>',
+  stepClock: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>',
+  stepVerify: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L4.5 6v5.6c0 4.9 3.2 9.2 7.5 10.4 4.3-1.2 7.5-5.5 7.5-10.4V6L12 3z"/><path d="M8.8 12.2l2.2 2.2 4.5-4.6"/></svg>',
+  stepGlobe: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.5 12h17"/><path d="M12 3a13.5 13.5 0 0 1 0 18 13.5 13.5 0 0 1 0-18z"/></svg>'
+};
+
 function buildShopifyImgTag(src, alt, { priority = false, id = '', extraData = '' } = {}) {
   if (!src) {
     return `<div class="card-placeholder">${escapeHtml(alt || 'Glove image')}</div>`;
@@ -102,7 +157,7 @@ function renderItemListJsonLd(siteUrl, products, maxItems = 24) {
       '@type': 'ListItem',
       position: idx + 1,
       url: buildCanonicalUrl(siteUrl, `/p/${p.slug}/`),
-      name: p.title
+      name: stripEmDash(p.title)
     }))
   };
 }
@@ -110,14 +165,10 @@ function renderItemListJsonLd(siteUrl, products, maxItems = 24) {
 function renderBreadcrumbsHtml(crumbs) {
   if (!crumbs || crumbs.length <= 1) return '';
   const parts = crumbs.map((c, idx) => {
-    if (idx === crumbs.length - 1) return `<span>${escapeHtml(c.name)}</span>`;
-    return `<a href="${escapeHtml(normalizeUrlPath(c.path))}">${escapeHtml(c.name)}</a><span>/</span>`;
+    if (idx === crumbs.length - 1) return `<span>${escapeHtml(stripEmDash(c.name))}</span>`;
+    return `<a href="${escapeHtml(normalizeUrlPath(c.path))}">${escapeHtml(stripEmDash(c.name))}</a><span>/</span>`;
   });
   return `<nav class="breadcrumbs" aria-label="Breadcrumb">${parts.join(' ')}</nav>`;
-}
-
-function stripEmDash(str) {
-  return String(str ?? '').replace(/\s*\u2014\s*/g, ' - ');
 }
 
 const CAT_SHORT_MAP = {
@@ -135,10 +186,11 @@ function renderCompareButton(p, extraClass = '', affiliatesMap = null) {
   const bestUrl = p.bestOffer?.url
     ? applyStoreAffiliate(p.bestOffer.url, p.bestOffer.storeId, affiliatesMap)
     : `/p/${p.slug}/`;
+  const cleanTitle = stripEmDash(p.title);
   return `<button type="button" class="${cls}"
     data-compare-btn
     data-compare-slug="${escapeHtml(p.slug)}"
-    data-compare-title="${escapeHtml(p.title)}"
+    data-compare-title="${escapeHtml(cleanTitle)}"
     data-compare-brand="${escapeHtml(p.brand)}"
     data-compare-cat="${escapeHtml(CAT_SHORT_MAP[p.category] || 'Boxing')}"
     data-compare-usd="${p.minPriceUsd}"
@@ -163,11 +215,11 @@ function shortPillLabel(lbl) {
     .replace('Pro Tier ($200+)', '$200+ Pro');
 }
 
-function renderStatPills(totalCount, comparedCount, minUsd) {
+function renderStatPills(totalCount, comparedCount, minUsd, defaultCur = 'USD', ratesData = null) {
   const p1 = `<span class="stat-pill">${totalCount} ${totalCount === 1 ? 'GLOVE' : 'GLOVES'}</span>`;
   const p2 = comparedCount > 0 ? `<span class="stat-pill accent">${comparedCount} MULTI-STORE</span>` : '';
-  const p3 = minUsd != null
-    ? `<span class="stat-pill">FROM <span data-price-amount="${minUsd}" data-price-currency="USD">${escapeHtml(formatMoney(minUsd, 'USD', { wholeIfClean: true }))}</span></span>`
+  const p3 = minUsd != null && Number.isFinite(minUsd)
+    ? `<span class="stat-pill">FROM <span data-price-amount="${minUsd}" data-price-currency="USD">${escapeHtml(formatSsrPrice(minUsd, 'USD', defaultCur, ratesData, { wholeIfClean: true }))}</span></span>`
     : '';
   return `<div class="stat-pills">${p1}${p2}${p3}</div>`;
 }
@@ -200,7 +252,7 @@ function buildBestPriceSubText(offer, totalInStockSizesCount) {
   return parts.length > 0 ? `This price: ${parts.join(' · ')}` : '';
 }
 
-function renderProductCard(p, { priority = false, activeSize = null, affiliatesMap = null } = {}) {
+function renderProductCard(p, { priority = false, activeSize = null, affiliatesMap = null, defaultCur = 'USD', ratesData = null } = {}) {
   const swatches = (p.colors || []).slice(0, 6).map((c) => {
     const imgAttr = c.image ? ` data-swatch-image="${escapeHtml(c.image)}"` : '';
     return `<span class="swatch-dot" style="background:${escapeHtml(c.hex || '#475569')}" title="${escapeHtml(c.label)}"${imgAttr}></span>`;
@@ -216,6 +268,22 @@ function renderProductCard(p, { priority = false, activeSize = null, affiliatesM
       inf.inStockStoreCount,
       (inf.inStockMerchantGroupCount || 0) >= 2 ? 1 : 0
     ];
+  }
+
+  const compactRegionMap = {};
+  const inStockRegions = [];
+  for (const [rk, countries] of Object.entries(REGION_COUNTRIES)) {
+    const rOffs = (p.offers || []).filter((o) => o.inStock && countries.includes(String(o.country || '').toUpperCase()));
+    if (rOffs.length > 0) {
+      inStockRegions.push(rk);
+      const br = rOffs[0];
+      const rSt = new Set(rOffs.map((o) => o.storeId)).size;
+      const rMg = new Set(rOffs.map((o) => o.merchantGroup || o.storeId)).size;
+      const rAmt = rSt === 1 ? br.minPriceNative : br.minPriceUsd;
+      const rCur = rSt === 1 ? br.currency : 'USD';
+      const rFr = rSt >= 2 || (br.maxPriceNative ?? br.minPriceNative) > br.minPriceNative + 0.02 ? 1 : 0;
+      compactRegionMap[rk] = [br.minPriceUsd, rAmt, rCur, rSt, rMg >= 2 ? 1 : 0, rFr];
+    }
   }
 
   const primaryInStockOffer = p.inStock ? p.offers?.find((o) => o.inStock) : null;
@@ -260,11 +328,13 @@ function renderProductCard(p, { priority = false, activeSize = null, affiliatesM
     sizePreview = sizeList.slice(0, 4).join(' · ');
   }
 
-  const savingBadge = p.maxSameColorSavingPct >= 5
-    ? `<span class="badge-saving">Up to ${p.maxSameColorSavingPct}% cheaper</span>`
-    : '';
-  const saleBadge = p.maxRetailSalePct >= 10 && p.maxSameColorSavingPct < 5
-    ? `<span class="badge-sale">-${p.maxRetailSalePct}% RRP</span>`
+  const promoPct = p.maxSameColorSavingPct >= 5
+    ? p.maxSameColorSavingPct
+    : p.maxRetailSalePct >= 10
+      ? p.maxRetailSalePct
+      : 0;
+  const promoBadge = promoPct > 0
+    ? `<span class="badge-saving">-${promoPct}%</span>`
     : '';
 
   const storeLabel = curStores >= 2
@@ -273,13 +343,17 @@ function renderProductCard(p, { priority = false, activeSize = null, affiliatesM
       ? `<span class="card-stores single">1 shop</span>`
       : `<span class="card-stores single">Sold out</span>`;
 
+  const cleanTitle = stripEmDash(p.title);
+
   return `
     <article class="product-card"
       data-product-card
-      data-title="${escapeHtml(`${p.title} ${p.brand}`.toLowerCase())}"
+      data-title="${escapeHtml(`${cleanTitle} ${p.brand}`.toLowerCase())}"
       data-brand="${escapeHtml(p.brandSlug)}"
       data-sizes="${escapeHtml(sizeList.join('|'))}"
       data-size-offers="${escapeHtml(JSON.stringify(compactSizeMap))}"
+      data-regions="${escapeHtml(inStockRegions.join(','))}"
+      data-region-offers="${escapeHtml(JSON.stringify(compactRegionMap))}"
       data-colors="${escapeHtml((p.filterColors || []).join(','))}"
       data-closure="${escapeHtml(p.closure || '')}"
       data-material="${escapeHtml(p.material || '')}"
@@ -294,22 +368,21 @@ function renderProductCard(p, { priority = false, activeSize = null, affiliatesM
       data-def-from="${defFrom ? '1' : '0'}"
       data-saving="${p.maxSameColorSavingPct || 0}">
       <a href="/p/${escapeHtml(p.slug)}/" class="card-media">
-        ${savingBadge}
-        ${saleBadge}
-        ${buildShopifyImgTag(p.image, p.title, { priority })}
+        ${promoBadge}
+        ${buildShopifyImgTag(p.image, cleanTitle, { priority })}
       </a>
       <div class="card-body">
         <div class="card-top-row">
           <div class="card-brand">${escapeHtml(p.brand)}</div>
           ${renderCompareButton(p, '', affiliatesMap)}
         </div>
-        <a href="/p/${escapeHtml(p.slug)}/"><h3 class="card-title">${escapeHtml(p.title)}</h3></a>
+        <a href="/p/${escapeHtml(p.slug)}/"><h3 class="card-title">${escapeHtml(cleanTitle)}</h3></a>
         ${swatches ? `<div class="card-swatches">${swatches}</div>` : ''}
         ${sizePreview ? `<div class="card-sizes">${escapeHtml(sizePreview)}</div>` : ''}
         <div class="card-footer">
           <div class="card-price">
             <small style="${curFrom ? '' : 'display:none'}">from</small>
-            <span data-price-amount="${curAmount}" data-price-currency="${escapeHtml(curCur)}">${escapeHtml(formatMoney(curAmount, curCur))}</span>
+            <span data-price-amount="${curAmount}" data-price-currency="${escapeHtml(curCur)}">${escapeHtml(formatSsrPrice(curAmount, curCur, defaultCur, ratesData))}</span>
           </div>
           ${storeLabel}
         </div>
@@ -324,7 +397,7 @@ function renderFilterBar(products) {
   const colorsSet = new Set();
 
   for (const p of products) {
-    if (p.brandSlug && p.brand) brandsMap.set(p.brandSlug, p.brand);
+    if (p.brandSlug && p.brand && p.brandSlug !== 'other') brandsMap.set(p.brandSlug, p.brand);
     for (const s of p.inStockSizes || []) sizesSet.add(s);
     for (const c of p.filterColors || []) colorsSet.add(c);
   }
@@ -348,13 +421,17 @@ function renderFilterBar(products) {
   }).join('');
 
   return `
-    <div class="advisor-banner" data-advisor-banner>
-      <span>Quick Pick applied</span>
-      <button type="button" class="color-pill" data-advisor-reset>Reset</button>
-    </div>
     <div class="filter-bar" data-filter-bar>
       <input type="search" data-f-query placeholder="Search model..." aria-label="Filter models">
       ${sizeOptions ? `<select data-f-size aria-label="Weight"><option value="">Weight</option>${sizeOptions}</select>` : ''}
+      <select data-f-region aria-label="Ships From Region">
+        <option value="">All Regions</option>
+        <option value="usca">US &amp; CA</option>
+        <option value="uk">UK</option>
+        <option value="eu">Europe</option>
+        <option value="au">Australia</option>
+        <option value="th">Thailand</option>
+      </select>
       ${brandsMap.size > 1 ? `<select data-f-brand aria-label="Brand"><option value="">Brand</option>${brandOptions}</select>` : ''}
       <select data-f-closure aria-label="Strap">
         <option value="">Strap</option>
@@ -416,7 +493,7 @@ function renderGloveDnaCard(p) {
 
   return `
     <section class="dna-card">
-      <h2 style="margin:0;font-size:1.12rem">Quick Breakdown</h2>
+      <h2>Quick Breakdown</h2>
       <div class="dna-grid">
         <div class="dna-item">
           <strong>Cut</strong>
@@ -455,8 +532,8 @@ function renderPriceHistorySvg(points) {
   }).join(' ');
 
   return `
-    <svg viewBox="0 0 ${w} ${h}" width="100%" height="110" role="img" aria-label="Daily lowest USD price trend" style="margin-top:0.65rem;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px">
-      <polyline fill="none" stroke="#047857" stroke-width="2.5" points="${coords}" />
+    <svg viewBox="0 0 ${w} ${h}" width="100%" height="110" role="img" aria-label="Daily lowest USD price trend" style="margin-top:0.65rem;background:#f7f8fc;border:1px solid #e3e7f2;border-radius:12px">
+      <polyline fill="none" stroke="#059669" stroke-width="2.5" points="${coords}" />
     </svg>`;
 }
 
@@ -491,7 +568,7 @@ function renderLayout({
     : '';
   const ogUrlMeta = isIndexable ? `\n  <meta property="og:url" content="${escapeHtml(canonicalUrl)}">` : '';
   const resolvedOgImage = ogImage || `${config.siteUrl.replace(/\/+$/, '')}/logo.png`;
-  const fontsUrl = 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap';
+  const fontsUrl = 'https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Figtree:wght@400;500;600;700&amp;display=swap';
 
   const ldScripts = jsonLdBlocks
     .filter(Boolean)
@@ -503,10 +580,12 @@ function renderLayout({
     .join('');
 
   const navItems = [
-    ...config.categories.map((c) => ({ path: `/${c.id}/`, label: c.shortName || c.name })),
-    { path: '/deals/', label: 'Deals' },
-    { path: '/brands/', label: 'Brands' },
-    { path: '/guides/', label: 'Guides' }
+    { path: '/boxing-gloves/', label: 'Boxing' },
+    { path: '/muay-thai-gloves/', label: 'Muay Thai' },
+    { path: '/sparring-gloves/', label: 'Sparring' },
+    { path: '/bag-gloves/', label: 'Bag' },
+    { path: '/mma-gloves/', label: 'MMA' },
+    { path: '/deals/', label: 'Deals' }
   ];
 
   const navHtml = navItems.map((n) => {
@@ -514,16 +593,26 @@ function renderLayout({
     return `<a href="${escapeHtml(n.path)}"${active}>${escapeHtml(n.label)}</a>`;
   }).join('');
 
+  const interiorSearchHtml = cleanPath !== '/' ? `
+        <div class="search-box" data-global-search>
+          ${SVGS.search}
+          <input type="search" placeholder="Search BGV1, RS11V, Reyes..." aria-label="Search all gloves">
+          <div class="search-dropdown" data-search-dropdown></div>
+        </div>` : '';
+
+  const cleanPageTitle = stripEmDash(title);
+  const cleanPageDesc = stripEmDash(description);
+
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>${escapeHtml(title)}</title>
-  <meta name="description" content="${escapeHtml(description)}">${robotsMeta}${canonicalLink}${impactMeta}
+  <title>${escapeHtml(cleanPageTitle)}</title>
+  <meta name="description" content="${escapeHtml(cleanPageDesc)}">${robotsMeta}${canonicalLink}${impactMeta}
   <meta property="og:site_name" content="${escapeHtml(config.siteName)}">
-  <meta property="og:title" content="${escapeHtml(title)}">
-  <meta property="og:description" content="${escapeHtml(description)}">
+  <meta property="og:title" content="${escapeHtml(cleanPageTitle)}">
+  <meta property="og:description" content="${escapeHtml(cleanPageDesc)}">
   <meta property="og:type" content="${escapeHtml(ogType)}">${ogUrlMeta}
   <meta property="og:image" content="${escapeHtml(resolvedOgImage)}">
   <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -538,23 +627,28 @@ function renderLayout({
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a href="/" class="brand-logo">
-        <img src="/logo.png" alt="${escapeHtml(config.siteName)} logo" width="32" height="32">
-        <span>Striking<em>Scout</em></span>
-      </a>
-      <nav class="main-nav" aria-label="Primary">${navHtml}</nav>
-      <div class="header-tools">
-        <div class="search-box" data-global-search>
-          <input type="search" placeholder="Search BGV1, RS11V, Reyes..." aria-label="Search all gloves">
-          <kbd class="search-kbd" aria-hidden="true">/</kbd>
-          <div class="search-dropdown" data-search-dropdown></div>
-        </div>
+      <div class="header-left">
+        <a href="/" class="brand-logo">
+          <img src="/logo.png" alt="${escapeHtml(config.siteName)} logo" width="30" height="30">
+          <span>Striking<em>Scout</em></span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">${navHtml}</nav>
+      </div>
+      <div class="header-tools">${interiorSearchHtml}
+        <select class="zone-pill-select" data-global-region aria-label="Shipping region">
+          <option value="">All Regions</option>
+          <option value="usca">US &amp; CA</option>
+          <option value="uk">UK</option>
+          <option value="eu">Europe</option>
+          <option value="au">Australia</option>
+          <option value="th">Thailand</option>
+        </select>
         <select class="currency-select" data-currency-select aria-label="Display currency">${currencyOptions}</select>
       </div>
     </div>
   </header>
 
-  <main>
+  <main${cleanPath === '/' ? ' class="home-main"' : ''}>
     ${bodyHtml}
   </main>
 
@@ -571,7 +665,7 @@ function renderLayout({
       <div class="tape-header">
         <div>
           <span class="tape-kicker">HEAD-TO-HEAD</span>
-          <h2 style="margin:0;font-size:1.22rem">Which Glove Wins?</h2>
+          <h2>Which Glove Wins?</h2>
         </div>
         <button type="button" class="color-pill" id="btn-close-tape">Close ×</button>
       </div>
@@ -644,6 +738,9 @@ export function buildSite(options = {}) {
   const storeStatusData = readJsonUtf8(path.join(dataDir, 'store-status.json'), { updatedAt: null, stores: {} });
   const prevLastmod = readJsonUtf8(path.join(dataDir, 'lastmod.json'), {});
 
+  const defaultCur = String(config.defaultCurrency || 'USD').toUpperCase();
+  const cardOpts = (extra = {}) => ({ affiliatesMap, defaultCur, ratesData, ...extra });
+
   const products = Array.isArray(catalog.products) ? catalog.products : [];
   const comparedProducts = products.filter((p) => p.isCompared);
   const enabledStores = stores.filter((s) => s.enabled !== false);
@@ -711,8 +808,19 @@ export function buildSite(options = {}) {
     };
   }).sort((a, b) => b.comparedCount - a.comparedCount || b.totalCount - a.totalCount || a.name.localeCompare(b.name));
 
+  const dealsProducts = products
+    .filter((p) => p.inStock && (p.maxSameColorSavingPct >= 8 || p.maxRetailSalePct >= 10))
+    .sort((a, b) =>
+      Number(b.isCompared) - Number(a.isCompared) ||
+      Number(!b.oneSizeDeal && b.audience !== 'kids') - Number(!a.oneSizeDeal && a.audience !== 'kids') ||
+      Math.max(b.maxSameColorSavingPct, b.maxRetailSalePct) - Math.max(a.maxSameColorSavingPct, a.maxRetailSalePct) ||
+      (b.inStockMerchantGroupCount || 0) - (a.inStockMerchantGroupCount || 0)
+    );
+  const dealsMinUsd = dealsProducts.length > 0 ? Math.min(...dealsProducts.map((p) => p.minPriceUsd)) : null;
+  const dealsComparedCount = dealsProducts.filter((p) => p.isCompared).length;
+
   // =========================================================================
-  // 1. Homepage `/` - Cockpit Bento + 15-Second Glove Advisor (Lot 3)
+  // 1. Homepage `/` - Minimalist Preply x Superprof 4-Part Portal
   // =========================================================================
   const eligibleHomePool = comparedProducts.filter((p) => !p.oneSizeDeal && p.audience !== 'kids');
   const topSavingsProducts = eligibleHomePool
@@ -721,23 +829,47 @@ export function buildSite(options = {}) {
     .slice(0, 8);
   const homeShowcase = topSavingsProducts.length >= 4 ? topSavingsProducts : eligibleHomePool.slice(0, 8);
 
-  const homeCatCardsHtml = config.categories.map((cat) => {
-    const catProds = products.filter((p) => p.category === cat.id);
-    const catComp = catProds.filter((p) => p.isCompared).length;
-    const inSt = catProds.filter((p) => p.inStock);
-    const minUsd = inSt.length > 0 ? Math.min(...inSt.map((p) => p.minPriceUsd)) : null;
-    const metaLine = catComp > 0
-      ? `${catComp} compared · from ${formatMoney(minUsd, 'USD', { wholeIfClean: true })}`
-      : catProds.length > 0
-        ? `${catProds.length} models`
-        : `Browse ${cat.shortName} →`;
+  const zoneTilesDef = [
+    { id: 'boxing-gloves', title: 'Boxing Gloves', href: '/boxing-gloves/', icon: SVGS['boxing-gloves'], boxCls: '' },
+    { id: 'muay-thai-gloves', title: 'Muay Thai Gloves', href: '/muay-thai-gloves/', icon: SVGS['muay-thai-gloves'], boxCls: '' },
+    { id: 'sparring-gloves', title: 'Sparring Gloves', href: '/sparring-gloves/', icon: SVGS['sparring-gloves'], boxCls: ' is-emerald' },
+    { id: 'bag-gloves', title: 'Bag Gloves', href: '/bag-gloves/', icon: SVGS['bag-gloves'], boxCls: '' },
+    { id: 'mma-gloves', title: 'MMA Gloves', href: '/mma-gloves/', icon: SVGS['mma-gloves'], boxCls: '' },
+    { id: 'deals', title: 'Biggest Price Drops', href: '/deals/', icon: SVGS.deals, boxCls: ' is-promo' }
+  ];
+
+  const homeZoneTilesHtml = zoneTilesDef.map((tile) => {
+    let compCount = 0;
+    let totalCount = 0;
+    let minUsd = null;
+    if (tile.id === 'deals') {
+      totalCount = dealsProducts.length;
+      compCount = dealsComparedCount;
+      minUsd = dealsMinUsd;
+    } else {
+      const catProds = products.filter((p) => p.category === tile.id);
+      totalCount = catProds.length;
+      compCount = catProds.filter((p) => p.isCompared).length;
+      const inSt = catProds.filter((p) => p.inStock);
+      minUsd = inSt.length > 0 ? Math.min(...inSt.map((p) => p.minPriceUsd)) : null;
+    }
+    const priceSpan = minUsd != null
+      ? `<span data-price-amount="${minUsd}" data-price-currency="USD">${escapeHtml(formatSsrPrice(minUsd, 'USD', defaultCur, ratesData, { wholeIfClean: true }))}</span>`
+      : '';
+    const subHtml = compCount > 0 && priceSpan
+      ? `${compCount} compared · from ${priceSpan}`
+      : totalCount > 0 && priceSpan
+        ? `${totalCount} models · from ${priceSpan}`
+        : `Browse ${escapeHtml(tile.title)}`;
+
     return `
-      <a href="/${escapeHtml(cat.id)}/" class="cat-card">
-        <div>
-          <h3>${escapeHtml(cat.name)}</h3>
-          <p class="cat-tag">${escapeHtml(cat.shortTag || cat.shortName)}</p>
+      <a href="${escapeHtml(tile.href)}" class="zone-tile">
+        <div class="zone-icon-box${tile.boxCls}">${tile.icon}</div>
+        <div class="zone-text">
+          <div class="zone-title">${escapeHtml(tile.title)}</div>
+          <div class="zone-sub">${subHtml}</div>
         </div>
-        <div class="cat-card-meta">${escapeHtml(metaLine)}</div>
+        ${SVGS.arrowRight}
       </a>`;
   }).join('');
 
@@ -747,7 +879,7 @@ export function buildSite(options = {}) {
         <h3>${escapeHtml(g.title)}</h3>
         <p class="cat-tag">${escapeHtml(g.shortSummary || g.summary)}</p>
       </div>
-      <div class="cat-card-meta">${g.readingMinutes} min →</div>
+      <div class="cat-card-meta">${g.readingMinutes} min read →</div>
     </a>`).join('');
 
   const homeTitle = comparedProducts.length > 0
@@ -758,96 +890,76 @@ export function buildSite(options = {}) {
     : `Real price tracker checking ${totalStoresCount} boxing, Muay Thai, and MMA fight shops twice daily across USD, EUR, GBP, CAD, and AUD.`;
 
   const homeBody = `
-    <section class="hero">
-      <div class="container hero-bento">
-        <div>
-          <span class="hero-eyebrow">Real Prices · Checked 2× Daily</span>
-          <h1>Find the Cheapest Store for Your Next Gloves.</h1>
-          <p>${totalStoresCount} fight shops checked twice daily. Lowest price always #1.</p>
-          <div class="hero-search" data-global-search>
-            <input type="search" placeholder="Search Fairtex BGV1, Rival RS11V, Cleto Reyes 16 oz..." aria-label="Search gloves">
-            <kbd class="search-kbd" aria-hidden="true">/</kbd>
+    <section class="home-hero">
+      <div class="container">
+        <h1>Find the best price on your <span>next fight gloves.</span></h1>
+        <p>${totalStoresCount} boxing, Muay Thai, and MMA shops checked morning and evening, matched to your exact oz weight and region.</p>
+        <form class="sp-pill-search" action="/deals/" method="get" data-hero-search-form>
+          <div class="sp-pill-field sp-search-wrap" data-global-search>
+            ${SVGS.search}
+            <input type="search" name="q" placeholder="Search Fairtex BGV1, Rival RS11V, Cleto Reyes 16 oz..." aria-label="Search gloves" autocomplete="off">
             <div class="search-dropdown" data-search-dropdown></div>
           </div>
-          <div class="hero-stats">
-            <div class="stat-card">
-              <div class="stat-value">${totalStoresCount}</div>
-              <div class="stat-label">Fight Shops</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-value">${comparedProducts.length}</div>
-              <div class="stat-label">In 2+ Shops</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-value">${products.length}</div>
-              <div class="stat-label">Glove Models</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-value">5</div>
-              <div class="stat-label">Currencies</div>
-            </div>
+          <div class="sp-pill-field">
+            ${SVGS.pin}
+            <select name="region" data-global-region aria-label="Shipping region">
+              <option value="">All Shipping Regions</option>
+              <option value="usca">US &amp; CA</option>
+              <option value="uk">UK</option>
+              <option value="eu">Europe</option>
+              <option value="au">Australia</option>
+              <option value="th">Thailand</option>
+            </select>
           </div>
-        </div>
-
-        <aside class="advisor-card" data-glove-advisor aria-label="Quick Glove Picker">
-          <div class="advisor-header">
-            <h2 class="advisor-title">15-Second Glove Picker</h2>
-            <span class="advisor-tag">QUICK PICK</span>
-          </div>
-          <div>
-            <div class="advisor-group-label">1. What You Train</div>
-            <div class="advisor-pills">
-              <button type="button" class="adv-pill" data-adv-goal="boxing-gloves">All-Around</button>
-              <button type="button" class="adv-pill active" data-adv-goal="sparring-gloves">Sparring</button>
-              <button type="button" class="adv-pill" data-adv-goal="muay-thai-gloves">Muay Thai</button>
-              <button type="button" class="adv-pill" data-adv-goal="bag-gloves">Heavy Bag</button>
-              <button type="button" class="adv-pill" data-adv-goal="mma-gloves">MMA</button>
-            </div>
-          </div>
-          <div>
-            <div class="advisor-group-label">2. Your Weight</div>
-            <div class="advisor-pills">
-              <button type="button" class="adv-pill" data-adv-weight="light">&lt; 65 kg / 145 lbs</button>
-              <button type="button" class="adv-pill active" data-adv-weight="mid">65-80 kg / 145-175 lbs</button>
-              <button type="button" class="adv-pill" data-adv-weight="heavy">&gt; 80 kg / 175+ lbs</button>
-            </div>
-          </div>
-          <div>
-            <div class="advisor-group-label">3. Wrist Strap</div>
-            <div class="advisor-pills">
-              <button type="button" class="adv-pill active" data-adv-setup="velcro">Solo (Velcro)</button>
-              <button type="button" class="adv-pill" data-adv-setup="lace-up">Coach / Lace-Up</button>
-              <button type="button" class="adv-pill" data-adv-setup="any">Either</button>
-            </div>
-          </div>
-          <div class="advisor-readout" id="advisor-readout">Recommended: 16 oz Velcro · Standard sparring spec</div>
-          <a href="/sparring-gloves/?size=16+oz&amp;closure=velcro&amp;advisor=1" class="advisor-cta" id="advisor-cta">See matching gloves →</a>
-        </aside>
+          <button type="submit" class="sp-pill-btn">Search</button>
+        </form>
       </div>
     </section>
 
-    <div class="container">
-      <section class="section">
-        <div class="section-header">
-          <h2>Shop by Style</h2>
-          <a href="/deals/" class="section-link">See live deals →</a>
-        </div>
-        <div class="cat-grid">${homeCatCardsHtml}</div>
-      </section>
+    <section class="zones-section" aria-label="Browse categories">
+      <div class="container">
+        <div class="zones-grid">${homeZoneTilesHtml}</div>
+      </div>
+    </section>
 
-      ${homeShowcase.length > 0 ? `
-      <section class="section">
+    ${homeShowcase.length > 0 ? `
+    <section class="featured-band">
+      <div class="container">
         <div class="section-header">
-          <h2>Biggest Price Drops Right Now</h2>
+          <h2>Biggest Price Drops</h2>
           <a href="/deals/" class="section-link">See all deals →</a>
         </div>
-        <div class="product-grid">
-          ${homeShowcase.map((p, idx) => renderProductCard(p, { priority: idx < 2, affiliatesMap })).join('')}
+        <div class="product-grid" data-home-grid>
+          ${homeShowcase.map((p, idx) => renderProductCard(p, cardOpts({ priority: idx < 2 }))).join('')}
         </div>
-      </section>` : ''}
+      </div>
+    </section>` : ''}
 
-      ${brandPages.length > 0 ? `
-      <section class="section">
+    <section class="minimal-steps" aria-label="How StrikingScout works">
+      <div class="container">
+        <div class="minimal-steps-grid">
+          <div class="min-step">
+            <div class="min-step-icon">${SVGS.stepClock}</div>
+            <h3>${totalStoresCount} Fight Shops Checked 2× Daily</h3>
+            <p>Morning and evening price checks in native USD, GBP, EUR, CAD, AUD, and THB.</p>
+          </div>
+          <div class="min-step">
+            <div class="min-step-icon">${SVGS.stepVerify}</div>
+            <h3>Exact ?variant=ID Oz Match</h3>
+            <p>Every link opens your exact in-stock ounce weight and colorway.</p>
+          </div>
+          <div class="min-step">
+            <div class="min-step-icon">${SVGS.stepGlobe}</div>
+            <h3>US, CA, UK, EU, AU &amp; TH Regions</h3>
+            <p>Filter stores by shipping region so cross-border duties never catch you off guard.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    ${brandPages.length > 0 ? `
+    <section class="home-brands-section">
+      <div class="container">
         <div class="section-header">
           <h2>Top Brands</h2>
           <a href="/brands/" class="section-link">All ${brandPages.length} brands →</a>
@@ -855,22 +967,18 @@ export function buildSite(options = {}) {
         <div class="pill-row">
           ${brandPages.slice(0, 12).map((b) => `<a class="pill-link" href="/brands/${escapeHtml(b.slug)}/">${escapeHtml(b.name)}</a>`).join('')}
         </div>
-      </section>` : ''}
+      </div>
+    </section>` : ''}
 
-      <section class="section">
+    <section class="home-guides-section">
+      <div class="container">
         <div class="section-header">
-          <h2>Quick Buying Guides</h2>
+          <h2>Buying Guides</h2>
           <a href="/guides/" class="section-link">All guides →</a>
         </div>
         <div class="cat-grid">${homeGuidesHtml}</div>
-      </section>
-
-      <section class="section trust-strip" aria-label="How StrikingScout works">
-        <div class="trust-card"><span>✓</span> ${totalStoresCount} Stores Checked 2× Daily</div>
-        <div class="trust-card"><span>✓</span> Lowest Price Always Ranked #1</div>
-        <div class="trust-card"><span>✓</span> Same-Color Verified Savings</div>
-      </section>
-    </div>`;
+      </div>
+    </section>`;
 
   const homeJsonLd = [
     {
@@ -963,7 +1071,7 @@ export function buildSite(options = {}) {
         ${renderBreadcrumbsHtml(crumbs)}
         <div class="page-header">
           <h1>${escapeHtml(cat.name)}</h1>
-          ${renderStatPills(catProducts.length, catCompared.length, minUsd)}
+          ${renderStatPills(catProducts.length, catCompared.length, minUsd, defaultCur, ratesData)}
         </div>
         ${topPills.length > 0 ? `
         <div class="pill-row" aria-label="Quick filters">
@@ -971,7 +1079,7 @@ export function buildSite(options = {}) {
         </div>` : ''}
         ${renderFilterBar(catProducts)}
         ${catProducts.length > 0
-          ? `<div class="product-grid" data-product-grid>${catProducts.map((p, idx) => renderProductCard(p, { priority: idx < 2, affiliatesMap })).join('')}</div>`
+          ? `<div class="product-grid" data-product-grid>${catProducts.map((p, idx) => renderProductCard(p, cardOpts({ priority: idx < 2 }))).join('')}</div>`
           : `<div class="prose-card"><p>Live store collection has not run yet.</p></div>`}
         <div class="seo-footer-block">
           <p class="seo-footer-note">${escapeHtml(cat.heroNote)}</p>
@@ -1030,12 +1138,12 @@ export function buildSite(options = {}) {
         ${renderBreadcrumbsHtml(crumbs)}
         <div class="page-header">
           <h1>${escapeHtml(col.h1Base)}</h1>
-          ${renderStatPills(col.totalCount, col.comparedCount, col.minPriceUsd)}
+          ${renderStatPills(col.totalCount, col.comparedCount, col.minPriceUsd, defaultCur, ratesData)}
         </div>
         ${siblingCols.length > 0 ? `<div class="pill-row">${siblingCols.map((sc) => `<a class="pill-link" href="${escapeHtml(sc.path)}">${escapeHtml(shortPillLabel(sc.shortLabel))}</a>`).join('')}</div>` : ''}
         ${renderFilterBar(col.products)}
         <div class="product-grid" data-product-grid${col.targetSize ? ` data-preset-size="${escapeHtml(col.targetSize)}"` : ''}>
-          ${col.products.map((p, idx) => renderProductCard(p, { priority: idx < 2, activeSize: col.targetSize, affiliatesMap })).join('')}
+          ${col.products.map((p, idx) => renderProductCard(p, cardOpts({ priority: idx < 2, activeSize: col.targetSize }))).join('')}
         </div>
         <div class="seo-footer-block">
           <p class="seo-footer-note">${escapeHtml(col.contextNote)}</p>
@@ -1128,11 +1236,11 @@ export function buildSite(options = {}) {
         ${renderBreadcrumbsHtml(crumbs)}
         <div class="page-header">
           <h1>${escapeHtml(b.name)} Gloves</h1>
-          ${renderStatPills(b.totalCount, b.comparedCount, b.minPriceUsd)}
+          ${renderStatPills(b.totalCount, b.comparedCount, b.minPriceUsd, defaultCur, ratesData)}
         </div>
         ${renderFilterBar(b.products)}
         <div class="product-grid" data-product-grid>
-          ${b.products.map((p, idx) => renderProductCard(p, { priority: idx < 2, affiliatesMap })).join('')}
+          ${b.products.map((p, idx) => renderProductCard(p, cardOpts({ priority: idx < 2 }))).join('')}
         </div>
       </div>`;
 
@@ -1160,15 +1268,16 @@ export function buildSite(options = {}) {
   }
 
   // =========================================================================
-  // 5. Product Comparison Pages `/p/<slug>/` (Lots 1, 2, 4)
+  // 5. Product Comparison Pages `/p/<slug>/`
   // =========================================================================
   for (const p of products) {
     const pPath = `/p/${p.slug}/`;
     const parentCat = catById.get(p.category) || { id: 'boxing-gloves', name: 'Boxing Gloves' };
+    const cleanProdTitle = stripEmDash(p.title);
     const crumbs = [
       { name: 'Home', path: '/' },
       { name: parentCat.name, path: `/${parentCat.id}/` },
-      { name: p.title, path: pPath }
+      { name: cleanProdTitle, path: pPath }
     ];
 
     const isIndexable = Boolean(p.isCompared);
@@ -1176,21 +1285,21 @@ export function buildSite(options = {}) {
     let pTitle;
     let pDesc;
     if (p.isCompared) {
-      pTitle = `${p.title}: from ${formatMoney(p.minPriceUsd, 'USD')} (${p.inStockStoreCount} stores compared) | ${config.siteName}`;
+      pTitle = `${cleanProdTitle}: from ${formatMoney(p.minPriceUsd, 'USD')} (${p.inStockStoreCount} stores compared) | ${config.siteName}`;
       const savingClause = p.maxSameColorSavingPct >= 5
         ? ` Save up to ${p.maxSameColorSavingPct}% on the same colorway.`
         : '';
-      pDesc = `Compare live prices and in-stock oz weights for ${p.title} across ${p.inStockStoreCount} stores, from ${formatMoney(p.minPriceUsd, 'USD')} to ${formatMoney(p.maxPriceUsd, 'USD')}.${savingClause}`;
+      pDesc = `Compare live prices and in-stock oz weights for ${cleanProdTitle} across ${p.inStockStoreCount} stores, from ${formatMoney(p.minPriceUsd, 'USD')} to ${formatMoney(p.maxPriceUsd, 'USD')}.${savingClause}`;
     } else if (p.inStockStoreCount >= 2) {
-      pTitle = `${p.title}: from ${formatMoney(p.minPriceUsd, 'USD')} (${p.brand} Regional Stores) | ${config.siteName}`;
-      pDesc = `${p.title} is available across ${p.inStockStoreCount} official ${p.brand} regional stores starting from ${formatMoney(p.minPriceUsd, 'USD')}.`;
+      pTitle = `${cleanProdTitle}: from ${formatMoney(p.minPriceUsd, 'USD')} (${p.brand} Regional Stores) | ${config.siteName}`;
+      pDesc = `${cleanProdTitle} is available across ${p.inStockStoreCount} official ${p.brand} regional stores starting from ${formatMoney(p.minPriceUsd, 'USD')}.`;
     } else if (p.inStockStoreCount === 1 && p.bestOffer) {
       const nativeFormatted = formatMoney(p.bestOffer.priceNative, p.bestOffer.currency);
-      pTitle = `${p.title}: ${nativeFormatted} at ${p.bestOffer.storeName} | ${config.siteName}`;
-      pDesc = `${p.title} is currently in stock at ${p.bestOffer.storeName} for ${nativeFormatted} (${p.bestOffer.currency}). Tracked daily by ${config.siteName}.`;
+      pTitle = `${cleanProdTitle}: ${nativeFormatted} at ${p.bestOffer.storeName} | ${config.siteName}`;
+      pDesc = `${cleanProdTitle} is currently in stock at ${p.bestOffer.storeName} for ${nativeFormatted} (${p.bestOffer.currency}). Tracked daily by ${config.siteName}.`;
     } else {
-      pTitle = `${p.title}: Out of Stock | ${config.siteName}`;
-      pDesc = `${p.title} is currently out of stock across ${p.totalStoreCount} tracked ${p.totalStoreCount === 1 ? 'store' : 'stores'}.`;
+      pTitle = `${cleanProdTitle}: Out of Stock | ${config.siteName}`;
+      pDesc = `${cleanProdTitle} is currently out of stock across ${p.totalStoreCount} tracked ${p.totalStoreCount === 1 ? 'store' : 'stores'}.`;
     }
 
     const pJsonLd = [renderBreadcrumbJsonLd(config.siteUrl, crumbs)];
@@ -1198,7 +1307,7 @@ export function buildSite(options = {}) {
       const prodLd = {
         '@context': 'https://schema.org',
         '@type': 'Product',
-        name: p.title,
+        name: cleanProdTitle,
         brand: { '@type': 'Brand', name: p.brand },
         category: parentCat.name,
         url: buildCanonicalUrl(config.siteUrl, pPath),
@@ -1222,7 +1331,6 @@ export function buildSite(options = {}) {
       todayDateStr
     });
 
-    // Multi-Axis Filter Pills: Colorway + Weight/Size + Ships From Region (Lot 2)
     const pdpColors = p.inStock
       ? (p.colors || []).filter((c) => p.offers.some((o) => o.inStock && (o.colorOffers || []).some((co) => co.colorKey === c.key && co.inStock)))
       : (p.colors || []);
@@ -1251,9 +1359,9 @@ export function buildSite(options = {}) {
         </div>
       </div>` : '';
 
-    const regionPillsHtml = p.offers.length >= 2 ? `
+    const regionPillsHtml = `
       <div class="pdp-filter-group">
-        <div class="color-selector-label">Ships From (Region) <span id="pdp-filter-status" style="font-weight:600;color:var(--emerald);text-transform:none"></span></div>
+        <div class="color-selector-label">Ships From (Region) <span id="pdp-filter-status"></span></div>
         <div class="color-pills">
           <button type="button" class="color-pill active" data-region-select="all">All Regions</button>
           <button type="button" class="color-pill" data-region-select="usca">US &amp; CA</button>
@@ -1262,14 +1370,14 @@ export function buildSite(options = {}) {
           <button type="button" class="color-pill" data-region-select="au">Australia</button>
           <button type="button" class="color-pill" data-region-select="th">Thailand</button>
         </div>
-      </div>` : `<div id="pdp-filter-status" style="font-size:0.8rem;font-weight:600;color:var(--emerald);margin-top:0.4rem"></div>`;
+      </div>`;
 
     const marketRangeHtml = (p.inStockStoreCount >= 2 && p.maxPriceUsd > p.minPriceUsd) ? `
       <div class="market-range-box">
         <div class="market-range-labels">
-          <span style="color:var(--emerald)">Low: <span class="range-num" data-price-amount="${p.minPriceUsd}" data-price-currency="USD">${escapeHtml(formatMoney(p.minPriceUsd, 'USD'))}</span></span>
+          <span style="color:var(--emerald)">Low: <span class="range-num" data-price-amount="${p.minPriceUsd}" data-price-currency="USD">${escapeHtml(formatSsrPrice(p.minPriceUsd, 'USD', defaultCur, ratesData))}</span></span>
           <span style="color:var(--ink2)">Market Price Spread (${p.inStockStoreCount} stores)</span>
-          <span style="color:var(--muted)">High: <span class="range-num" data-price-amount="${p.maxPriceUsd}" data-price-currency="USD">${escapeHtml(formatMoney(p.maxPriceUsd, 'USD'))}</span></span>
+          <span style="color:var(--muted)">High: <span class="range-num" data-price-amount="${p.maxPriceUsd}" data-price-currency="USD">${escapeHtml(formatSsrPrice(p.maxPriceUsd, 'USD', defaultCur, ratesData))}</span></span>
         </div>
         <div class="market-range-bar" aria-hidden="true"></div>
       </div>` : '';
@@ -1317,22 +1425,23 @@ export function buildSite(options = {}) {
         sizeBadges = '<span class="offer-price-native">In stock</span>';
       } else {
         const otherNoteHtml = otherSizes.length > 0
-          ? `<div class="other-sizes-note">+ ${escapeHtml(otherSizes.join(', '))}${hasRowSpread ? ` (up to <span data-price-amount="${maxNat}" data-price-currency="${escapeHtml(o.currency)}">${escapeHtml(formatMoney(maxNat, o.currency))}</span>)` : ''}</div>`
+          ? `<div class="other-sizes-note">+ ${escapeHtml(otherSizes.join(', '))}${hasRowSpread ? ` (up to <span data-price-amount="${maxNat}" data-price-currency="${escapeHtml(o.currency)}">${escapeHtml(formatSsrPrice(maxNat, o.currency, defaultCur, ratesData))}</span>)` : ''}</div>`
           : '';
         sizeBadges = `<div class="size-tags">${guaranteedSizes.map((sz) => `<span class="size-tag">${escapeHtml(sz)}</span>`).join('')}</div>${otherNoteHtml}`;
       }
 
       const oldPriceSpan = o.compareNative && o.inStock
-        ? `<span class="offer-compare-old" data-price-amount="${o.compareNative}" data-price-currency="${escapeHtml(o.currency)}">${escapeHtml(formatMoney(o.compareNative, o.currency))}</span>`
+        ? `<span class="offer-compare-old" data-price-amount="${o.compareNative}" data-price-currency="${escapeHtml(o.currency)}">${escapeHtml(formatSsrPrice(o.compareNative, o.currency, defaultCur, ratesData))}</span>`
         : '';
 
       const brandTag = o.storeType === 'brand'
         ? '<span class="brand-origin-tag">Official Brand</span>'
         : '';
 
-      const thNote = o.country === 'TH'
+      const oRegion = countryToRegion(o.country);
+      const shipNote = o.country === 'TH'
         ? '<div class="th-duty-note">Ships from Thailand · check international shipping &amp; import duties</div>'
-        : '';
+        : `<div class="zone-ship-note">Ships from ${escapeHtml(REGION_LABELS[oRegion] || o.country)}</div>`;
 
       const colorJsonAttr = escapeHtml(JSON.stringify(affColorOffers));
       const sizeJsonAttr = escapeHtml(JSON.stringify(affSizeOffers));
@@ -1341,8 +1450,10 @@ export function buildSite(options = {}) {
       return `
         <tr class="${isBestRow ? 'is-best' : ''}${!o.inStock ? ' is-oos' : ''}"
           data-offer-row
+          data-store-id="${escapeHtml(o.storeId)}"
           data-store-name="${escapeHtml(o.storeName)}"
           data-store-country="${escapeHtml(o.country)}"
+          data-store-region="${escapeHtml(oRegion)}"
           data-store-currency="${escapeHtml(o.currency)}"
           data-default-native="${o.minPriceNative}"
           data-default-max-native="${maxNat}"
@@ -1362,19 +1473,19 @@ export function buildSite(options = {}) {
               ${brandTag}
               <span class="best-tag" data-best-badge style="${isBestRow ? '' : 'display:none'}">Lowest Price</span>
             </div>
-            ${thNote}
+            ${shipNote}
           </td>
           <td data-row-sizes>${sizeBadges}</td>
           <td>
             <div>
-              <small class="price-from" data-row-from style="${hasRowSpread ? '' : 'display:none'}">from </small><span class="offer-price-main" data-row-price data-price-amount="${o.minPriceNative}" data-price-currency="${escapeHtml(o.currency)}">${escapeHtml(formatMoney(o.minPriceNative, o.currency))}</span>
+              <small class="price-from" data-row-from style="${hasRowSpread ? '' : 'display:none'}">from </small><span class="offer-price-main" data-row-price data-price-amount="${o.minPriceNative}" data-price-currency="${escapeHtml(o.currency)}">${escapeHtml(formatSsrPrice(o.minPriceNative, o.currency, defaultCur, ratesData))}</span>
               ${oldPriceSpan}
             </div>
             <div class="offer-price-native" data-native-note data-store-currency="${escapeHtml(o.currency)}" data-native-amount="${o.minPriceNative}">
               Checkout in ${escapeHtml(o.currency)}: ${escapeHtml(formatMoney(o.minPriceNative, o.currency))}
             </div>
           </td>
-          <td style="text-align:right">
+          <td class="ta-r">
             <a href="${escapeHtml(affOfferUrl)}"
                class="btn-deal${!o.inStock ? ' oos' : ''}"
                data-row-deal
@@ -1397,7 +1508,7 @@ export function buildSite(options = {}) {
         ${renderBreadcrumbsHtml(crumbs)}
         <div class="product-top">
           <div class="product-gallery">
-            ${buildShopifyImgTag(p.image, p.title, {
+            ${buildShopifyImgTag(p.image, cleanProdTitle, {
               priority: true,
               id: 'product-main-image',
               extraData: p.image ? `data-default-src="${escapeHtml(p.image)}"` : ''
@@ -1405,24 +1516,24 @@ export function buildSite(options = {}) {
           </div>
           <div class="product-summary">
             <div class="card-brand">${p.brandSlug && p.brandSlug !== 'other' ? `<a href="/brands/${escapeHtml(p.brandSlug)}/">${escapeHtml(p.brand)}</a>` : `<span>${escapeHtml(p.brand)}</span>`} · <a href="/${escapeHtml(parentCat.id)}/">${escapeHtml(parentCat.name)}</a></div>
-            <h1>${escapeHtml(p.title)}</h1>
+            <h1>${escapeHtml(cleanProdTitle)}</h1>
             <div class="spec-chips">
               <span class="spec-chip">${p.closure === 'lace-up' ? 'Lace-Up' : 'Velcro Strap'}</span>
               ${p.material ? `<span class="spec-chip">${p.material === 'leather' ? 'Real Leather' : p.material === 'microfiber' ? 'Microfiber' : 'Synthetic PU'}</span>` : ''}
               ${p.audience !== 'unisex' ? `<span class="spec-chip">${p.audience === 'women' ? "Women's Fit" : 'Kids / Youth'}</span>` : ''}
-              ${p.maxSameColorSavingPct >= 5 && p.sameColorSavingDetail ? `<span class="spec-chip" style="background:var(--emerald-wash);color:var(--emerald);border-color:var(--emerald-border)">Up to ${p.maxSameColorSavingPct}% cheaper (${escapeHtml(p.sameColorSavingDetail.colorLabel)})</span>` : ''}
+              ${p.maxSameColorSavingPct >= 5 && p.sameColorSavingDetail ? `<span class="spec-chip chip-save">Up to ${p.maxSameColorSavingPct}% cheaper (${escapeHtml(p.sameColorSavingDetail.colorLabel)})</span>` : ''}
               ${renderCompareButton(p, 'pdp-compare-btn', affiliatesMap)}
             </div>
 
             ${primaryOffer ? `
             <div class="best-price-box" id="best-price-box">
               <div>
-                <div id="best-price-label" style="font-size:0.76rem;font-weight:700;color:var(--emerald);text-transform:uppercase">
+                <div id="best-price-label" class="best-lbl">
                   ${p.inStockStoreCount >= 2 ? `Lowest across ${p.inStockStoreCount} in-stock stores` : p.inStockStoreCount === 1 ? `In stock at ${escapeHtml(primaryOffer.storeName)}` : 'Sold out right now'}
                 </div>
-                <div class="best-price-amount" id="best-price-value" data-price-amount="${primaryOffer.minPriceNative}" data-price-currency="${escapeHtml(primaryOffer.currency)}">${escapeHtml(formatMoney(primaryOffer.minPriceNative, primaryOffer.currency))}</div>
-                <div id="best-price-sub" style="font-size:0.78rem;color:var(--ink2);font-weight:600;margin-top:0.15rem;${initialBestSub ? '' : 'display:none'}" data-default-sub="${escapeHtml(initialBestSub)}">${escapeHtml(initialBestSub)}</div>
-                ${hist.hasEnoughFor30dLow && hist.low30dUsd != null ? `<div style="font-size:0.78rem;color:var(--emerald);font-weight:600">30-day low: <span data-price-amount="${hist.low30dUsd}" data-price-currency="USD">${escapeHtml(formatMoney(hist.low30dUsd, 'USD'))}</span></div>` : ''}
+                <div class="best-price-amount" id="best-price-value" data-price-amount="${primaryOffer.minPriceNative}" data-price-currency="${escapeHtml(primaryOffer.currency)}">${escapeHtml(formatSsrPrice(primaryOffer.minPriceNative, primaryOffer.currency, defaultCur, ratesData))}</div>
+                <div id="best-price-sub" class="price-sub-warn" style="${initialBestSub ? '' : 'display:none'}" data-default-sub="${escapeHtml(initialBestSub)}">${escapeHtml(initialBestSub)}</div>
+                ${hist.hasEnoughFor30dLow && hist.low30dUsd != null ? `<div class="best-lbl">30-day low: <span data-price-amount="${hist.low30dUsd}" data-price-currency="USD">${escapeHtml(formatSsrPrice(hist.low30dUsd, 'USD', defaultCur, ratesData))}</span></div>` : ''}
               </div>
               <a href="${escapeHtml(primaryOfferUrl)}" id="best-price-cta" class="btn-deal${!primaryOffer.inStock ? ' oos' : ''}" rel="sponsored nofollow noopener" target="_blank">
                 ${primaryOffer.inStock ? `Best deal at ${escapeHtml(primaryOffer.storeName)} →` : 'Check store →'}
@@ -1439,7 +1550,7 @@ export function buildSite(options = {}) {
         <section class="offers-card pdp-offers-card">
           <div class="offers-card-header">
             <h2>Store Prices (${p.inStockStoreCount} in stock of ${p.offers.length} ${p.offers.length === 1 ? 'shop' : 'shops'})</h2>
-            <span class="ranking-guarantee">Lowest price ranks #1 · Commissions never change order</span>
+            <span class="ranking-guarantee">Lowest price ranks #1 · Direct ?variant=ID links</span>
           </div>
           <div class="table-wrap">
             <table class="offers-table">
@@ -1448,7 +1559,7 @@ export function buildSite(options = {}) {
                   <th>Shop &amp; Country</th>
                   <th>Sizes in Stock</th>
                   <th>Price</th>
-                  <th style="text-align:right">Shop Link</th>
+                  <th class="ta-r">Shop Link</th>
                 </tr>
               </thead>
               <tbody id="offers-tbody">
@@ -1468,7 +1579,7 @@ export function buildSite(options = {}) {
         ${p.descriptionSnippet ? `<details class="store-desc-toggle"><summary>Store product details</summary><p>${escapeHtml(stripEmDash(p.descriptionSnippet))}${p.descriptionSnippet.length >= 355 ? '…' : ''}</p></details>` : ''}
 
         <section class="history-card">
-          <h2 style="margin:0 0 0.4rem;font-size:1.12rem">Price History</h2>
+          <h2>Price History</h2>
           ${hist.hasEnoughFor30dLow
             ? `<p style="margin:0;font-size:0.87rem;color:var(--ink2)">30-day range (${hist.validDaysCount} daily checks): <strong><span data-price-amount="${hist.low30dUsd}" data-price-currency="USD">${escapeHtml(formatMoney(hist.low30dUsd, 'USD'))}</span></strong> to <strong><span data-price-amount="${hist.high30dUsd}" data-price-currency="USD">${escapeHtml(formatMoney(hist.high30dUsd, 'USD'))}</span></strong>.</p>${renderPriceHistorySvg(hist.points)}`
             : `<p style="margin:0;font-size:0.87rem;color:var(--muted)">30-day low unlocks once ${config.minDaysFor30dLow ?? 7} days of daily checks are logged (${hist.validDaysCount} of ${config.minDaysFor30dLow ?? 7} days since ${escapeHtml(config.historyFloorDate)}).</p>${renderPriceHistorySvg(hist.points)}`}
@@ -1481,7 +1592,7 @@ export function buildSite(options = {}) {
             <a href="/${escapeHtml(parentCat.id)}/" class="section-link">See all ${escapeHtml(parentCat.name)} →</a>
           </div>
           <div class="product-grid">
-            ${related.map((r) => renderProductCard(r, { affiliatesMap })).join('')}
+            ${related.map((r) => renderProductCard(r, cardOpts())).join('')}
           </div>
         </section>` : ''}
         ${(() => {
@@ -1495,8 +1606,8 @@ export function buildSite(options = {}) {
           const origins = Array.from(new Set(inSt.map((o) => o.country))).join(', ');
           const szTxt = p.inStockSizes.length > 0 ? p.inStockSizes.join(', ') : 'standard weights';
           const summaryTxt = spread >= 0.5 && highO.storeId !== lowO.storeId
-            ? `Live price comparison for ${p.title}: lowest in-stock offer is ${formatMoney(lowO.minPriceUsd, 'USD')} at ${lowO.storeName}, compared to ${formatMoney(highO.minPriceUsd, 'USD')} at ${highO.storeName} (${formatMoney(spread, 'USD')} price spread across ${mCount} independent merchants shipping from ${origins}). Available weights in stock today: ${szTxt}.`
-            : `Live price comparison for ${p.title}: ${formatMoney(lowO.minPriceUsd, 'USD')} across ${mCount} independent merchants (${inSt.map((o) => o.storeName).slice(0, 4).join(', ')}), shipping from ${origins}. Available weights in stock today: ${szTxt}.`;
+            ? `Live price comparison for ${cleanProdTitle}: lowest in-stock offer is ${formatMoney(lowO.minPriceUsd, 'USD')} at ${lowO.storeName}, compared to ${formatMoney(highO.minPriceUsd, 'USD')} at ${highO.storeName} (${formatMoney(spread, 'USD')} price spread across ${mCount} independent merchants shipping from ${origins}). Available weights in stock today: ${szTxt}.`
+            : `Live price comparison for ${cleanProdTitle}: ${formatMoney(lowO.minPriceUsd, 'USD')} across ${mCount} independent merchants (${inSt.map((o) => o.storeName).slice(0, 4).join(', ')}), shipping from ${origins}. Available weights in stock today: ${szTxt}.`;
           return `<div class="seo-footer-block"><p class="seo-footer-note">${escapeHtml(summaryTxt)}</p></div>`;
         })()}
       </div>`;
@@ -1527,30 +1638,20 @@ export function buildSite(options = {}) {
   // =========================================================================
   // 6. Deals Page `/deals/`
   // =========================================================================
-  const dealsProducts = products
-    .filter((p) => p.inStock && (p.maxSameColorSavingPct >= 8 || p.maxRetailSalePct >= 10))
-    .sort((a, b) =>
-      Number(b.isCompared) - Number(a.isCompared) ||
-      Number(!b.oneSizeDeal && b.audience !== 'kids') - Number(!a.oneSizeDeal && a.audience !== 'kids') ||
-      Math.max(b.maxSameColorSavingPct, b.maxRetailSalePct) - Math.max(a.maxSameColorSavingPct, a.maxRetailSalePct) ||
-      (b.inStockMerchantGroupCount || 0) - (a.inStockMerchantGroupCount || 0)
-    );
-
   const dealsCrumbs = [
     { name: 'Home', path: '/' },
     { name: 'Deals', path: '/deals/' }
   ];
-  const dealsMinUsd = dealsProducts.length > 0 ? Math.min(...dealsProducts.map((p) => p.minPriceUsd)) : null;
   const dealsBody = `
     <div class="container">
       ${renderBreadcrumbsHtml(dealsCrumbs)}
       <div class="page-header">
         <h1>Live Glove Deals</h1>
-        ${renderStatPills(dealsProducts.length, dealsProducts.filter((p) => p.isCompared).length, dealsMinUsd)}
+        ${renderStatPills(dealsProducts.length, dealsComparedCount, dealsMinUsd, defaultCur, ratesData)}
       </div>
       ${renderFilterBar(dealsProducts)}
       ${dealsProducts.length > 0
-        ? `<div class="product-grid" data-product-grid>${dealsProducts.map((p, idx) => renderProductCard(p, { priority: idx < 2, affiliatesMap })).join('')}</div>`
+        ? `<div class="product-grid" data-product-grid>${dealsProducts.map((p, idx) => renderProductCard(p, cardOpts({ priority: idx < 2 }))).join('')}</div>`
         : `<div class="prose-card"><p>Live deals show up automatically after each catalog check.</p></div>`}
       <div class="seo-footer-block">
         <p class="seo-footer-note">Gloves on sale right now, or where one shop beats everyone else on the exact same color.</p>
@@ -1692,6 +1793,7 @@ export function buildSite(options = {}) {
 
     const lastCheckStr = st?.lastSuccessAt ? st.lastSuccessAt.slice(0, 16).replace('T', ' ') + ' UTC' : '-';
     const storeUrl = `https://${s.domain}`;
+    const sReg = countryToRegion(s.country);
 
     return `
       <tr>
@@ -1700,13 +1802,14 @@ export function buildSite(options = {}) {
           <div style="font-size:0.76rem;color:var(--muted)">${escapeHtml(s.domain)}</div>
         </td>
         <td><span class="country-tag">[${escapeHtml(s.country)} · ${escapeHtml(s.currency)}]</span></td>
+        <td>${escapeHtml(REGION_LABELS[sReg] || s.country)}</td>
         <td>${s.type === 'brand' ? '<span class="brand-origin-tag">Official Brand</span>' : 'Fight Shop'}</td>
         <td>${st ? st.inStockGloveCount : '-'}</td>
         <td>${st ? st.comparedCount : '-'}</td>
         <td>${statusBadge}</td>
         <td style="font-size:0.78rem;color:var(--muted)">${escapeHtml(lastCheckStr)}</td>
       </tr>`;
-    }).join('');
+  }).join('');
 
   const storesBody = `
     <div class="container">
@@ -1725,6 +1828,7 @@ export function buildSite(options = {}) {
               <tr>
                 <th>Shop</th>
                 <th>Country &amp; Currency</th>
+                <th>Region</th>
                 <th>Type</th>
                 <th>Gloves in Stock</th>
                 <th>In 2+ Shops</th>
@@ -1743,7 +1847,7 @@ export function buildSite(options = {}) {
     ratesData,
     urlPath: '/stores/',
     title: `Tracked Boxing & Muay Thai Shops (${totalStoresCount} Live) | ${config.siteName}`,
-    description: `Live feed status, native currencies, and multi-shop overlap counts for all ${totalStoresCount} fight shops tracked by ${config.siteName}.`,
+    description: `Live feed status, native currencies, shipping regions, and multi-shop overlap counts for all ${totalStoresCount} fight shops tracked by ${config.siteName}.`,
     isIndexable: true,
     todayDateStr,
     jsonLdBlocks: [renderBreadcrumbJsonLd(config.siteUrl, storesCrumbs)],
@@ -1825,7 +1929,7 @@ export function buildSite(options = {}) {
           ${hasCfAnalytics
             ? '<li><strong>Cookie-Free Aggregate Traffic Counts:</strong> We use Cloudflare Web Analytics to count aggregate page views and load speed. It sets zero cookies, performs zero cross-site tracking or fingerprinting, and collects no personal profiles.</li>'
             : '<li><strong>No Analytics Scripts:</strong> We do not load Google Analytics, Meta pixels, heatmaps, or ad networks.</li>'}
-          <li><strong>Saved Only on Your Device:</strong> Your currency pick (<code>strikingscout_currency</code> in <code>localStorage</code>) and your comparison or weight selections (<code>strikingscout_tape</code> and <code>strikingscout_pref_size</code> in <code>sessionStorage</code>) stay in your own browser and are never sent to a server.</li>
+          <li><strong>Saved Only on Your Device:</strong> Your currency and shipping-region choices (<code>strikingscout_currency</code> and <code>strikingscout_region</code> in <code>localStorage</code>) and your comparison or weight selections (<code>strikingscout_tape</code> and <code>strikingscout_pref_size</code> in <code>sessionStorage</code>) stay in your own browser and are never sent to a server.</li>
           <li><strong>Hosting &amp; Product Photos:</strong> Pages are hosted on GitHub Pages, and glove photos load from each shop's Shopify CDN using standard web requests.</li>
         </ul>
 
@@ -1859,9 +1963,9 @@ export function buildSite(options = {}) {
       <div class="prose-card" style="margin:2.5rem auto;text-align:center">
         <h1 style="margin-top:0">Page Not Found (404)</h1>
         <p>That glove model or collection URL may have moved or sold out across all stores. Search our live catalog or jump into a category below:</p>
-        <div class="hero-search" data-global-search style="margin:1.25rem auto">
+        <div class="search-box" data-global-search style="width:min(420px,100%);margin:1.25rem auto">
+          ${SVGS.search}
           <input type="search" placeholder="Search Fairtex, Twins, Cleto Reyes, Rival..." aria-label="Search gloves">
-          <kbd class="search-kbd" aria-hidden="true">/</kbd>
           <div class="search-dropdown" data-search-dropdown></div>
         </div>
         <div class="pill-row" style="justify-content:center;margin-top:1.2rem">
@@ -1888,12 +1992,13 @@ export function buildSite(options = {}) {
   // =========================================================================
   const searchItems = [
     ...products.slice(0, 2500).map((p) => ({
-      t: p.title,
+      t: stripEmDash(p.title),
       u: `/p/${p.slug}/`,
+      g: p.category,
       p: p.minPriceUsd,
       c: p.inStockStoreCount,
       i: p.image || '',
-      s: `${p.title} ${p.brand} ${(p.inStockSizes || []).join(' ')} ${(p.filterColors || []).join(' ')}`.toLowerCase()
+      s: `${stripEmDash(p.title)} ${p.brand} ${(p.inStockSizes || []).join(' ')} ${(p.filterColors || []).join(' ')}`.toLowerCase()
     })),
     ...brandPages.map((b) => ({
       t: `${b.name} Gloves (${b.totalCount})`,
@@ -1956,6 +2061,7 @@ export function buildSite(options = {}) {
     '',
     '## Live Catalog Summary',
     `- Website: ${config.siteUrl}/`,
+    `- Last update: ${todayDateStr}`,
     `- Active stores contributing to multi-store comparisons: ${totalStoresCount}`,
     `- Glove models tracked: ${products.length}`,
     `- Truly compared models (in stock at 2+ stores): ${comparedProducts.length}`,

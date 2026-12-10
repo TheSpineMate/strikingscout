@@ -559,12 +559,31 @@ async function runTests() {
   assert.ok(!bgv9Html.includes('data-size-select="12 oz"'), 'OOS-only size (12 oz on BGV9) must NEVER appear as a PDP Weight pill');
 
   // Verify homeShowcase excludes `oneSizeDeal` (`fairtex-bgv1`) and `kids` (`fairtex-bgv7-kids`), and `/deals/` ranks adult multi-size ahead of them!
-  const showcaseSection = homeHtml.split('Biggest Price Drops Right Now')[1]?.split('</section>')[0] || '';
+  const showcaseSection = homeHtml.split('data-home-grid')[1]?.split('</section>')[0] || '';
   assert.ok(!showcaseSection.includes('/p/fairtex-bgv1/'), 'oneSizeDeal product must be excluded from homeShowcase');
   assert.ok(!showcaseSection.includes('/p/fairtex-bgv7-kids/'), 'Kids product must be excluded from homeShowcase');
   assert.ok(showcaseSection.includes('/p/fairtex-bgv9/'), 'Adult multi-size compared deals must appear in homeShowcase');
 
+  // Verify Minimalist Portal (`Preply x Superprof`) structure, crimson palette, fonts, global region sync & llms.txt
+  assert.ok(homeHtml.includes('family=Archivo:wght@700;800') && homeHtml.includes('family=Figtree:wght@400;500;600;700'), 'Archivo + Figtree fonts must be loaded via preload');
+  assert.ok(!homeHtml.includes('Plus+Jakarta+Sans') && !homeHtml.includes('Barlow+Condensed'), 'Legacy fonts must not be loaded');
+  assert.ok(homeHtml.includes('class="sp-pill-search"') && homeHtml.includes('data-hero-search-form'), 'Homepage hero must render Superprof signature pill search form');
+  assert.ok(homeHtml.includes('class="zones-grid"') && (homeHtml.match(/class="zone-tile"/g) || []).length === 6, 'Homepage must render 3x2 Preply grid of 6 zone tiles');
+  assert.ok(homeHtml.includes('class="minimal-steps"'), 'Homepage must render 3-column SVG minimal steps band');
+  assert.ok(homeHtml.includes('data-global-region'), 'Header & hero pill must include global shipping region selector');
+  assert.ok(homeHtml.includes('data-region-offers='), 'Product cards must embed precomputed data-region-offers');
+  assert.ok(bgv1Html.includes('class="price-sub-warn"'), 'PDP #best-price-sub must render amber .price-sub-warn pill');
+  assert.ok(bgv1Html.includes('Ships from Thailand · check international shipping &amp; import duties'), 'TH offers must preserve Thailand customs note');
+
+  const rawCssCheck = fs.readFileSync(path.join(ROOT_DIR, 'src', 'style.css'), 'utf8');
+  assert.ok(rawCssCheck.includes('--brand:#e11d48') && rawCssCheck.includes('--emerald:#047857') && rawCssCheck.includes('--bg-subtle:#f7f8fc'), 'CSS must preserve StrikingScout crimson + emerald palette on light portal background');
+  assert.ok(!/Consolas|Cascadia|monospace|--font-mono/i.test(rawCssCheck), 'Zero monospace fonts allowed in style.css');
+
+  const llmsContent = fs.readFileSync(path.join(tempDist, 'llms.txt'), 'utf8');
+  assert.ok(llmsContent.includes('- Last update: 2026-12-12'), 'llms.txt must include - Last update: YYYY-MM-DD');
+
   const dealsHtml = fs.readFileSync(path.join(tempDist, 'deals', 'index.html'), 'utf8');
+  assert.ok(dealsHtml.includes('data-f-region'), 'Filter bars must include Ships From Region selector');
   assert.ok(dealsHtml.indexOf('/p/fairtex-bgv9/') < dealsHtml.indexOf('/p/fairtex-bgv1/'), 'Adult multi-size compared deal must rank ahead of oneSizeDeal on /deals/');
   assert.ok(dealsHtml.indexOf('/p/fairtex-bgv9/') < dealsHtml.indexOf('/p/fairtex-bgv7-kids/'), 'Adult multi-size compared deal must rank ahead of kids deal on /deals/');
 
@@ -603,10 +622,12 @@ async function runTests() {
   const privacyActiveHtml = fs.readFileSync(path.join(tempDist, 'privacy', 'index.html'), 'utf8');
   assert.ok(privacyActiveHtml.includes('Cloudflare Web Analytics') && !privacyActiveHtml.includes('No Analytics Scripts'), 'Active /privacy/ must honestly disclose cookie-free Cloudflare Web Analytics');
 
-  // 7d. Zero em-dash (`\u2014`) & zero `.answer-first` across source files & generated HTML + Bundle size `< 16 KB` gzipped!
+  // 7d. Zero em-dash (`\u2014`), zero `.answer-first`, and ZERO emojis across source files & generated HTML + Bundle size `< 15 KB` gzipped!
+  const emojiRegex = /\p{Emoji_Presentation}/u;
   for (const relEditFile of ['site.config.json', 'scripts/lib/collections.mjs', 'scripts/lib/guides.mjs', 'src/app.js', 'scripts/build.mjs', 'scripts/health-summary.mjs']) {
     const content = fs.readFileSync(path.join(ROOT_DIR, relEditFile), 'utf8');
     assert.ok(!content.includes('\u2014'), `Source file ${relEditFile} must contain ZERO literal em-dashes`);
+    assert.ok(!emojiRegex.test(content), `Source file ${relEditFile} must contain ZERO emojis`);
   }
   const collectHtml = (dir, acc = []) => {
     for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -620,6 +641,7 @@ async function runTests() {
     const hContent = fs.readFileSync(htmlFile, 'utf8');
     assert.ok(!hContent.includes('\u2014'), `Generated HTML ${path.relative(tempDist, htmlFile)} must contain ZERO em-dashes`);
     assert.ok(!hContent.includes('answer-first'), `Generated HTML ${path.relative(tempDist, htmlFile)} must NOT contain .answer-first`);
+    assert.ok(!emojiRegex.test(hContent), `Generated HTML ${path.relative(tempDist, htmlFile)} must contain ZERO emojis`);
   }
 
   const cssBuf = fs.readFileSync(path.join(tempDist, 'assets', 'style.css'));
@@ -627,7 +649,7 @@ async function runTests() {
   const rawTotal = cssBuf.length + jsBuf.length;
   const gzipTotal = zlib.gzipSync(cssBuf).length + zlib.gzipSync(jsBuf).length;
   console.log(`       Bundle weight: raw = ${(rawTotal / 1024).toFixed(1)} KB | gzipped = ${(gzipTotal / 1024).toFixed(1)} KB`);
-  assert.ok(gzipTotal < 16 * 1024 && rawTotal < 52 * 1024, `style.css + app.js must remain < 16 KB gzipped & < 52 KB raw, got ${rawTotal} / ${gzipTotal}`);
+  assert.ok(gzipTotal < 15 * 1024 && rawTotal < 52 * 1024, `style.css + app.js must remain < 15 KB gzipped & < 52 KB raw, got ${rawTotal} / ${gzipTotal}`);
 
   const externalDealLinks = [...bgv1Html.matchAll(/<a\s+[^>]*href="https?:\/\/[^"]+"[^>]*>/gi)].map((m) => m[0]);
   assert.ok(externalDealLinks.length >= 3);
