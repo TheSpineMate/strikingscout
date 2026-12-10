@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T17:57:25.512Z",
-  "totalComparedProducts": 403,
+  "generatedAt": "2026-12-10T04:49:34.831Z",
+  "totalComparedProducts": 408,
   "stores": [
     {
       "storeId": "made4fighters",
@@ -12,7 +12,7 @@
       "totalGloves": 872,
       "inStockGloves": 524,
       "participatesInComparisons": 137,
-      "uniqueComparisonsEnabled": 52,
+      "uniqueComparisonsEnabled": 51,
       "bestPriceCount": 39
     },
     {
@@ -22,11 +22,11 @@
       "country": "AU",
       "currency": "AUD",
       "type": "retailer",
-      "totalGloves": 487,
+      "totalGloves": 486,
       "inStockGloves": 415,
-      "participatesInComparisons": 126,
+      "participatesInComparisons": 127,
       "uniqueComparisonsEnabled": 58,
-      "bestPriceCount": 25
+      "bestPriceCount": 26
     },
     {
       "storeId": "combatarena",
@@ -36,9 +36,9 @@
       "currency": "EUR",
       "type": "retailer",
       "totalGloves": 449,
-      "inStockGloves": 368,
+      "inStockGloves": 367,
       "participatesInComparisons": 99,
-      "uniqueComparisonsEnabled": 26,
+      "uniqueComparisonsEnabled": 25,
       "bestPriceCount": 22
     },
     {
@@ -62,7 +62,7 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 226,
-      "inStockGloves": 166,
+      "inStockGloves": 165,
       "participatesInComparisons": 79,
       "uniqueComparisonsEnabled": 38,
       "bestPriceCount": 30
@@ -75,10 +75,10 @@
       "currency": "AUD",
       "type": "retailer",
       "totalGloves": 419,
-      "inStockGloves": 303,
-      "participatesInComparisons": 65,
-      "uniqueComparisonsEnabled": 22,
-      "bestPriceCount": 26
+      "inStockGloves": 307,
+      "participatesInComparisons": 66,
+      "uniqueComparisonsEnabled": 23,
+      "bestPriceCount": 27
     },
     {
       "storeId": "muaythailand",
@@ -88,8 +88,8 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 165,
-      "inStockGloves": 151,
-      "participatesInComparisons": 62,
+      "inStockGloves": 150,
+      "participatesInComparisons": 61,
       "uniqueComparisonsEnabled": 18,
       "bestPriceCount": 13
     },
@@ -100,11 +100,11 @@
       "country": "US",
       "currency": "USD",
       "type": "retailer",
-      "totalGloves": 234,
-      "inStockGloves": 216,
-      "participatesInComparisons": 51,
-      "uniqueComparisonsEnabled": 14,
-      "bestPriceCount": 17
+      "totalGloves": 243,
+      "inStockGloves": 237,
+      "participatesInComparisons": 59,
+      "uniqueComparisonsEnabled": 18,
+      "bestPriceCount": 21
     },
     {
       "storeId": "superexportshop",
@@ -128,9 +128,9 @@
       "type": "brand",
       "totalGloves": 224,
       "inStockGloves": 223,
-      "participatesInComparisons": 42,
+      "participatesInComparisons": 44,
       "uniqueComparisonsEnabled": 19,
-      "bestPriceCount": 31
+      "bestPriceCount": 33
     },
     {
       "storeId": "muaythaifightgear",
@@ -153,10 +153,23 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 159,
-      "inStockGloves": 90,
-      "participatesInComparisons": 41,
+      "inStockGloves": 89,
+      "participatesInComparisons": 40,
       "uniqueComparisonsEnabled": 6,
       "bestPriceCount": 12
+    },
+    {
+      "storeId": "venum-uk",
+      "name": "Venum UK",
+      "domain": "uk.venum.com",
+      "country": "GB",
+      "currency": "GBP",
+      "type": "brand",
+      "totalGloves": 542,
+      "inStockGloves": 236,
+      "participatesInComparisons": 39,
+      "uniqueComparisonsEnabled": 16,
+      "bestPriceCount": 6
     },
     {
       "storeId": "rival-au",
@@ -183,19 +196,6 @@
       "participatesInComparisons": 38,
       "uniqueComparisonsEnabled": 5,
       "bestPriceCount": 2
-    },
-    {
-      "storeId": "venum-uk",
-      "name": "Venum UK",
-      "domain": "uk.venum.com",
-      "country": "GB",
-      "currency": "GBP",
-      "type": "brand",
-      "totalGloves": 542,
-      "inStockGloves": 236,
-      "participatesInComparisons": 36,
-      "uniqueComparisonsEnabled": 14,
-      "bestPriceCount": 5
     },
     {
       "storeId": "rival-us",
@@ -257,7 +257,7 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 71,
-      "inStockGloves": 38,
+      "inStockGloves": 39,
       "participatesInComparisons": 31,
       "uniqueComparisonsEnabled": 5,
       "bestPriceCount": 3
@@ -283,10 +283,10 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 165,
-      "inStockGloves": 151,
-      "participatesInComparisons": 28,
+      "inStockGloves": 150,
+      "participatesInComparisons": 29,
       "uniqueComparisonsEnabled": 8,
-      "bestPriceCount": 7
+      "bestPriceCount": 8
     },
     {
       "storeId": "fightersboutique",
@@ -295,8 +295,8 @@
       "country": "US",
       "currency": "USD",
       "type": "retailer",
-      "totalGloves": 228,
-      "inStockGloves": 174,
+      "totalGloves": 229,
+      "inStockGloves": 178,
       "participatesInComparisons": 28,
       "uniqueComparisonsEnabled": 8,
       "bestPriceCount": 5
@@ -322,7 +322,7 @@
       "currency": "EUR",
       "type": "retailer",
       "totalGloves": 266,
-      "inStockGloves": 193,
+      "inStockGloves": 192,
       "participatesInComparisons": 23,
       "uniqueComparisonsEnabled": 7,
       "bestPriceCount": 4
@@ -335,7 +335,7 @@
       "currency": "GBP",
       "type": "brand",
       "totalGloves": 27,
-      "inStockGloves": 27,
+      "inStockGloves": 26,
       "participatesInComparisons": 18,
       "uniqueComparisonsEnabled": 16,
       "bestPriceCount": 10
