@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T16:49:34.686Z",
+  "generatedAt": "2026-12-11T20:56:51.542Z",
   "totalComparedProducts": 407,
   "stores": [
     {
@@ -10,7 +10,7 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 871,
-      "inStockGloves": 526,
+      "inStockGloves": 525,
       "participatesInComparisons": 135,
       "uniqueComparisonsEnabled": 50,
       "bestPriceCount": 41
@@ -38,7 +38,7 @@
       "totalGloves": 449,
       "inStockGloves": 371,
       "participatesInComparisons": 99,
-      "uniqueComparisonsEnabled": 25,
+      "uniqueComparisonsEnabled": 26,
       "bestPriceCount": 22
     },
     {
@@ -166,7 +166,7 @@
       "currency": "GBP",
       "type": "brand",
       "totalGloves": 542,
-      "inStockGloves": 237,
+      "inStockGloves": 236,
       "participatesInComparisons": 39,
       "uniqueComparisonsEnabled": 16,
       "bestPriceCount": 6
@@ -181,7 +181,7 @@
       "totalGloves": 45,
       "inStockGloves": 45,
       "participatesInComparisons": 38,
-      "uniqueComparisonsEnabled": 8,
+      "uniqueComparisonsEnabled": 9,
       "bestPriceCount": 3
     },
     {
@@ -191,7 +191,7 @@
       "country": "GB",
       "currency": "GBP",
       "type": "retailer",
-      "totalGloves": 81,
+      "totalGloves": 84,
       "inStockGloves": 69,
       "participatesInComparisons": 38,
       "uniqueComparisonsEnabled": 5,
@@ -211,19 +211,6 @@
       "bestPriceCount": 3
     },
     {
-      "storeId": "boxupnation",
-      "name": "Box-Up Nation",
-      "domain": "boxupnation.com",
-      "country": "US",
-      "currency": "USD",
-      "type": "retailer",
-      "totalGloves": 101,
-      "inStockGloves": 47,
-      "participatesInComparisons": 34,
-      "uniqueComparisonsEnabled": 6,
-      "bestPriceCount": 8
-    },
-    {
       "storeId": "rival-ca",
       "name": "Rival Boxing Canada",
       "domain": "rivalboxing.ca",
@@ -235,6 +222,19 @@
       "participatesInComparisons": 33,
       "uniqueComparisonsEnabled": 6,
       "bestPriceCount": 33
+    },
+    {
+      "storeId": "boxupnation",
+      "name": "Box-Up Nation",
+      "domain": "boxupnation.com",
+      "country": "US",
+      "currency": "USD",
+      "type": "retailer",
+      "totalGloves": 101,
+      "inStockGloves": 46,
+      "participatesInComparisons": 33,
+      "uniqueComparisonsEnabled": 6,
+      "bestPriceCount": 8
     },
     {
       "storeId": "fairtex-us",
