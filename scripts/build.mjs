@@ -902,12 +902,15 @@ export function buildSite(options = {}) {
     ? `Compare real daily prices on ${comparedProducts.length} boxing, Muay Thai, sparring, bag, and MMA gloves across ${totalStoresCount} fight shops in USD, EUR, GBP, CAD, and AUD.`
     : `Real price tracker checking ${totalStoresCount} boxing, Muay Thai, and MMA fight shops twice daily across USD, EUR, GBP, CAD, and AUD.`;
 
+  const totalPricesChecked = catalog?.stats?.totalOffers || products.reduce((acc, p) => acc + (Array.isArray(p.offers) ? p.offers.length : 0), 0);
+  const totalBrandsCount = brandPages.length;
+
   const homeBody = `
     <section class="home-hero">
       <div class="container">
-        <span class="hero-kicker">BOXING · MUAY THAI · MMA GLOVE COMPARISON</span>
+        <div class="hero-eyebrow-pill"><span class="live-dot" aria-hidden="true"></span>Prices checked morning &amp; evening · ${totalStoresCount.toLocaleString('en-US')} stores · ${totalBrandsCount.toLocaleString('en-US')} brands</div>
         <h1>Find the best price on your <span>next fight gloves.</span></h1>
-        <p>${totalStoresCount} boxing, Muay Thai, and MMA shops checked morning and evening, matched to your exact oz weight and region.</p>
+        <p>We check ${totalPricesChecked.toLocaleString('en-US')} prices morning and evening across ${totalStoresCount.toLocaleString('en-US')} boxing, Muay Thai, and MMA shops, matched to your exact oz weight and region.</p>
         <form class="sp-pill-search" action="/deals/" method="get" data-hero-search-form>
           <div class="sp-pill-field sp-search-wrap" data-global-search>
             ${SVGS.search}
@@ -927,6 +930,24 @@ export function buildSite(options = {}) {
           </div>
           <button type="submit" class="sp-pill-btn">Search</button>
         </form>
+        <div class="hero-stats-strip" aria-label="Live catalog statistics">
+          <div class="hero-stat-item">
+            <strong class="stat-value">${products.length.toLocaleString('en-US')}</strong>
+            <span>products</span>
+          </div>
+          <div class="hero-stat-item">
+            <strong class="stat-value">${totalPricesChecked.toLocaleString('en-US')}</strong>
+            <span>prices checked</span>
+          </div>
+          <a href="/stores/" class="hero-stat-item hero-stat-link">
+            <strong class="stat-value">${totalStoresCount.toLocaleString('en-US')}</strong>
+            <span>stores</span>
+          </a>
+          <a href="/brands/" class="hero-stat-item hero-stat-link">
+            <strong class="stat-value">${totalBrandsCount.toLocaleString('en-US')}</strong>
+            <span>brands</span>
+          </a>
+        </div>
       </div>
     </section>
 
