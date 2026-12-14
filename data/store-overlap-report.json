@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T04:49:39.145Z",
-  "totalComparedProducts": 408,
+  "generatedAt": "2026-12-14T06:28:55.011Z",
+  "totalComparedProducts": 409,
   "stores": [
     {
       "storeId": "made4fighters",
@@ -75,10 +75,10 @@
       "currency": "AUD",
       "type": "retailer",
       "totalGloves": 415,
-      "inStockGloves": 315,
-      "participatesInComparisons": 68,
-      "uniqueComparisonsEnabled": 24,
-      "bestPriceCount": 27
+      "inStockGloves": 319,
+      "participatesInComparisons": 71,
+      "uniqueComparisonsEnabled": 25,
+      "bestPriceCount": 29
     },
     {
       "storeId": "muaythailand",
@@ -101,9 +101,9 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 243,
-      "inStockGloves": 235,
-      "participatesInComparisons": 59,
-      "uniqueComparisonsEnabled": 18,
+      "inStockGloves": 234,
+      "participatesInComparisons": 60,
+      "uniqueComparisonsEnabled": 19,
       "bestPriceCount": 18
     },
     {
@@ -166,7 +166,7 @@
       "currency": "GBP",
       "type": "brand",
       "totalGloves": 542,
-      "inStockGloves": 235,
+      "inStockGloves": 236,
       "participatesInComparisons": 39,
       "uniqueComparisonsEnabled": 17,
       "bestPriceCount": 6
@@ -247,7 +247,7 @@
       "inStockGloves": 82,
       "participatesInComparisons": 31,
       "uniqueComparisonsEnabled": 9,
-      "bestPriceCount": 10
+      "bestPriceCount": 9
     },
     {
       "storeId": "classicfightshop",
