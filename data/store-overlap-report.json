@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T16:49:33.508Z",
+  "generatedAt": "2026-12-14T20:56:26.808Z",
   "totalComparedProducts": 415,
   "stores": [
     {
@@ -10,7 +10,7 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 871,
-      "inStockGloves": 525,
+      "inStockGloves": 524,
       "participatesInComparisons": 136,
       "uniqueComparisonsEnabled": 51,
       "bestPriceCount": 40
@@ -36,7 +36,7 @@
       "currency": "EUR",
       "type": "retailer",
       "totalGloves": 448,
-      "inStockGloves": 369,
+      "inStockGloves": 368,
       "participatesInComparisons": 99,
       "uniqueComparisonsEnabled": 26,
       "bestPriceCount": 22
@@ -49,7 +49,7 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 503,
-      "inStockGloves": 348,
+      "inStockGloves": 347,
       "participatesInComparisons": 84,
       "uniqueComparisonsEnabled": 30,
       "bestPriceCount": 28
@@ -88,7 +88,7 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 165,
-      "inStockGloves": 150,
+      "inStockGloves": 149,
       "participatesInComparisons": 62,
       "uniqueComparisonsEnabled": 19,
       "bestPriceCount": 14
@@ -143,7 +143,7 @@
       "inStockGloves": 216,
       "participatesInComparisons": 43,
       "uniqueComparisonsEnabled": 20,
-      "bestPriceCount": 39
+      "bestPriceCount": 41
     },
     {
       "storeId": "muaythaifightgear",
@@ -169,7 +169,7 @@
       "inStockGloves": 235,
       "participatesInComparisons": 39,
       "uniqueComparisonsEnabled": 17,
-      "bestPriceCount": 6
+      "bestPriceCount": 4
     },
     {
       "storeId": "fightstorepro",
@@ -530,7 +530,7 @@
       "currency": "EUR",
       "type": "brand",
       "totalGloves": 154,
-      "inStockGloves": 147,
+      "inStockGloves": 146,
       "participatesInComparisons": 1,
       "uniqueComparisonsEnabled": 0,
       "bestPriceCount": 0
