@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T06:28:55.011Z",
-  "totalComparedProducts": 409,
+  "generatedAt": "2026-12-14T16:49:33.508Z",
+  "totalComparedProducts": 415,
   "stores": [
     {
       "storeId": "made4fighters",
@@ -10,10 +10,10 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 871,
-      "inStockGloves": 521,
-      "participatesInComparisons": 135,
+      "inStockGloves": 525,
+      "participatesInComparisons": 136,
       "uniqueComparisonsEnabled": 51,
-      "bestPriceCount": 41
+      "bestPriceCount": 40
     },
     {
       "storeId": "thefightfactory",
@@ -35,7 +35,7 @@
       "country": "IT",
       "currency": "EUR",
       "type": "retailer",
-      "totalGloves": 449,
+      "totalGloves": 448,
       "inStockGloves": 369,
       "participatesInComparisons": 99,
       "uniqueComparisonsEnabled": 26,
@@ -48,11 +48,11 @@
       "country": "GB",
       "currency": "GBP",
       "type": "retailer",
-      "totalGloves": 502,
-      "inStockGloves": 332,
-      "participatesInComparisons": 82,
-      "uniqueComparisonsEnabled": 29,
-      "bestPriceCount": 27
+      "totalGloves": 503,
+      "inStockGloves": 348,
+      "participatesInComparisons": 84,
+      "uniqueComparisonsEnabled": 30,
+      "bestPriceCount": 28
     },
     {
       "storeId": "boxfituk",
@@ -107,6 +107,19 @@
       "bestPriceCount": 18
     },
     {
+      "storeId": "muaythai-boxing",
+      "name": "Muay Thai Boxing UK",
+      "domain": "muaythai-boxing.com",
+      "country": "GB",
+      "currency": "GBP",
+      "type": "retailer",
+      "totalGloves": 158,
+      "inStockGloves": 107,
+      "participatesInComparisons": 49,
+      "uniqueComparisonsEnabled": 10,
+      "bestPriceCount": 14
+    },
+    {
       "storeId": "superexportshop",
       "name": "Super Export Shop",
       "domain": "superexportshop.org",
@@ -114,7 +127,7 @@
       "currency": "THB",
       "type": "retailer",
       "totalGloves": 357,
-      "inStockGloves": 324,
+      "inStockGloves": 327,
       "participatesInComparisons": 46,
       "uniqueComparisonsEnabled": 12,
       "bestPriceCount": 46
@@ -140,23 +153,10 @@
       "currency": "AUD",
       "type": "retailer",
       "totalGloves": 77,
-      "inStockGloves": 76,
-      "participatesInComparisons": 41,
-      "uniqueComparisonsEnabled": 17,
-      "bestPriceCount": 22
-    },
-    {
-      "storeId": "muaythai-boxing",
-      "name": "Muay Thai Boxing UK",
-      "domain": "muaythai-boxing.com",
-      "country": "GB",
-      "currency": "GBP",
-      "type": "retailer",
-      "totalGloves": 158,
-      "inStockGloves": 88,
-      "participatesInComparisons": 41,
-      "uniqueComparisonsEnabled": 6,
-      "bestPriceCount": 12
+      "inStockGloves": 75,
+      "participatesInComparisons": 42,
+      "uniqueComparisonsEnabled": 18,
+      "bestPriceCount": 23
     },
     {
       "storeId": "venum-uk",
@@ -166,10 +166,23 @@
       "currency": "GBP",
       "type": "brand",
       "totalGloves": 542,
-      "inStockGloves": 236,
+      "inStockGloves": 235,
       "participatesInComparisons": 39,
       "uniqueComparisonsEnabled": 17,
       "bestPriceCount": 6
+    },
+    {
+      "storeId": "fightstorepro",
+      "name": "FightstorePro",
+      "domain": "fightstorepro.com",
+      "country": "GB",
+      "currency": "GBP",
+      "type": "retailer",
+      "totalGloves": 84,
+      "inStockGloves": 69,
+      "participatesInComparisons": 39,
+      "uniqueComparisonsEnabled": 5,
+      "bestPriceCount": 3
     },
     {
       "storeId": "rival-au",
@@ -185,19 +198,6 @@
       "bestPriceCount": 3
     },
     {
-      "storeId": "fightstorepro",
-      "name": "FightstorePro",
-      "domain": "fightstorepro.com",
-      "country": "GB",
-      "currency": "GBP",
-      "type": "retailer",
-      "totalGloves": 84,
-      "inStockGloves": 69,
-      "participatesInComparisons": 38,
-      "uniqueComparisonsEnabled": 5,
-      "bestPriceCount": 2
-    },
-    {
       "storeId": "rival-us",
       "name": "Rival Boxing USA",
       "domain": "rivalboxing.us",
@@ -209,6 +209,19 @@
       "participatesInComparisons": 36,
       "uniqueComparisonsEnabled": 8,
       "bestPriceCount": 3
+    },
+    {
+      "storeId": "fairtex-us",
+      "name": "Fairtex",
+      "domain": "fairtex.com",
+      "country": "US",
+      "currency": "USD",
+      "type": "brand",
+      "totalGloves": 82,
+      "inStockGloves": 82,
+      "participatesInComparisons": 34,
+      "uniqueComparisonsEnabled": 11,
+      "bestPriceCount": 12
     },
     {
       "storeId": "rival-ca",
@@ -235,19 +248,6 @@
       "participatesInComparisons": 32,
       "uniqueComparisonsEnabled": 6,
       "bestPriceCount": 8
-    },
-    {
-      "storeId": "fairtex-us",
-      "name": "Fairtex",
-      "domain": "fairtex.com",
-      "country": "US",
-      "currency": "USD",
-      "type": "brand",
-      "totalGloves": 82,
-      "inStockGloves": 82,
-      "participatesInComparisons": 31,
-      "uniqueComparisonsEnabled": 9,
-      "bestPriceCount": 9
     },
     {
       "storeId": "classicfightshop",
@@ -416,7 +416,7 @@
       "inStockGloves": 75,
       "participatesInComparisons": 9,
       "uniqueComparisonsEnabled": 1,
-      "bestPriceCount": 5
+      "bestPriceCount": 4
     },
     {
       "storeId": "engageind",
