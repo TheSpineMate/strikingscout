@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T20:56:26.808Z",
-  "totalComparedProducts": 415,
+  "generatedAt": "2026-12-15T04:49:34.111Z",
+  "totalComparedProducts": 412,
   "stores": [
     {
       "storeId": "made4fighters",
@@ -63,8 +63,8 @@
       "type": "retailer",
       "totalGloves": 226,
       "inStockGloves": 164,
-      "participatesInComparisons": 78,
-      "uniqueComparisonsEnabled": 39,
+      "participatesInComparisons": 77,
+      "uniqueComparisonsEnabled": 38,
       "bestPriceCount": 30
     },
     {
@@ -75,10 +75,10 @@
       "currency": "AUD",
       "type": "retailer",
       "totalGloves": 415,
-      "inStockGloves": 319,
-      "participatesInComparisons": 71,
-      "uniqueComparisonsEnabled": 25,
-      "bestPriceCount": 29
+      "inStockGloves": 318,
+      "participatesInComparisons": 69,
+      "uniqueComparisonsEnabled": 23,
+      "bestPriceCount": 27
     },
     {
       "storeId": "muaythailand",
@@ -102,8 +102,8 @@
       "type": "retailer",
       "totalGloves": 243,
       "inStockGloves": 234,
-      "participatesInComparisons": 60,
-      "uniqueComparisonsEnabled": 19,
+      "participatesInComparisons": 59,
+      "uniqueComparisonsEnabled": 18,
       "bestPriceCount": 18
     },
     {
@@ -139,7 +139,7 @@
       "country": "US",
       "currency": "USD",
       "type": "brand",
-      "totalGloves": 218,
+      "totalGloves": 216,
       "inStockGloves": 216,
       "participatesInComparisons": 43,
       "uniqueComparisonsEnabled": 20,
@@ -166,8 +166,8 @@
       "currency": "GBP",
       "type": "brand",
       "totalGloves": 542,
-      "inStockGloves": 235,
-      "participatesInComparisons": 39,
+      "inStockGloves": 239,
+      "participatesInComparisons": 40,
       "uniqueComparisonsEnabled": 17,
       "bestPriceCount": 4
     },
@@ -296,10 +296,10 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 231,
-      "inStockGloves": 180,
-      "participatesInComparisons": 28,
-      "uniqueComparisonsEnabled": 8,
-      "bestPriceCount": 5
+      "inStockGloves": 179,
+      "participatesInComparisons": 27,
+      "uniqueComparisonsEnabled": 7,
+      "bestPriceCount": 4
     },
     {
       "storeId": "rival-eu",
@@ -362,8 +362,8 @@
       "type": "retailer",
       "totalGloves": 93,
       "inStockGloves": 72,
-      "participatesInComparisons": 14,
-      "uniqueComparisonsEnabled": 7,
+      "participatesInComparisons": 13,
+      "uniqueComparisonsEnabled": 6,
       "bestPriceCount": 0
     },
     {
