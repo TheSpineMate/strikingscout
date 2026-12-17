@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:49:33.372Z",
+  "generatedAt": "2026-12-17T20:35:51.848Z",
   "totalComparedProducts": 404,
   "stores": [
     {
@@ -36,7 +36,7 @@
       "currency": "EUR",
       "type": "retailer",
       "totalGloves": 435,
-      "inStockGloves": 370,
+      "inStockGloves": 369,
       "participatesInComparisons": 97,
       "uniqueComparisonsEnabled": 24,
       "bestPriceCount": 21
@@ -62,7 +62,7 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 504,
-      "inStockGloves": 290,
+      "inStockGloves": 289,
       "participatesInComparisons": 76,
       "uniqueComparisonsEnabled": 30,
       "bestPriceCount": 26
@@ -208,7 +208,20 @@
       "inStockGloves": 43,
       "participatesInComparisons": 36,
       "uniqueComparisonsEnabled": 8,
-      "bestPriceCount": 3
+      "bestPriceCount": 2
+    },
+    {
+      "storeId": "rival-ca",
+      "name": "Rival Boxing Canada",
+      "domain": "rivalboxing.ca",
+      "country": "CA",
+      "currency": "CAD",
+      "type": "brand",
+      "totalGloves": 38,
+      "inStockGloves": 38,
+      "participatesInComparisons": 34,
+      "uniqueComparisonsEnabled": 6,
+      "bestPriceCount": 34
     },
     {
       "storeId": "fairtex-us",
@@ -222,19 +235,6 @@
       "participatesInComparisons": 34,
       "uniqueComparisonsEnabled": 13,
       "bestPriceCount": 12
-    },
-    {
-      "storeId": "rival-ca",
-      "name": "Rival Boxing Canada",
-      "domain": "rivalboxing.ca",
-      "country": "CA",
-      "currency": "CAD",
-      "type": "brand",
-      "totalGloves": 38,
-      "inStockGloves": 37,
-      "participatesInComparisons": 33,
-      "uniqueComparisonsEnabled": 6,
-      "bestPriceCount": 33
     },
     {
       "storeId": "boxupnation",
@@ -296,7 +296,7 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 231,
-      "inStockGloves": 179,
+      "inStockGloves": 178,
       "participatesInComparisons": 28,
       "uniqueComparisonsEnabled": 8,
       "bestPriceCount": 4
@@ -335,7 +335,7 @@
       "currency": "GBP",
       "type": "brand",
       "totalGloves": 27,
-      "inStockGloves": 26,
+      "inStockGloves": 27,
       "participatesInComparisons": 18,
       "uniqueComparisonsEnabled": 16,
       "bestPriceCount": 13
