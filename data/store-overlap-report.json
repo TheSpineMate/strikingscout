@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T23:05:21.927Z",
+  "generatedAt": "2026-12-17T04:49:35.799Z",
   "totalComparedProducts": 411,
   "stores": [
     {
@@ -23,10 +23,10 @@
       "currency": "AUD",
       "type": "retailer",
       "totalGloves": 486,
-      "inStockGloves": 410,
+      "inStockGloves": 409,
       "participatesInComparisons": 124,
       "uniqueComparisonsEnabled": 58,
-      "bestPriceCount": 29
+      "bestPriceCount": 28
     },
     {
       "storeId": "combatarena",
@@ -62,7 +62,7 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 503,
-      "inStockGloves": 293,
+      "inStockGloves": 292,
       "participatesInComparisons": 77,
       "uniqueComparisonsEnabled": 30,
       "bestPriceCount": 27
@@ -244,8 +244,8 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 101,
-      "inStockGloves": 45,
-      "participatesInComparisons": 32,
+      "inStockGloves": 44,
+      "participatesInComparisons": 31,
       "uniqueComparisonsEnabled": 6,
       "bestPriceCount": 8
     },
@@ -273,7 +273,7 @@
       "inStockGloves": 36,
       "participatesInComparisons": 30,
       "uniqueComparisonsEnabled": 5,
-      "bestPriceCount": 3
+      "bestPriceCount": 4
     },
     {
       "storeId": "titleboxing",
@@ -387,7 +387,7 @@
       "currency": "USD",
       "type": "brand",
       "totalGloves": 30,
-      "inStockGloves": 22,
+      "inStockGloves": 21,
       "participatesInComparisons": 11,
       "uniqueComparisonsEnabled": 6,
       "bestPriceCount": 9
