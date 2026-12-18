@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T20:35:51.848Z",
-  "totalComparedProducts": 404,
+  "generatedAt": "2026-12-18T04:49:47.778Z",
+  "totalComparedProducts": 403,
   "stores": [
     {
       "storeId": "thefightfactory",
@@ -9,8 +9,8 @@
       "country": "AU",
       "currency": "AUD",
       "type": "retailer",
-      "totalGloves": 486,
-      "inStockGloves": 408,
+      "totalGloves": 485,
+      "inStockGloves": 405,
       "participatesInComparisons": 123,
       "uniqueComparisonsEnabled": 58,
       "bestPriceCount": 25
@@ -23,7 +23,7 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 871,
-      "inStockGloves": 437,
+      "inStockGloves": 436,
       "participatesInComparisons": 111,
       "uniqueComparisonsEnabled": 47,
       "bestPriceCount": 31
@@ -62,7 +62,7 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 504,
-      "inStockGloves": 289,
+      "inStockGloves": 287,
       "participatesInComparisons": 76,
       "uniqueComparisonsEnabled": 30,
       "bestPriceCount": 26
@@ -74,8 +74,8 @@
       "country": "AU",
       "currency": "AUD",
       "type": "retailer",
-      "totalGloves": 417,
-      "inStockGloves": 319,
+      "totalGloves": 418,
+      "inStockGloves": 320,
       "participatesInComparisons": 70,
       "uniqueComparisonsEnabled": 24,
       "bestPriceCount": 28
@@ -87,10 +87,10 @@
       "country": "US",
       "currency": "USD",
       "type": "retailer",
-      "totalGloves": 259,
-      "inStockGloves": 250,
-      "participatesInComparisons": 60,
-      "uniqueComparisonsEnabled": 19,
+      "totalGloves": 251,
+      "inStockGloves": 242,
+      "participatesInComparisons": 59,
+      "uniqueComparisonsEnabled": 18,
       "bestPriceCount": 19
     },
     {
@@ -101,7 +101,7 @@
       "currency": "THB",
       "type": "retailer",
       "totalGloves": 357,
-      "inStockGloves": 327,
+      "inStockGloves": 326,
       "participatesInComparisons": 46,
       "uniqueComparisonsEnabled": 23,
       "bestPriceCount": 46
@@ -113,8 +113,8 @@
       "country": "US",
       "currency": "USD",
       "type": "brand",
-      "totalGloves": 228,
-      "inStockGloves": 223,
+      "totalGloves": 223,
+      "inStockGloves": 222,
       "participatesInComparisons": 44,
       "uniqueComparisonsEnabled": 20,
       "bestPriceCount": 41
@@ -166,7 +166,7 @@
       "currency": "GBP",
       "type": "brand",
       "totalGloves": 541,
-      "inStockGloves": 237,
+      "inStockGloves": 240,
       "participatesInComparisons": 40,
       "uniqueComparisonsEnabled": 17,
       "bestPriceCount": 3
@@ -250,6 +250,19 @@
       "bestPriceCount": 8
     },
     {
+      "storeId": "mmawarehouse",
+      "name": "MMA Warehouse",
+      "domain": "mmawarehouse.com",
+      "country": "US",
+      "currency": "USD",
+      "type": "retailer",
+      "totalGloves": 71,
+      "inStockGloves": 37,
+      "participatesInComparisons": 30,
+      "uniqueComparisonsEnabled": 6,
+      "bestPriceCount": 4
+    },
+    {
       "storeId": "classicfightshop",
       "name": "Classic Fight Shop",
       "domain": "classicfightshop.com",
@@ -258,22 +271,9 @@
       "type": "retailer",
       "totalGloves": 104,
       "inStockGloves": 45,
-      "participatesInComparisons": 30,
-      "uniqueComparisonsEnabled": 10,
-      "bestPriceCount": 23
-    },
-    {
-      "storeId": "mmawarehouse",
-      "name": "MMA Warehouse",
-      "domain": "mmawarehouse.com",
-      "country": "US",
-      "currency": "USD",
-      "type": "retailer",
-      "totalGloves": 71,
-      "inStockGloves": 36,
-      "participatesInComparisons": 30,
-      "uniqueComparisonsEnabled": 6,
-      "bestPriceCount": 4
+      "participatesInComparisons": 29,
+      "uniqueComparisonsEnabled": 9,
+      "bestPriceCount": 22
     },
     {
       "storeId": "titleboxing",
@@ -295,8 +295,8 @@
       "country": "US",
       "currency": "USD",
       "type": "retailer",
-      "totalGloves": 231,
-      "inStockGloves": 178,
+      "totalGloves": 224,
+      "inStockGloves": 174,
       "participatesInComparisons": 28,
       "uniqueComparisonsEnabled": 8,
       "bestPriceCount": 4
@@ -400,7 +400,7 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 204,
-      "inStockGloves": 192,
+      "inStockGloves": 191,
       "participatesInComparisons": 10,
       "uniqueComparisonsEnabled": 0,
       "bestPriceCount": 2
