@@ -58,6 +58,15 @@ h1,h2,.stat-value,.best-price-amount,.brand-logo{letter-spacing:-0.03em}
 .hero-stats-strip{position:relative;z-index:1;max-width:680px;margin:14px auto 0;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1.5px solid rgba(255,255,255,.96);border-radius:var(--r-card);padding:11px 16px;color:var(--ink);box-shadow:0 12px 30px rgba(9,13,22,.28)}
 .hero-stat-item{display:flex;flex-direction:column;align-items:center;gap:1px;padding:2px 4px;border-radius:var(--r10);transition:background-color var(--ease)}
 .hero-stat-link:hover{background:var(--bg-subtle)}
+.brand-marquee{background:var(--bg-subtle);border-top:1px solid var(--bd);border-bottom:1px solid var(--bd);overflow:hidden}
+.marquee-track{display:flex;width:max-content;animation:marquee 50s linear infinite}
+.brand-marquee:hover .marquee-track,.brand-marquee:focus-within .marquee-track{animation-play-state:paused}
+.marquee-row{display:flex;align-items:center;gap:22px;padding-right:22px;white-space:nowrap}
+.brand-marquee a{display:inline-flex;align-items:center;min-height:46px;color:var(--ink2);font-weight:800;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;transition:color var(--ease)}
+.brand-marquee a:hover{color:var(--ink)}
+.marquee-dot{width:5px;height:5px;border-radius:50%;background:var(--bd2);flex-shrink:0}
+@keyframes marquee{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.marquee-track{animation:none}}
 .hero-stat-link:hover .stat-value{color:var(--brand)}
 .hero-stats-strip .stat-value{font-size:1.25rem;line-height:1.15;color:var(--ink)}
 .hero-stat-item span{font-size:.78rem;font-weight:600;color:var(--ink2)}

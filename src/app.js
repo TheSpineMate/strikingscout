@@ -208,7 +208,7 @@
         const sh=jp(gd(c,'size-offers'),{})[sz];
         if(!sh)hS=false;
         else if(!rg){pU=sh[0];sC=sh[3];pA=sC===1?sh[1]:sh[0];pC=sC===1?sh[2]:'USD';iC=sh[4]?'1':(sC>=2?'1':'0');sF=sC>=2;}
-        else if(hR){if(sh[0]>pU){pU=sh[0];pA=sh[0];pC='USD';}sC=Math.min(sC,sh[3]);iC=sC>=2&&iC==='1'&&sh[4]?'1':'0';sF=sC>=2;}
+        else if(hR){const rsm=jp(gd(c,'region-sizes'),null),rsh=rsm&&rsm[rg]?rsm[rg][sz]:(rsm?null:sh);if(!rsh)hS=false;else{pU=rsh[0];sC=rsh[3];pA=sC===1?rsh[1]:rsh[0];pC=sC===1?rsh[2]:'USD';iC=rsh[4]?'1':'0';sF=sC>=2;}}
       }
       sd(c,'price-usd',pU);sd(c,'stores',sC);sd(c,'compared',iC);
       setPA($('.card-price [data-price-amount]',c),pA,pC);
@@ -230,7 +230,7 @@
   if(grid){
     grid.addEventListener('click',(e)=>{
       if(!e.target.closest('a[href^="/p/"]'))return;
-      const szSel=fBar?$('[data-f-size]',fBar):null,actSz=szSel?szSel.value:gd(grid,'preset-size');
+      const szSel=fBar?$('[data-f-size]',fBar):null,actSz=(szSel&&szSel.value)||gd(grid,'preset-size');
       ssS(PREF_SZ,actSz||'');
     });
   }
@@ -243,7 +243,7 @@
     try{
       const sp=new URLSearchParams(window.location.search);
       let dirty=false;
-      if(presetSz&&!sp.get('size'))setSel($('[data-f-size]',fBar),presetSz);
+      if(presetSz&&!sp.get('size')){setSel($('[data-f-size]',fBar),presetSz);dirty=true;}
       if(sp.toString()){
         const qi=$('[data-f-query]',fBar);if(qi&&sp.get('q'))qi.value=sp.get('q');
         ['size','region','color','brand','closure','material','maxprice','sort'].forEach((k)=>{if(sp.get(k))setSel($(`[data-f-${k}]`,fBar),sp.get(k));});

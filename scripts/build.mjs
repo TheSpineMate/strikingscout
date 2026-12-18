@@ -286,6 +286,32 @@ function renderProductCard(p, { priority = false, activeSize = null, affiliatesM
     }
   }
 
+  let regionSizesAttr = '';
+  const sizeKeys = Object.keys(compactSizeMap);
+  if (inStockRegions.length > 1 && sizeKeys.length > 0) {
+    const rSizeMap = {};
+    for (const rk of inStockRegions) {
+      const countries = REGION_COUNTRIES[rk] || [];
+      const rOffs = (p.offers || []).filter((o) => o.inStock && countries.includes(String(o.country || '').toUpperCase()));
+      const rm = {};
+      for (const sz of sizeKeys) {
+        let bh = null;
+        const stS = new Set();
+        const mgS = new Set();
+        for (const o of rOffs) {
+          const so = (o.sizeOffers || []).find((s) => s.size === sz);
+          if (!so) continue;
+          stS.add(o.storeId);
+          mgS.add(o.merchantGroup || o.storeId);
+          if (!bh || so.minPriceUsd < bh.usd) bh = { usd: so.minPriceUsd, nat: so.minPriceNative, cur: o.currency };
+        }
+        if (bh) rm[sz] = [bh.usd, bh.nat, bh.cur, stS.size, mgS.size >= 2 ? 1 : 0];
+      }
+      rSizeMap[rk] = rm;
+    }
+    regionSizesAttr = `\n      data-region-sizes="${escapeHtml(JSON.stringify(rSizeMap))}"`;
+  }
+
   const primaryInStockOffer = p.inStock ? p.offers?.find((o) => o.inStock) : null;
   const defAmount = p.inStockStoreCount === 1 && p.bestOffer ? p.bestOffer.priceNative : p.minPriceUsd;
   const defCur = p.inStockStoreCount === 1 && p.bestOffer ? p.bestOffer.currency : 'USD';
@@ -353,7 +379,7 @@ function renderProductCard(p, { priority = false, activeSize = null, affiliatesM
       data-sizes="${escapeHtml(sizeList.join('|'))}"
       data-size-offers="${escapeHtml(JSON.stringify(compactSizeMap))}"
       data-regions="${escapeHtml(inStockRegions.join(','))}"
-      data-region-offers="${escapeHtml(JSON.stringify(compactRegionMap))}"
+      data-region-offers="${escapeHtml(JSON.stringify(compactRegionMap))}"${regionSizesAttr}
       data-colors="${escapeHtml((p.filterColors || []).join(','))}"
       data-closure="${escapeHtml(p.closure || '')}"
       data-material="${escapeHtml(p.material || '')}"
@@ -904,6 +930,27 @@ export function buildSite(options = {}) {
 
   const totalPricesChecked = catalog?.stats?.totalOffers || products.reduce((acc, p) => acc + (Array.isArray(p.offers) ? p.offers.length : 0), 0);
   const totalBrandsCount = brandPages.length;
+  const marqueeBrands = brandPages.slice(0, 18);
+  const renderMarqueeRow = (hidden) => `<div class="marquee-row"${hidden ? ' aria-hidden="true"' : ''}>${marqueeBrands.map((b) => `<a href="/brands/${escapeHtml(b.slug)}/"${hidden ? ' tabindex="-1"' : ''}>${escapeHtml(b.name)}</a><span class="marquee-dot" aria-hidden="true"></span>`).join('')}</div>`;
+  const brandMarqueeHtml = marqueeBrands.length > 0
+    ? `\n    <section class="brand-marquee" aria-label="Brands we compare"><div class="marquee-track">${renderMarqueeRow(false)}${renderMarqueeRow(true)}</div></section>`
+    : '';
+  const popularHomeCols = collections
+    .filter((c) => c.isIndexable && !c.slug.startsWith('under-'))
+    .sort((a, b) => b.comparedCount - a.comparedCount)
+    .slice(0, 12);
+  const popularColsHtml = popularHomeCols.length > 0 ? `
+    <section class="home-guides-section" style="padding-top:0">
+      <div class="container">
+        <div class="section-header">
+          <h2>Popular Fight Glove Comparisons</h2>
+          <a href="/brands/" class="section-link">All ${brandPages.length} brands →</a>
+        </div>
+        <div class="pill-row">
+          ${popularHomeCols.map((c) => `<a class="pill-link" href="${escapeHtml(c.path)}">${escapeHtml(c.h1Base)}</a>`).join('')}
+        </div>
+      </div>
+    </section>` : '';
 
   const homeBody = `
     <section class="home-hero">
@@ -949,7 +996,7 @@ export function buildSite(options = {}) {
           </a>
         </div>
       </div>
-    </section>
+    </section>${brandMarqueeHtml}
 
     <section class="zones-section" aria-label="Browse categories">
       <div class="container">
@@ -997,19 +1044,6 @@ export function buildSite(options = {}) {
       </div>
     </section>
 
-    ${brandPages.length > 0 ? `
-    <section class="home-brands-section">
-      <div class="container">
-        <div class="section-header">
-          <h2>Top Brands</h2>
-          <a href="/brands/" class="section-link">All ${brandPages.length} brands →</a>
-        </div>
-        <div class="pill-row">
-          ${brandPages.slice(0, 12).map((b) => `<a class="pill-link" href="/brands/${escapeHtml(b.slug)}/">${escapeHtml(b.name)}</a>`).join('')}
-        </div>
-      </div>
-    </section>` : ''}
-
     <section class="home-guides-section">
       <div class="container">
         <div class="section-header">
@@ -1018,7 +1052,7 @@ export function buildSite(options = {}) {
         </div>
         <div class="cat-grid">${homeGuidesHtml}</div>
       </div>
-    </section>`;
+    </section>${popularColsHtml}`;
 
   const homeJsonLd = [
     {
@@ -1039,7 +1073,13 @@ export function buildSite(options = {}) {
       '@context': 'https://schema.org',
       '@type': 'WebSite',
       name: config.siteName,
-      url: `${config.siteUrl}/`
+      url: `${config.siteUrl}/`,
+      inLanguage: 'en',
+      potentialAction: {
+        '@type': 'SearchAction',
+        target: `${config.siteUrl}/deals/?q={search_term_string}`,
+        'query-input': 'required name=search_term_string'
+      }
     }
   ];
 
@@ -1344,10 +1384,19 @@ export function buildSite(options = {}) {
 
     const pJsonLd = [renderBreadcrumbJsonLd(config.siteUrl, crumbs)];
     if (isIndexable) {
+      const liveOffersForLd = (p.offers || []).filter((o) => o.inStock).slice(0, 15).map((o) => ({
+        '@type': 'Offer',
+        price: Number(o.minPriceNative).toFixed(2),
+        priceCurrency: o.currency,
+        availability: 'https://schema.org/InStock',
+        url: applyStoreAffiliate(o.url, o.storeId, affiliatesMap),
+        seller: { '@type': 'Organization', name: o.storeName }
+      }));
       const prodLd = {
         '@context': 'https://schema.org',
         '@type': 'Product',
         name: cleanProdTitle,
+        sku: p.slug,
         brand: { '@type': 'Brand', name: p.brand },
         category: parentCat.name,
         url: buildCanonicalUrl(config.siteUrl, pPath),
@@ -1357,7 +1406,8 @@ export function buildSite(options = {}) {
           lowPrice: p.minPriceUsd.toFixed(2),
           highPrice: p.maxPriceUsd.toFixed(2),
           offerCount: p.inStockStoreCount,
-          availability: 'https://schema.org/InStock'
+          availability: 'https://schema.org/InStock',
+          ...(liveOffersForLd.length > 0 ? { offers: liveOffersForLd } : {})
         }
       };
       if (p.image) prodLd.image = [p.image];
@@ -2087,7 +2137,17 @@ export function buildSite(options = {}) {
   // =========================================================================
   // 14. `robots.txt`, `llms.txt`, and `<indexNowKey>.txt`
   // =========================================================================
-  const robotsTxt = `User-agent: *\nAllow: /\n\nSitemap: ${config.siteUrl.replace(/\/+$/, '')}/sitemap.xml\n`;
+  const robotsTxt = [
+    'User-agent: *', 'Allow: /', '',
+    'User-agent: Googlebot', 'Allow: /', '',
+    'User-agent: Bingbot', 'Allow: /', '',
+    'User-agent: OAI-SearchBot', 'Allow: /', '',
+    'User-agent: ChatGPT-User', 'Allow: /', '',
+    'User-agent: GPTBot', 'Allow: /', '',
+    'User-agent: PerplexityBot', 'Allow: /', '',
+    'User-agent: ClaudeBot', 'Allow: /', '',
+    `Sitemap: ${config.siteUrl.replace(/\/+$/, '')}/sitemap.xml`, ''
+  ].join('\n');
   writeUtf8(path.join(outDir, 'robots.txt'), robotsTxt);
 
   if (config.indexNowKey) {
@@ -2105,6 +2165,7 @@ export function buildSite(options = {}) {
     `- Active stores contributing to multi-store comparisons: ${totalStoresCount}`,
     `- Glove models tracked: ${products.length}`,
     `- Truly compared models (in stock at 2+ stores): ${comparedProducts.length}`,
+    `- Exact variant links: Every offer points directly to the verified in-stock ounce weight, size, and colorway on the store product page.`,
     `- Ranking policy: Always sorted strictly from lowest in-stock price to highest; affiliate commissions never alter ranking.`,
     '',
     '## Core Categories',
@@ -2112,6 +2173,9 @@ export function buildSite(options = {}) {
     `- [Verified Glove Deals](${config.siteUrl}/deals/): Models currently discounted below RRP or showing verified same-color price gaps across stores.`,
     `- [All Brands](${config.siteUrl}/brands/): Directory of ${brandPages.length} fight gear brands.`,
     `- [Tracked Stores](${config.siteUrl}/stores/): Full list of ${totalStoresCount} active stores, currencies, and live feed status.`,
+    '',
+    '## Top Brands Compared',
+    ...brandPages.filter((b) => b.isIndexable).slice(0, 18).map((b) => `- [${b.name}](${config.siteUrl}/brands/${b.slug}/): ${b.comparedCount} models compared across ${b.storeCount} stores, from $${b.minPriceUsd.toFixed(2)}`),
     '',
     '## Buying Guides',
     ...guides.map((g) => `- [${g.title}](${config.siteUrl}${g.path}): ${g.summary}`),
