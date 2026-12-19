@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:49:29.747Z",
+  "generatedAt": "2026-12-19T19:52:16.710Z",
   "totalComparedProducts": 402,
   "stores": [
     {
@@ -62,7 +62,7 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 504,
-      "inStockGloves": 288,
+      "inStockGloves": 287,
       "participatesInComparisons": 76,
       "uniqueComparisonsEnabled": 30,
       "bestPriceCount": 26
@@ -244,8 +244,8 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 101,
-      "inStockGloves": 42,
-      "participatesInComparisons": 31,
+      "inStockGloves": 41,
+      "participatesInComparisons": 30,
       "uniqueComparisonsEnabled": 6,
       "bestPriceCount": 8
     },

@@ -4,7 +4,7 @@
     "date": "2026-12-18"
   },
   "/boxing-gloves/": {
-    "hash": "a1c98d2a627dd379083b",
+    "hash": "edb812d48301f13cecf9",
     "date": "2026-12-19"
   },
   "/muay-thai-gloves/": {
@@ -12,7 +12,7 @@
     "date": "2026-12-19"
   },
   "/sparring-gloves/": {
-    "hash": "d64d4454861e9aab1e86",
+    "hash": "7ad674f4fa49f1c1951c",
     "date": "2026-12-19"
   },
   "/bag-gloves/": {
@@ -20,7 +20,7 @@
     "date": "2026-12-19"
   },
   "/mma-gloves/": {
-    "hash": "86bb37dfeb2e24642766",
+    "hash": "4a55c38a63d1f3035ff9",
     "date": "2026-12-19"
   },
   "/boxing-gloves/8-oz/": {
@@ -28,11 +28,11 @@
     "date": "2026-12-19"
   },
   "/boxing-gloves/10-oz/": {
-    "hash": "f27d5b818a2e2e473603",
+    "hash": "a667f538c1b14c872a27",
     "date": "2026-12-19"
   },
   "/boxing-gloves/12-oz/": {
-    "hash": "c01225baf09f0be10fee",
+    "hash": "cc42a6f456fd817b60c7",
     "date": "2026-12-19"
   },
   "/boxing-gloves/14-oz/": {
@@ -40,7 +40,7 @@
     "date": "2026-12-19"
   },
   "/boxing-gloves/16-oz/": {
-    "hash": "7f5930a3229253fc5c0b",
+    "hash": "fab9052683e72c48b29d",
     "date": "2026-12-19"
   },
   "/boxing-gloves/18-oz/": {
@@ -48,7 +48,7 @@
     "date": "2026-12-18"
   },
   "/boxing-gloves/velcro/": {
-    "hash": "fbf4b1d39c6a91c355d4",
+    "hash": "8139903e5f27396aa967",
     "date": "2026-12-19"
   },
   "/boxing-gloves/lace-up/": {
@@ -56,8 +56,8 @@
     "date": "2026-12-18"
   },
   "/boxing-gloves/leather/": {
-    "hash": "3c30c6bb7a28bfbfa9a6",
-    "date": "2026-12-18"
+    "hash": "b42d5aa5a0c7628761f3",
+    "date": "2026-12-19"
   },
   "/boxing-gloves/microfiber/": {
     "hash": "38b95069c0e36946d048",
@@ -76,7 +76,7 @@
     "date": "2026-12-19"
   },
   "/boxing-gloves/under-150/": {
-    "hash": "5578067a55923e83f819",
+    "hash": "8227bbf16ed6b80cdd89",
     "date": "2026-12-19"
   },
   "/boxing-gloves/pro-tier-200-plus/": {
@@ -84,19 +84,19 @@
     "date": "2026-12-18"
   },
   "/boxing-gloves/black/": {
-    "hash": "82e87b2e910287710fb7",
+    "hash": "81097cd9c522c5402c3d",
     "date": "2026-12-19"
   },
   "/boxing-gloves/white/": {
-    "hash": "978d793743e46649bd76",
+    "hash": "4a250d2e1f0c0354b5e3",
     "date": "2026-12-19"
   },
   "/boxing-gloves/red/": {
-    "hash": "064b704da4f0d32d8cd2",
+    "hash": "9c46a54dd469e0b04321",
     "date": "2026-12-19"
   },
   "/boxing-gloves/blue/": {
-    "hash": "a5faf6d84ef0586dabb4",
+    "hash": "25e1d157a972b2f728be",
     "date": "2026-12-19"
   },
   "/boxing-gloves/gold/": {
@@ -108,7 +108,7 @@
     "date": "2026-12-18"
   },
   "/boxing-gloves/green/": {
-    "hash": "9c8ce3ddc370495b23a7",
+    "hash": "f6995a44a4a14b1546a0",
     "date": "2026-12-19"
   },
   "/boxing-gloves/navy/": {
@@ -116,23 +116,23 @@
     "date": "2026-12-19"
   },
   "/boxing-gloves/black-16-oz/": {
-    "hash": "5782e076ffbe37b58778",
+    "hash": "7dab6fe97f71502e554b",
     "date": "2026-12-19"
   },
   "/boxing-gloves/white-16-oz/": {
-    "hash": "5ed5ff7cd7a995ea0364",
+    "hash": "27dd13b54c6d3eaf8fd6",
     "date": "2026-12-19"
   },
   "/boxing-gloves/red-16-oz/": {
-    "hash": "83fb1a4efc2e5290fe1e",
+    "hash": "a39432a9c1353a6e40fd",
     "date": "2026-12-19"
   },
   "/boxing-gloves/16-oz-leather/": {
-    "hash": "856d139d3ea54b4d506d",
+    "hash": "c829bda886a3a207cba7",
     "date": "2026-12-19"
   },
   "/boxing-gloves/12-oz-leather/": {
-    "hash": "313c86744201c03ae8c9",
+    "hash": "1035b6a8e1d852f7848e",
     "date": "2026-12-19"
   },
   "/boxing-gloves/16-oz-lace-up/": {
@@ -140,7 +140,7 @@
     "date": "2026-12-18"
   },
   "/boxing-gloves/16-oz-velcro/": {
-    "hash": "1ff109a0b6ea5ce6e8ed",
+    "hash": "65c9d9e2af57367d2aae",
     "date": "2026-12-19"
   },
   "/muay-thai-gloves/8-oz/": {
@@ -232,7 +232,7 @@
     "date": "2026-12-18"
   },
   "/muay-thai-gloves/black-16-oz/": {
-    "hash": "291b3fdf86f723be4617",
+    "hash": "5e982001e631b73beafb",
     "date": "2026-12-19"
   },
   "/muay-thai-gloves/white-16-oz/": {
@@ -264,19 +264,19 @@
     "date": "2026-12-19"
   },
   "/sparring-gloves/14-oz/": {
-    "hash": "4a0564f3a1122c8b6005",
-    "date": "2026-12-18"
+    "hash": "d6f3825cfbb3473c4e6e",
+    "date": "2026-12-19"
   },
   "/sparring-gloves/16-oz/": {
-    "hash": "c46cacee6d3d96e08b1a",
+    "hash": "b04645df1285ce2e1fd2",
     "date": "2026-12-19"
   },
   "/sparring-gloves/18-oz/": {
-    "hash": "bd62294a180193c82548",
-    "date": "2026-12-18"
+    "hash": "70bba582cc94097d49d9",
+    "date": "2026-12-19"
   },
   "/sparring-gloves/velcro/": {
-    "hash": "0ede72ac2c36dcc9f6de",
+    "hash": "86e342c7dfd7c5978864",
     "date": "2026-12-19"
   },
   "/sparring-gloves/lace-up/": {
@@ -288,8 +288,8 @@
     "date": "2026-12-19"
   },
   "/sparring-gloves/microfiber/": {
-    "hash": "36dfa9d9cfd8ea3ccf90",
-    "date": "2026-12-18"
+    "hash": "5804513c6081358bbda2",
+    "date": "2026-12-19"
   },
   "/sparring-gloves/under-75/": {
     "hash": "d319a9469cee0c22ccf8",
@@ -308,44 +308,44 @@
     "date": "2026-12-18"
   },
   "/sparring-gloves/black/": {
-    "hash": "608aae71ec0510088b7f",
+    "hash": "dec5fdf63d2d758b9f2d",
     "date": "2026-12-19"
   },
   "/sparring-gloves/white/": {
-    "hash": "b968d28133b0ceb3fc03",
-    "date": "2026-12-18"
+    "hash": "20504b3bd4d141bed2ab",
+    "date": "2026-12-19"
   },
   "/sparring-gloves/red/": {
-    "hash": "3cca0911acfba1e100da",
+    "hash": "ed9755c30e54c20b4f65",
     "date": "2026-12-19"
   },
   "/sparring-gloves/blue/": {
-    "hash": "5774ecf0eb9ad522bbca",
-    "date": "2026-12-17"
+    "hash": "30eddd63e80e09779c4c",
+    "date": "2026-12-19"
   },
   "/sparring-gloves/gold/": {
-    "hash": "19133612bdf9fed1e5bc",
-    "date": "2026-12-18"
+    "hash": "774da9c55a9c6ceba408",
+    "date": "2026-12-19"
   },
   "/sparring-gloves/pink/": {
     "hash": "c5c9fcbdc59a6350abad",
     "date": "2026-12-04"
   },
   "/sparring-gloves/green/": {
-    "hash": "39d6e7b4bbb21e7c38f2",
-    "date": "2026-12-11"
+    "hash": "3924b005876e6b658170",
+    "date": "2026-12-19"
   },
   "/sparring-gloves/black-16-oz/": {
-    "hash": "9412d923ad16afa9ffb4",
+    "hash": "a1230363856261f051cd",
     "date": "2026-12-19"
   },
   "/sparring-gloves/white-16-oz/": {
-    "hash": "161c09082092bd7ff736",
-    "date": "2026-12-17"
+    "hash": "bf840493499cc529aabc",
+    "date": "2026-12-19"
   },
   "/sparring-gloves/red-16-oz/": {
-    "hash": "1b0e1a25cc424b556695",
-    "date": "2026-12-17"
+    "hash": "cad30d0979f98d416088",
+    "date": "2026-12-19"
   },
   "/sparring-gloves/16-oz-leather/": {
     "hash": "202eb5db33d111b48991",
@@ -360,7 +360,7 @@
     "date": "2026-12-17"
   },
   "/sparring-gloves/16-oz-velcro/": {
-    "hash": "a6fd1920bb102c979f6b",
+    "hash": "5ceb6914e1d3ea72fa8d",
     "date": "2026-12-19"
   },
   "/bag-gloves/10-oz/": {
@@ -420,28 +420,28 @@
     "date": "2026-12-19"
   },
   "/mma-gloves/microfiber/": {
-    "hash": "40ad6c829c9edf42246c",
+    "hash": "9692b8dd1e17450813dd",
     "date": "2026-12-19"
   },
   "/mma-gloves/under-75/": {
-    "hash": "f8a3f7de23ae5a797de4",
+    "hash": "21f794f1375cd3787fea",
     "date": "2026-12-19"
   },
   "/mma-gloves/under-100/": {
-    "hash": "b7126ab16ea962afa3a2",
+    "hash": "9272d58c33a547e6c68d",
     "date": "2026-12-19"
   },
   "/mma-gloves/black/": {
-    "hash": "2b7630a5e49deeedc130",
+    "hash": "2284fd3b57839206f74e",
     "date": "2026-12-19"
   },
   "/mma-gloves/white/": {
-    "hash": "209547f9a8c01cde83f2",
+    "hash": "70616e55ec0ddae9ec13",
     "date": "2026-12-19"
   },
   "/mma-gloves/red/": {
-    "hash": "4f8f2a411ff1a874e616",
-    "date": "2026-12-18"
+    "hash": "a102028056eeb749a84a",
+    "date": "2026-12-19"
   },
   "/mma-gloves/blue/": {
     "hash": "b25b7b080e004800ecdd",
@@ -456,8 +456,8 @@
     "date": "2026-12-18"
   },
   "/sparring-gloves/rival/": {
-    "hash": "931d2de0171d4b807d5b",
-    "date": "2026-12-18"
+    "hash": "15a3c47cd8737c45a866",
+    "date": "2026-12-19"
   },
   "/bag-gloves/rival/": {
     "hash": "32990431d6d8378a20c4",
@@ -484,8 +484,8 @@
     "date": "2026-12-18"
   },
   "/boxing-gloves/sting/": {
-    "hash": "4468f8cfd7ffd2637657",
-    "date": "2026-12-14"
+    "hash": "c5f43245f45c58960dde",
+    "date": "2026-12-19"
   },
   "/boxing-gloves/engage/": {
     "hash": "4ebec27e8c8c9bfd39ca",
@@ -544,8 +544,8 @@
     "date": "2026-12-19"
   },
   "/brands/rival/": {
-    "hash": "bd04312a7a2c4d5571e5",
-    "date": "2026-12-18"
+    "hash": "66f63c8ab99fe920d6e5",
+    "date": "2026-12-19"
   },
   "/brands/twins-special/": {
     "hash": "5d05422c43ab2922248e",
@@ -568,8 +568,8 @@
     "date": "2026-12-19"
   },
   "/brands/sting/": {
-    "hash": "13c510c45a4dd70495da",
-    "date": "2026-12-17"
+    "hash": "305fd71347f06db787e8",
+    "date": "2026-12-19"
   },
   "/brands/yokkao/": {
     "hash": "9c8a7bfc5aefcdefd0d1",
@@ -632,8 +632,8 @@
     "date": "2026-12-04"
   },
   "/brands/revgear/": {
-    "hash": "4dbb96d2e12450631f03",
-    "date": "2026-12-06"
+    "hash": "72362065d968176a5495",
+    "date": "2026-12-19"
   },
   "/brands/sandee/": {
     "hash": "b3dfb73947ed41e74c9a",
@@ -799,10 +799,6 @@
     "hash": "cb1b08b93b07710cf12b",
     "date": "2026-12-05"
   },
-  "/p/rival-professional-rs100v/": {
-    "hash": "0bc6a952d09b17b7b751",
-    "date": "2026-12-18"
-  },
   "/p/venum-1-5-contender/": {
     "hash": "0ec97e5c1a579ee45fa7",
     "date": "2026-12-16"
@@ -854,6 +850,10 @@
   "/p/rival-rb1-ultra-bag/": {
     "hash": "808592ca92aae41aae82",
     "date": "2026-12-10"
+  },
+  "/p/rival-professional-rs100v/": {
+    "hash": "da7991fb8c7fdf5d5906",
+    "date": "2026-12-19"
   },
   "/p/venum-4-0-challenger/": {
     "hash": "9d23ac67e9b87741da2b",
@@ -976,8 +976,8 @@
     "date": "2026-12-17"
   },
   "/p/venum-2-0-giant-mike-pro-tyson/": {
-    "hash": "1492b41684d61dcb9c3a",
-    "date": "2026-12-18"
+    "hash": "da8be742533e1cdab43a",
+    "date": "2026-12-19"
   },
   "/p/venum-amazonia-reborn-mma/": {
     "hash": "453c1ccc0c178de0206a",
