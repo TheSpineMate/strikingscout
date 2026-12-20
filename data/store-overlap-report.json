@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T19:52:16.710Z",
-  "totalComparedProducts": 402,
+  "generatedAt": "2026-12-20T04:49:26.418Z",
+  "totalComparedProducts": 406,
   "stores": [
     {
       "storeId": "thefightfactory",
@@ -10,7 +10,7 @@
       "currency": "AUD",
       "type": "retailer",
       "totalGloves": 485,
-      "inStockGloves": 405,
+      "inStockGloves": 404,
       "participatesInComparisons": 123,
       "uniqueComparisonsEnabled": 58,
       "bestPriceCount": 25
@@ -23,7 +23,7 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 871,
-      "inStockGloves": 434,
+      "inStockGloves": 433,
       "participatesInComparisons": 110,
       "uniqueComparisonsEnabled": 47,
       "bestPriceCount": 34
@@ -75,7 +75,7 @@
       "currency": "AUD",
       "type": "retailer",
       "totalGloves": 417,
-      "inStockGloves": 318,
+      "inStockGloves": 317,
       "participatesInComparisons": 70,
       "uniqueComparisonsEnabled": 24,
       "bestPriceCount": 28
@@ -88,7 +88,7 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 251,
-      "inStockGloves": 242,
+      "inStockGloves": 241,
       "participatesInComparisons": 59,
       "uniqueComparisonsEnabled": 18,
       "bestPriceCount": 19
@@ -127,7 +127,7 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 119,
-      "inStockGloves": 110,
+      "inStockGloves": 109,
       "participatesInComparisons": 42,
       "uniqueComparisonsEnabled": 19,
       "bestPriceCount": 9
@@ -237,6 +237,19 @@
       "bestPriceCount": 12
     },
     {
+      "storeId": "fightersboutique",
+      "name": "Fighters Boutique",
+      "domain": "fightersboutique.com",
+      "country": "US",
+      "currency": "USD",
+      "type": "retailer",
+      "totalGloves": 227,
+      "inStockGloves": 188,
+      "participatesInComparisons": 32,
+      "uniqueComparisonsEnabled": 12,
+      "bestPriceCount": 8
+    },
+    {
       "storeId": "boxupnation",
       "name": "Box-Up Nation",
       "domain": "boxupnation.com",
@@ -289,19 +302,6 @@
       "bestPriceCount": 8
     },
     {
-      "storeId": "fightersboutique",
-      "name": "Fighters Boutique",
-      "domain": "fightersboutique.com",
-      "country": "US",
-      "currency": "USD",
-      "type": "retailer",
-      "totalGloves": 224,
-      "inStockGloves": 174,
-      "participatesInComparisons": 28,
-      "uniqueComparisonsEnabled": 8,
-      "bestPriceCount": 4
-    },
-    {
       "storeId": "rival-eu",
       "name": "Rival Boxing Europe",
       "domain": "rivalboxinggear.es",
@@ -341,6 +341,19 @@
       "bestPriceCount": 9
     },
     {
+      "storeId": "strikingsupply",
+      "name": "Striking Supply",
+      "domain": "strikingsupply.com",
+      "country": "US",
+      "currency": "USD",
+      "type": "retailer",
+      "totalGloves": 93,
+      "inStockGloves": 72,
+      "participatesInComparisons": 17,
+      "uniqueComparisonsEnabled": 10,
+      "bestPriceCount": 0
+    },
+    {
       "storeId": "superareshop",
       "name": "Superare",
       "domain": "superareshop.com",
@@ -352,19 +365,6 @@
       "participatesInComparisons": 15,
       "uniqueComparisonsEnabled": 0,
       "bestPriceCount": 1
-    },
-    {
-      "storeId": "strikingsupply",
-      "name": "Striking Supply",
-      "domain": "strikingsupply.com",
-      "country": "US",
-      "currency": "USD",
-      "type": "retailer",
-      "totalGloves": 93,
-      "inStockGloves": 72,
-      "participatesInComparisons": 13,
-      "uniqueComparisonsEnabled": 6,
-      "bestPriceCount": 0
     },
     {
       "storeId": "stingsports",
