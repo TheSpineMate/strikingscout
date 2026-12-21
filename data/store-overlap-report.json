@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T16:49:27.317Z",
-  "totalComparedProducts": 379,
+  "generatedAt": "2026-12-21T23:03:23.390Z",
+  "totalComparedProducts": 380,
   "stores": [
     {
       "storeId": "thefightfactory",
@@ -61,11 +61,11 @@
       "country": "AU",
       "currency": "AUD",
       "type": "retailer",
-      "totalGloves": 413,
-      "inStockGloves": 315,
-      "participatesInComparisons": 70,
-      "uniqueComparisonsEnabled": 25,
-      "bestPriceCount": 29
+      "totalGloves": 414,
+      "inStockGloves": 316,
+      "participatesInComparisons": 71,
+      "uniqueComparisonsEnabled": 26,
+      "bestPriceCount": 30
     },
     {
       "storeId": "fightequipmentuk",
@@ -75,7 +75,7 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 504,
-      "inStockGloves": 257,
+      "inStockGloves": 256,
       "participatesInComparisons": 66,
       "uniqueComparisonsEnabled": 26,
       "bestPriceCount": 22
@@ -140,7 +140,7 @@
       "currency": "GBP",
       "type": "brand",
       "totalGloves": 547,
-      "inStockGloves": 242,
+      "inStockGloves": 240,
       "participatesInComparisons": 40,
       "uniqueComparisonsEnabled": 17,
       "bestPriceCount": 3
@@ -232,8 +232,8 @@
       "type": "retailer",
       "totalGloves": 101,
       "inStockGloves": 41,
-      "participatesInComparisons": 30,
-      "uniqueComparisonsEnabled": 6,
+      "participatesInComparisons": 31,
+      "uniqueComparisonsEnabled": 7,
       "bestPriceCount": 8
     },
     {
@@ -282,7 +282,7 @@
       "country": "US",
       "currency": "USD",
       "type": "retailer",
-      "totalGloves": 164,
+      "totalGloves": 154,
       "inStockGloves": 148,
       "participatesInComparisons": 29,
       "uniqueComparisonsEnabled": 8,
@@ -309,7 +309,7 @@
       "currency": "EUR",
       "type": "retailer",
       "totalGloves": 270,
-      "inStockGloves": 186,
+      "inStockGloves": 185,
       "participatesInComparisons": 23,
       "uniqueComparisonsEnabled": 7,
       "bestPriceCount": 4
@@ -360,7 +360,7 @@
       "country": "US",
       "currency": "USD",
       "type": "brand",
-      "totalGloves": 45,
+      "totalGloves": 44,
       "inStockGloves": 43,
       "participatesInComparisons": 12,
       "uniqueComparisonsEnabled": 1,
