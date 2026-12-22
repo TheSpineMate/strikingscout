@@ -40,9 +40,9 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: data/catalog.json
-          key: catalog-v2-${{ github.sha }}
+          key: catalog-v3-${{ github.sha }}
           restore-keys: |
-            catalog-v2-
+            catalog-v3-
 
       - name: Determine pipeline mode (build vs fetch)
         id: mode
@@ -97,7 +97,7 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: data/catalog.json
-          key: catalog-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          key: catalog-v3-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Commit updated data & history
         run: |
@@ -178,9 +178,9 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: data/catalog.json
-          key: catalog-v2-${{ github.run_id }}-${{ github.run_attempt }}
+          key: catalog-v3-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
-            catalog-v2-
+            catalog-v3-
 
       - name: Run non-blocking daily health & live multi-currency check
         run: node scripts/health-summary.mjs --check --mode "${{ needs.update.outputs.mode || 'fetch' }}" --expected-date "${{ needs.update.outputs.date }}" --verify-live "https://strikingscout.com"
