@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T16:49:41.294Z",
-  "totalComparedProducts": 380,
+  "generatedAt": "2026-12-22T21:30:02.804Z",
+  "totalComparedProducts": 379,
   "stores": [
     {
       "storeId": "thefightfactory",
@@ -76,8 +76,8 @@
       "type": "retailer",
       "totalGloves": 505,
       "inStockGloves": 255,
-      "participatesInComparisons": 67,
-      "uniqueComparisonsEnabled": 27,
+      "participatesInComparisons": 66,
+      "uniqueComparisonsEnabled": 26,
       "bestPriceCount": 22
     },
     {
@@ -88,7 +88,7 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 251,
-      "inStockGloves": 241,
+      "inStockGloves": 240,
       "participatesInComparisons": 59,
       "uniqueComparisonsEnabled": 18,
       "bestPriceCount": 19
@@ -100,7 +100,7 @@
       "country": "US",
       "currency": "USD",
       "type": "brand",
-      "totalGloves": 221,
+      "totalGloves": 218,
       "inStockGloves": 218,
       "participatesInComparisons": 44,
       "uniqueComparisonsEnabled": 22,
@@ -140,7 +140,7 @@
       "currency": "GBP",
       "type": "brand",
       "totalGloves": 547,
-      "inStockGloves": 239,
+      "inStockGloves": 240,
       "participatesInComparisons": 41,
       "uniqueComparisonsEnabled": 19,
       "bestPriceCount": 3
@@ -310,9 +310,9 @@
       "type": "retailer",
       "totalGloves": 270,
       "inStockGloves": 183,
-      "participatesInComparisons": 23,
-      "uniqueComparisonsEnabled": 7,
-      "bestPriceCount": 4
+      "participatesInComparisons": 22,
+      "uniqueComparisonsEnabled": 6,
+      "bestPriceCount": 3
     },
     {
       "storeId": "phenomboxing",
