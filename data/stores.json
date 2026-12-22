@@ -147,7 +147,7 @@
     "currency": "GBP",
     "type": "retailer",
     "skipHandles": [],
-    "enabled": true
+    "enabled": false
   },
   {
     "id": "muaythailand",
