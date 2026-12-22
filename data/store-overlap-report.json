@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:40:43.809Z",
+  "generatedAt": "2026-12-22T16:49:41.294Z",
   "totalComparedProducts": 380,
   "stores": [
     {
@@ -23,10 +23,10 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 869,
-      "inStockGloves": 430,
+      "inStockGloves": 429,
       "participatesInComparisons": 106,
-      "uniqueComparisonsEnabled": 47,
-      "bestPriceCount": 27
+      "uniqueComparisonsEnabled": 48,
+      "bestPriceCount": 33
     },
     {
       "storeId": "combatarena",
@@ -36,10 +36,10 @@
       "currency": "EUR",
       "type": "retailer",
       "totalGloves": 435,
-      "inStockGloves": 366,
-      "participatesInComparisons": 97,
+      "inStockGloves": 365,
+      "participatesInComparisons": 96,
       "uniqueComparisonsEnabled": 27,
-      "bestPriceCount": 25
+      "bestPriceCount": 24
     },
     {
       "storeId": "boxfituk",
@@ -103,7 +103,7 @@
       "totalGloves": 221,
       "inStockGloves": 218,
       "participatesInComparisons": 44,
-      "uniqueComparisonsEnabled": 21,
+      "uniqueComparisonsEnabled": 22,
       "bestPriceCount": 39
     },
     {
@@ -142,7 +142,7 @@
       "totalGloves": 547,
       "inStockGloves": 239,
       "participatesInComparisons": 41,
-      "uniqueComparisonsEnabled": 18,
+      "uniqueComparisonsEnabled": 19,
       "bestPriceCount": 3
     },
     {
@@ -309,7 +309,7 @@
       "currency": "EUR",
       "type": "retailer",
       "totalGloves": 270,
-      "inStockGloves": 185,
+      "inStockGloves": 183,
       "participatesInComparisons": 23,
       "uniqueComparisonsEnabled": 7,
       "bestPriceCount": 4
@@ -325,7 +325,7 @@
       "inStockGloves": 27,
       "participatesInComparisons": 18,
       "uniqueComparisonsEnabled": 16,
-      "bestPriceCount": 10
+      "bestPriceCount": 8
     },
     {
       "storeId": "strikingsupply",
@@ -403,7 +403,7 @@
       "inStockGloves": 75,
       "participatesInComparisons": 9,
       "uniqueComparisonsEnabled": 1,
-      "bestPriceCount": 3
+      "bestPriceCount": 5
     },
     {
       "storeId": "engageind",
