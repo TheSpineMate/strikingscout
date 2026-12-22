@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T04:49:28.639Z",
-  "totalComparedProducts": 379,
+  "generatedAt": "2026-12-22T10:53:54.202Z",
+  "totalComparedProducts": 380,
   "stores": [
     {
       "storeId": "thefightfactory",
@@ -61,8 +61,8 @@
       "country": "AU",
       "currency": "AUD",
       "type": "retailer",
-      "totalGloves": 414,
-      "inStockGloves": 316,
+      "totalGloves": 415,
+      "inStockGloves": 315,
       "participatesInComparisons": 71,
       "uniqueComparisonsEnabled": 26,
       "bestPriceCount": 30
@@ -74,10 +74,10 @@
       "country": "GB",
       "currency": "GBP",
       "type": "retailer",
-      "totalGloves": 504,
-      "inStockGloves": 256,
-      "participatesInComparisons": 66,
-      "uniqueComparisonsEnabled": 26,
+      "totalGloves": 505,
+      "inStockGloves": 255,
+      "participatesInComparisons": 67,
+      "uniqueComparisonsEnabled": 27,
       "bestPriceCount": 22
     },
     {
@@ -102,9 +102,9 @@
       "type": "brand",
       "totalGloves": 221,
       "inStockGloves": 218,
-      "participatesInComparisons": 43,
-      "uniqueComparisonsEnabled": 20,
-      "bestPriceCount": 38
+      "participatesInComparisons": 44,
+      "uniqueComparisonsEnabled": 21,
+      "bestPriceCount": 39
     },
     {
       "storeId": "muaythailand",
@@ -141,8 +141,8 @@
       "type": "brand",
       "totalGloves": 547,
       "inStockGloves": 239,
-      "participatesInComparisons": 40,
-      "uniqueComparisonsEnabled": 17,
+      "participatesInComparisons": 41,
+      "uniqueComparisonsEnabled": 18,
       "bestPriceCount": 3
     },
     {
@@ -218,7 +218,7 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 229,
-      "inStockGloves": 193,
+      "inStockGloves": 192,
       "participatesInComparisons": 32,
       "uniqueComparisonsEnabled": 13,
       "bestPriceCount": 8
@@ -517,21 +517,8 @@
       "currency": "EUR",
       "type": "brand",
       "totalGloves": 154,
-      "inStockGloves": 148,
+      "inStockGloves": 147,
       "participatesInComparisons": 1,
-      "uniqueComparisonsEnabled": 0,
-      "bestPriceCount": 0
-    },
-    {
-      "storeId": "muaythai-boxing",
-      "name": "Muay Thai Boxing UK",
-      "domain": "muaythai-boxing.com",
-      "country": "GB",
-      "currency": "GBP",
-      "type": "retailer",
-      "totalGloves": 0,
-      "inStockGloves": 0,
-      "participatesInComparisons": 0,
       "uniqueComparisonsEnabled": 0,
       "bestPriceCount": 0
     },
