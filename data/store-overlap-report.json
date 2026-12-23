@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T11:31:01.780Z",
-  "totalComparedProducts": 378,
+  "generatedAt": "2026-12-23T16:49:34.788Z",
+  "totalComparedProducts": 377,
   "stores": [
     {
       "storeId": "thefightfactory",
@@ -13,7 +13,7 @@
       "inStockGloves": 400,
       "participatesInComparisons": 122,
       "uniqueComparisonsEnabled": 59,
-      "bestPriceCount": 25
+      "bestPriceCount": 26
     },
     {
       "storeId": "made4fighters",
@@ -25,8 +25,8 @@
       "totalGloves": 869,
       "inStockGloves": 429,
       "participatesInComparisons": 106,
-      "uniqueComparisonsEnabled": 49,
-      "bestPriceCount": 33
+      "uniqueComparisonsEnabled": 48,
+      "bestPriceCount": 42
     },
     {
       "storeId": "combatarena",
@@ -36,8 +36,8 @@
       "currency": "EUR",
       "type": "retailer",
       "totalGloves": 435,
-      "inStockGloves": 365,
-      "participatesInComparisons": 96,
+      "inStockGloves": 364,
+      "participatesInComparisons": 97,
       "uniqueComparisonsEnabled": 27,
       "bestPriceCount": 24
     },
@@ -51,8 +51,8 @@
       "totalGloves": 226,
       "inStockGloves": 163,
       "participatesInComparisons": 73,
-      "uniqueComparisonsEnabled": 36,
-      "bestPriceCount": 27
+      "uniqueComparisonsEnabled": 35,
+      "bestPriceCount": 28
     },
     {
       "storeId": "mmafightstore",
@@ -74,11 +74,11 @@
       "country": "GB",
       "currency": "GBP",
       "type": "retailer",
-      "totalGloves": 505,
+      "totalGloves": 504,
       "inStockGloves": 255,
       "participatesInComparisons": 65,
-      "uniqueComparisonsEnabled": 26,
-      "bestPriceCount": 21
+      "uniqueComparisonsEnabled": 25,
+      "bestPriceCount": 22
     },
     {
       "storeId": "fight-trade",
@@ -88,10 +88,10 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 251,
-      "inStockGloves": 240,
+      "inStockGloves": 239,
       "participatesInComparisons": 59,
       "uniqueComparisonsEnabled": 18,
-      "bestPriceCount": 19
+      "bestPriceCount": 22
     },
     {
       "storeId": "venum-us",
@@ -100,11 +100,11 @@
       "country": "US",
       "currency": "USD",
       "type": "brand",
-      "totalGloves": 218,
-      "inStockGloves": 218,
-      "participatesInComparisons": 44,
+      "totalGloves": 223,
+      "inStockGloves": 223,
+      "participatesInComparisons": 45,
       "uniqueComparisonsEnabled": 22,
-      "bestPriceCount": 39
+      "bestPriceCount": 29
     },
     {
       "storeId": "muaythailand",
@@ -116,7 +116,7 @@
       "totalGloves": 119,
       "inStockGloves": 108,
       "participatesInComparisons": 42,
-      "uniqueComparisonsEnabled": 19,
+      "uniqueComparisonsEnabled": 18,
       "bestPriceCount": 9
     },
     {
@@ -140,10 +140,10 @@
       "currency": "GBP",
       "type": "brand",
       "totalGloves": 547,
-      "inStockGloves": 241,
+      "inStockGloves": 240,
       "participatesInComparisons": 41,
       "uniqueComparisonsEnabled": 19,
-      "bestPriceCount": 3
+      "bestPriceCount": 7
     },
     {
       "storeId": "rival-au",
@@ -154,22 +154,9 @@
       "type": "brand",
       "totalGloves": 45,
       "inStockGloves": 44,
-      "participatesInComparisons": 37,
-      "uniqueComparisonsEnabled": 9,
-      "bestPriceCount": 2
-    },
-    {
-      "storeId": "rival-us",
-      "name": "Rival Boxing USA",
-      "domain": "rivalboxing.us",
-      "country": "US",
-      "currency": "USD",
-      "type": "brand",
-      "totalGloves": 44,
-      "inStockGloves": 43,
       "participatesInComparisons": 36,
       "uniqueComparisonsEnabled": 8,
-      "bestPriceCount": 2
+      "bestPriceCount": 1
     },
     {
       "storeId": "fightstorepro",
@@ -185,17 +172,17 @@
       "bestPriceCount": 0
     },
     {
-      "storeId": "rival-ca",
-      "name": "Rival Boxing Canada",
-      "domain": "rivalboxing.ca",
-      "country": "CA",
-      "currency": "CAD",
+      "storeId": "rival-us",
+      "name": "Rival Boxing USA",
+      "domain": "rivalboxing.us",
+      "country": "US",
+      "currency": "USD",
       "type": "brand",
-      "totalGloves": 38,
-      "inStockGloves": 38,
-      "participatesInComparisons": 34,
-      "uniqueComparisonsEnabled": 6,
-      "bestPriceCount": 34
+      "totalGloves": 44,
+      "inStockGloves": 43,
+      "participatesInComparisons": 35,
+      "uniqueComparisonsEnabled": 7,
+      "bestPriceCount": 2
     },
     {
       "storeId": "superexportshop",
@@ -208,6 +195,19 @@
       "inStockGloves": 326,
       "participatesInComparisons": 33,
       "uniqueComparisonsEnabled": 13,
+      "bestPriceCount": 33
+    },
+    {
+      "storeId": "rival-ca",
+      "name": "Rival Boxing Canada",
+      "domain": "rivalboxing.ca",
+      "country": "CA",
+      "currency": "CAD",
+      "type": "brand",
+      "totalGloves": 38,
+      "inStockGloves": 38,
+      "participatesInComparisons": 33,
+      "uniqueComparisonsEnabled": 5,
       "bestPriceCount": 33
     },
     {
@@ -246,7 +246,7 @@
       "totalGloves": 82,
       "inStockGloves": 82,
       "participatesInComparisons": 30,
-      "uniqueComparisonsEnabled": 9,
+      "uniqueComparisonsEnabled": 8,
       "bestPriceCount": 8
     },
     {
@@ -325,7 +325,7 @@
       "inStockGloves": 27,
       "participatesInComparisons": 18,
       "uniqueComparisonsEnabled": 16,
-      "bestPriceCount": 8
+      "bestPriceCount": 11
     },
     {
       "storeId": "strikingsupply",
@@ -517,7 +517,7 @@
       "currency": "EUR",
       "type": "brand",
       "totalGloves": 154,
-      "inStockGloves": 147,
+      "inStockGloves": 148,
       "participatesInComparisons": 1,
       "uniqueComparisonsEnabled": 0,
       "bestPriceCount": 0
