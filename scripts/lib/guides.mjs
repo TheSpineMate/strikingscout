@@ -80,10 +80,16 @@ export function buildGuides(catalog, config) {
       readingMinutes: 4,
       shortSummary: '8 oz to 18 oz weight chart',
       summary: 'Pick the right ounce weight for bags, pads, or sparring without guessing, and see why one pair cannot do everything forever.',
+      faqs: [
+        ['What ounce boxing gloves should I buy for sparring?', 'Almost every boxing and Muay Thai gym requires 16 oz gloves for adult sparring (or 18 oz over 95 kg / 210 lbs) so the knuckle foam stays soft enough to protect training partners.'],
+        ['Can I use my sparring gloves on the heavy bag?', 'Avoid it once you spar regularly. Heavy bag rounds pack down foam quickly, making even 16 oz gloves feel rock-hard in sparring. Run a dedicated 10-12 oz pair for bags and pads.'],
+        ['Should I measure glove fit with hand wraps on?', 'Yes. Always try gloves on over standard 180-inch (4.5 m) hand wraps, as bare-hand sizing runs misleadingly loose.']
+      ],
       bodyHtml: `
         <p class="guide-lead">
-          Boxing and Muay Thai gloves are sized by <strong>weight in ounces (oz)</strong>, not S, M, or L. More ounces simply means thicker padding over your knuckles. Lighter gloves feel faster on pads, while heavier 16 oz gloves keep you and your sparring partners out of trouble.
+          Boxing and Muay Thai gloves are sized by <strong>weight in ounces (oz)</strong>, not S, M, or L. More ounces simply means thicker padding over your knuckles. Dial in your body weight and gym session in our 3D oz calculator below.
         </p>
+        <div data-guide-lab="striking-oz-calc"></div>
         ${totalModels > 0 ? `<p class="guide-stat-callout">Live catalog check: we currently track <strong>${totalModels} glove models</strong> (${totalCompared} in stock at 2+ shops) across <strong>${storeCount} fight shops</strong>.</p>` : ''}
 
         <h2>Quick Weight Chart by Gym Use</h2>
@@ -163,10 +169,16 @@ export function buildGuides(catalog, config) {
       readingMinutes: 4,
       shortSummary: 'Cuff flex, clinch & padding cuts',
       summary: 'Why boxing cuffs lock your wrist stiff, why Thai cuffs bend for the clinch, and which hybrid gloves work well for both classes.',
+      faqs: [
+        ['Can I use boxing gloves in a Muay Thai class?', 'Yes for beginner drills and bag work. Once you clinch and catch body kicks regularly, a shorter Thai cuff and flatter palm make grabbing necks and trapping legs noticeably easier.'],
+        ['Why do Muay Thai gloves have padding on the outer edge?', 'Thai gloves distribute extra foam across the back of the hand and outer cuff so blocking roundhouse kicks and knees does not bruise your hands.'],
+        ['What is a Mexican-Thai hybrid glove?', 'Hybrids like the Fairtex BGV9, Primo Emblem, or Boon Compact combine longer wrist support with flexible Thai palm articulation for fighters training both boxing and Muay Thai.']
+      ],
       bodyHtml: `
         <p class="guide-lead">
-          For your first couple of months in beginner classes, either <a href="/boxing-gloves/">boxing gloves</a> or <a href="/muay-thai-gloves/">Muay Thai gloves</a> will get the job done. Once you start clinching, catching kicks, or throwing hard combinations, you feel three real differences right away.
+          For your first couple of months in beginner classes, either <a href="/boxing-gloves/">boxing gloves</a> or <a href="/muay-thai-gloves/">Muay Thai gloves</a> will get the job done. Inspect the cuff length, palm hinge, and kick-blocking foam in our interactive 3D anatomy viewer below.
         </p>
+        <div data-guide-lab="striking-cut-3d"></div>
 
         <h2>1. Wrist Cuff: Locked Stiff vs. Built to Clinch</h2>
         <p>
@@ -204,10 +216,16 @@ export function buildGuides(catalog, config) {
       readingMinutes: 4,
       shortSummary: 'Straps vs. laces & shell durability',
       summary: 'When laces are worth the hassle, why modern microfiber rivals cowhide, and how to stop your gloves smelling awful.',
+      faqs: [
+        ['Is real leather better than pro microfiber for boxing gloves?', 'Full-grain cowhide lasts 2 to 4 years and molds to your fist, while pro microfiber (Fairtex BGV14, Rival, Primo) feels broken-in on day one, absorbs less sweat, and dries faster.'],
+        ['Are lace-up gloves practical if I train alone?', 'Yes if you pair them with $15 elastic lace-to-velcro converters, giving you lace-up wrist security with 3-second solo on/off convenience.'],
+        ['How do I stop boxing gloves from smelling?', 'Unzip your gym bag immediately after class, open the cuffs with cedar inserts or a fan, and wash your 180-inch hand wraps after every session.']
+      ],
       bodyHtml: `
         <p class="guide-lead">
-          Two things explain most of the price jump from a $60 starter glove to a $200 pro pair: <strong>how it closes at the wrist</strong> (Velcro vs. laces) and <strong>what the shell is made of</strong> (cheap PU, pro microfiber, or real leather).
+          Two things explain most of the price jump from a $60 starter glove to a $200 pro pair: <strong>how it closes at the wrist</strong> (Velcro vs. laces) and <strong>what the shell is made of</strong> (cheap PU, pro microfiber, or real leather). Estimate your glove lifespan below.
         </p>
+        <div data-guide-lab="striking-durability-lab"></div>
 
         <h2>Velcro vs. Lace-Up</h2>
         <div class="table-wrap">
