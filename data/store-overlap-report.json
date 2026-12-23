@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:49:34.788Z",
+  "generatedAt": "2026-12-23T21:22:00.814Z",
   "totalComparedProducts": 377,
   "stores": [
     {
@@ -26,7 +26,7 @@
       "inStockGloves": 429,
       "participatesInComparisons": 106,
       "uniqueComparisonsEnabled": 48,
-      "bestPriceCount": 42
+      "bestPriceCount": 41
     },
     {
       "storeId": "combatarena",
@@ -49,7 +49,7 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 226,
-      "inStockGloves": 163,
+      "inStockGloves": 164,
       "participatesInComparisons": 73,
       "uniqueComparisonsEnabled": 35,
       "bestPriceCount": 28
@@ -75,7 +75,7 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 504,
-      "inStockGloves": 255,
+      "inStockGloves": 254,
       "participatesInComparisons": 65,
       "uniqueComparisonsEnabled": 25,
       "bestPriceCount": 22
@@ -104,7 +104,7 @@
       "inStockGloves": 223,
       "participatesInComparisons": 45,
       "uniqueComparisonsEnabled": 22,
-      "bestPriceCount": 29
+      "bestPriceCount": 30
     },
     {
       "storeId": "muaythailand",
