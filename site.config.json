@@ -17,7 +17,7 @@
   "contactEmail": "sunspineia@gmail.com",
   "impactVerification": "",
   "cfAnalyticsToken": "bdcafe1e88af4219aa1ca7efa9eb9597",
-  "communityApiUrl": "",
+  "communityApiUrl": "https://scout-community.sunspineia.workers.dev",
   "categories": [
     {
       "id": "boxing-gloves",
