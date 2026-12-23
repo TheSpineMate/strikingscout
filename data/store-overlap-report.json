@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T04:49:30.161Z",
+  "generatedAt": "2026-12-23T11:31:01.780Z",
   "totalComparedProducts": 378,
   "stores": [
     {
@@ -25,7 +25,7 @@
       "totalGloves": 869,
       "inStockGloves": 429,
       "participatesInComparisons": 106,
-      "uniqueComparisonsEnabled": 48,
+      "uniqueComparisonsEnabled": 49,
       "bestPriceCount": 33
     },
     {
@@ -51,7 +51,7 @@
       "totalGloves": 226,
       "inStockGloves": 163,
       "participatesInComparisons": 73,
-      "uniqueComparisonsEnabled": 35,
+      "uniqueComparisonsEnabled": 36,
       "bestPriceCount": 27
     },
     {
@@ -75,10 +75,10 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 505,
-      "inStockGloves": 254,
-      "participatesInComparisons": 66,
+      "inStockGloves": 255,
+      "participatesInComparisons": 65,
       "uniqueComparisonsEnabled": 26,
-      "bestPriceCount": 22
+      "bestPriceCount": 21
     },
     {
       "storeId": "fight-trade",
@@ -140,7 +140,7 @@
       "currency": "GBP",
       "type": "brand",
       "totalGloves": 547,
-      "inStockGloves": 242,
+      "inStockGloves": 241,
       "participatesInComparisons": 41,
       "uniqueComparisonsEnabled": 19,
       "bestPriceCount": 3
