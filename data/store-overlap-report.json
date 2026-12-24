@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T11:31:26.611Z",
-  "totalComparedProducts": 377,
+  "generatedAt": "2026-12-24T16:49:45.666Z",
+  "totalComparedProducts": 379,
   "stores": [
     {
       "storeId": "thefightfactory",
@@ -23,10 +23,10 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 869,
-      "inStockGloves": 428,
-      "participatesInComparisons": 106,
-      "uniqueComparisonsEnabled": 49,
-      "bestPriceCount": 41
+      "inStockGloves": 427,
+      "participatesInComparisons": 107,
+      "uniqueComparisonsEnabled": 48,
+      "bestPriceCount": 35
     },
     {
       "storeId": "combatarena",
@@ -36,10 +36,10 @@
       "currency": "EUR",
       "type": "retailer",
       "totalGloves": 435,
-      "inStockGloves": 364,
-      "participatesInComparisons": 97,
-      "uniqueComparisonsEnabled": 28,
-      "bestPriceCount": 24
+      "inStockGloves": 370,
+      "participatesInComparisons": 100,
+      "uniqueComparisonsEnabled": 29,
+      "bestPriceCount": 27
     },
     {
       "storeId": "boxfituk",
@@ -75,10 +75,10 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 505,
-      "inStockGloves": 254,
-      "participatesInComparisons": 65,
-      "uniqueComparisonsEnabled": 25,
-      "bestPriceCount": 22
+      "inStockGloves": 256,
+      "participatesInComparisons": 66,
+      "uniqueComparisonsEnabled": 26,
+      "bestPriceCount": 23
     },
     {
       "storeId": "fight-trade",
@@ -103,8 +103,8 @@
       "totalGloves": 223,
       "inStockGloves": 223,
       "participatesInComparisons": 45,
-      "uniqueComparisonsEnabled": 22,
-      "bestPriceCount": 28
+      "uniqueComparisonsEnabled": 20,
+      "bestPriceCount": 24
     },
     {
       "storeId": "muaythailand",
@@ -140,10 +140,10 @@
       "currency": "GBP",
       "type": "brand",
       "totalGloves": 547,
-      "inStockGloves": 240,
-      "participatesInComparisons": 40,
-      "uniqueComparisonsEnabled": 19,
-      "bestPriceCount": 9
+      "inStockGloves": 238,
+      "participatesInComparisons": 41,
+      "uniqueComparisonsEnabled": 18,
+      "bestPriceCount": 10
     },
     {
       "storeId": "rival-au",
@@ -325,7 +325,7 @@
       "inStockGloves": 27,
       "participatesInComparisons": 18,
       "uniqueComparisonsEnabled": 16,
-      "bestPriceCount": 11
+      "bestPriceCount": 9
     },
     {
       "storeId": "strikingsupply",
@@ -403,7 +403,7 @@
       "inStockGloves": 75,
       "participatesInComparisons": 9,
       "uniqueComparisonsEnabled": 1,
-      "bestPriceCount": 5
+      "bestPriceCount": 2
     },
     {
       "storeId": "engageind",
@@ -517,7 +517,7 @@
       "currency": "EUR",
       "type": "brand",
       "totalGloves": 154,
-      "inStockGloves": 148,
+      "inStockGloves": 147,
       "participatesInComparisons": 1,
       "uniqueComparisonsEnabled": 0,
       "bestPriceCount": 0
