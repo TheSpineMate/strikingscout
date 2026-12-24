@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T16:49:45.666Z",
-  "totalComparedProducts": 379,
+  "generatedAt": "2026-12-24T21:20:03.382Z",
+  "totalComparedProducts": 378,
   "stores": [
     {
       "storeId": "thefightfactory",
@@ -39,7 +39,7 @@
       "inStockGloves": 370,
       "participatesInComparisons": 100,
       "uniqueComparisonsEnabled": 29,
-      "bestPriceCount": 27
+      "bestPriceCount": 32
     },
     {
       "storeId": "boxfituk",
@@ -88,9 +88,9 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 251,
-      "inStockGloves": 239,
-      "participatesInComparisons": 59,
-      "uniqueComparisonsEnabled": 18,
+      "inStockGloves": 238,
+      "participatesInComparisons": 58,
+      "uniqueComparisonsEnabled": 17,
       "bestPriceCount": 22
     },
     {
@@ -130,7 +130,7 @@
       "inStockGloves": 75,
       "participatesInComparisons": 41,
       "uniqueComparisonsEnabled": 20,
-      "bestPriceCount": 23
+      "bestPriceCount": 20
     },
     {
       "storeId": "venum-uk",
@@ -231,7 +231,7 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 101,
-      "inStockGloves": 41,
+      "inStockGloves": 40,
       "participatesInComparisons": 31,
       "uniqueComparisonsEnabled": 7,
       "bestPriceCount": 8
@@ -247,7 +247,7 @@
       "inStockGloves": 82,
       "participatesInComparisons": 30,
       "uniqueComparisonsEnabled": 8,
-      "bestPriceCount": 8
+      "bestPriceCount": 6
     },
     {
       "storeId": "mmawarehouse",
@@ -263,19 +263,6 @@
       "bestPriceCount": 4
     },
     {
-      "storeId": "titleboxing",
-      "name": "TITLE Boxing",
-      "domain": "titleboxing.com",
-      "country": "US",
-      "currency": "USD",
-      "type": "retailer",
-      "totalGloves": 154,
-      "inStockGloves": 148,
-      "participatesInComparisons": 29,
-      "uniqueComparisonsEnabled": 8,
-      "bestPriceCount": 8
-    },
-    {
       "storeId": "classicfightshop",
       "name": "Classic Fight Shop",
       "domain": "classicfightshop.com",
@@ -287,6 +274,19 @@
       "participatesInComparisons": 28,
       "uniqueComparisonsEnabled": 8,
       "bestPriceCount": 21
+    },
+    {
+      "storeId": "titleboxing",
+      "name": "TITLE Boxing",
+      "domain": "titleboxing.com",
+      "country": "US",
+      "currency": "USD",
+      "type": "retailer",
+      "totalGloves": 154,
+      "inStockGloves": 148,
+      "participatesInComparisons": 28,
+      "uniqueComparisonsEnabled": 7,
+      "bestPriceCount": 7
     },
     {
       "storeId": "rival-eu",
