@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T04:49:40.179Z",
+  "generatedAt": "2026-12-24T11:31:26.611Z",
   "totalComparedProducts": 377,
   "stores": [
     {
@@ -10,8 +10,8 @@
       "currency": "AUD",
       "type": "retailer",
       "totalGloves": 484,
-      "inStockGloves": 397,
-      "participatesInComparisons": 122,
+      "inStockGloves": 395,
+      "participatesInComparisons": 121,
       "uniqueComparisonsEnabled": 59,
       "bestPriceCount": 26
     },
@@ -23,9 +23,9 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 869,
-      "inStockGloves": 429,
+      "inStockGloves": 428,
       "participatesInComparisons": 106,
-      "uniqueComparisonsEnabled": 48,
+      "uniqueComparisonsEnabled": 49,
       "bestPriceCount": 41
     },
     {
@@ -38,7 +38,7 @@
       "totalGloves": 435,
       "inStockGloves": 364,
       "participatesInComparisons": 97,
-      "uniqueComparisonsEnabled": 27,
+      "uniqueComparisonsEnabled": 28,
       "bestPriceCount": 24
     },
     {
@@ -74,7 +74,7 @@
       "country": "GB",
       "currency": "GBP",
       "type": "retailer",
-      "totalGloves": 504,
+      "totalGloves": 505,
       "inStockGloves": 254,
       "participatesInComparisons": 65,
       "uniqueComparisonsEnabled": 25,
@@ -104,7 +104,7 @@
       "inStockGloves": 223,
       "participatesInComparisons": 45,
       "uniqueComparisonsEnabled": 22,
-      "bestPriceCount": 29
+      "bestPriceCount": 28
     },
     {
       "storeId": "muaythailand",
@@ -140,10 +140,10 @@
       "currency": "GBP",
       "type": "brand",
       "totalGloves": 547,
-      "inStockGloves": 241,
-      "participatesInComparisons": 41,
+      "inStockGloves": 240,
+      "participatesInComparisons": 40,
       "uniqueComparisonsEnabled": 19,
-      "bestPriceCount": 8
+      "bestPriceCount": 9
     },
     {
       "storeId": "rival-au",
@@ -192,7 +192,7 @@
       "currency": "THB",
       "type": "retailer",
       "totalGloves": 357,
-      "inStockGloves": 326,
+      "inStockGloves": 328,
       "participatesInComparisons": 33,
       "uniqueComparisonsEnabled": 13,
       "bestPriceCount": 33
@@ -478,7 +478,7 @@
       "currency": "USD",
       "type": "brand",
       "totalGloves": 29,
-      "inStockGloves": 29,
+      "inStockGloves": 28,
       "participatesInComparisons": 3,
       "uniqueComparisonsEnabled": 3,
       "bestPriceCount": 3
