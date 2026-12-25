@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:34:30.839Z",
+  "generatedAt": "2026-12-25T16:49:33.532Z",
   "totalComparedProducts": 378,
   "stores": [
     {
@@ -13,7 +13,7 @@
       "inStockGloves": 394,
       "participatesInComparisons": 121,
       "uniqueComparisonsEnabled": 59,
-      "bestPriceCount": 26
+      "bestPriceCount": 27
     },
     {
       "storeId": "made4fighters",
@@ -23,7 +23,7 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 869,
-      "inStockGloves": 427,
+      "inStockGloves": 426,
       "participatesInComparisons": 107,
       "uniqueComparisonsEnabled": 48,
       "bestPriceCount": 35
@@ -273,7 +273,7 @@
       "inStockGloves": 45,
       "participatesInComparisons": 28,
       "uniqueComparisonsEnabled": 8,
-      "bestPriceCount": 21
+      "bestPriceCount": 20
     },
     {
       "storeId": "titleboxing",
@@ -517,7 +517,7 @@
       "currency": "EUR",
       "type": "brand",
       "totalGloves": 154,
-      "inStockGloves": 147,
+      "inStockGloves": 146,
       "participatesInComparisons": 1,
       "uniqueComparisonsEnabled": 0,
       "bestPriceCount": 0
