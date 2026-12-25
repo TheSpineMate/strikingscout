@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T04:49:31.472Z",
+  "generatedAt": "2026-12-25T11:34:30.839Z",
   "totalComparedProducts": 378,
   "stores": [
     {
@@ -62,7 +62,7 @@
       "currency": "AUD",
       "type": "retailer",
       "totalGloves": 414,
-      "inStockGloves": 314,
+      "inStockGloves": 313,
       "participatesInComparisons": 70,
       "uniqueComparisonsEnabled": 25,
       "bestPriceCount": 30
@@ -88,7 +88,7 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 251,
-      "inStockGloves": 238,
+      "inStockGloves": 237,
       "participatesInComparisons": 58,
       "uniqueComparisonsEnabled": 17,
       "bestPriceCount": 22
@@ -101,10 +101,10 @@
       "currency": "USD",
       "type": "brand",
       "totalGloves": 223,
-      "inStockGloves": 222,
+      "inStockGloves": 221,
       "participatesInComparisons": 45,
       "uniqueComparisonsEnabled": 20,
-      "bestPriceCount": 23
+      "bestPriceCount": 24
     },
     {
       "storeId": "muaythailand",
@@ -140,10 +140,10 @@
       "currency": "GBP",
       "type": "brand",
       "totalGloves": 547,
-      "inStockGloves": 244,
+      "inStockGloves": 241,
       "participatesInComparisons": 41,
       "uniqueComparisonsEnabled": 18,
-      "bestPriceCount": 11
+      "bestPriceCount": 10
     },
     {
       "storeId": "rival-au",
@@ -217,8 +217,8 @@
       "country": "US",
       "currency": "USD",
       "type": "retailer",
-      "totalGloves": 234,
-      "inStockGloves": 198,
+      "totalGloves": 237,
+      "inStockGloves": 201,
       "participatesInComparisons": 32,
       "uniqueComparisonsEnabled": 13,
       "bestPriceCount": 8

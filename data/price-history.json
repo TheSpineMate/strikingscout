@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-06",
-  "updatedAt": "2026-12-25T04:49:31.860Z",
+  "updatedAt": "2026-12-25T11:34:31.277Z",
   "products": {
     "fairtex-bgv1": [
       {
@@ -15765,7 +15765,7 @@
       },
       {
         "d": "2026-12-25",
-        "p": 49.17
+        "p": 54.99
       }
     ],
     "venum-pro-shield": [
@@ -146182,6 +146182,48 @@
       {
         "d": "2026-12-25",
         "p": 245
+      }
+    ],
+    "brothers-fight-co-achilles-assassin-lace-up": [
+      {
+        "d": "2026-12-25",
+        "p": 215
+      }
+    ],
+    "brothers-fight-co-achilles-blood-oath-lace-up": [
+      {
+        "d": "2026-12-25",
+        "p": 215
+      }
+    ],
+    "brothers-fight-co-blood-brothers-immortal-lace-up": [
+      {
+        "d": "2026-12-25",
+        "p": 245
+      }
+    ],
+    "brothers-fight-co-immortal-king-last-stand-lace-up": [
+      {
+        "d": "2026-12-25",
+        "p": 245
+      }
+    ],
+    "brothers-fight-co-bloodsport-kuzuri-lace-up": [
+      {
+        "d": "2026-12-25",
+        "p": 200
+      }
+    ],
+    "brothers-fight-co-doomsday-kuzuri-lace-up": [
+      {
+        "d": "2026-12-25",
+        "p": 200
+      }
+    ],
+    "brothers-fight-co-bite-frost-kuzuri-lace-up": [
+      {
+        "d": "2026-12-25",
+        "p": 200
       }
     ]
   }
