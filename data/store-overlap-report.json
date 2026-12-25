@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:49:33.532Z",
+  "generatedAt": "2026-12-25T21:21:28.939Z",
   "totalComparedProducts": 378,
   "stores": [
     {
@@ -62,10 +62,10 @@
       "currency": "AUD",
       "type": "retailer",
       "totalGloves": 414,
-      "inStockGloves": 313,
+      "inStockGloves": 312,
       "participatesInComparisons": 70,
       "uniqueComparisonsEnabled": 25,
-      "bestPriceCount": 30
+      "bestPriceCount": 23
     },
     {
       "storeId": "fightequipmentuk",
