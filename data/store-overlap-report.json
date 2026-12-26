@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T11:00:48.390Z",
-  "totalComparedProducts": 378,
+  "generatedAt": "2026-12-26T16:49:23.669Z",
+  "totalComparedProducts": 377,
   "stores": [
     {
       "storeId": "thefightfactory",
@@ -23,8 +23,8 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 869,
-      "inStockGloves": 425,
-      "participatesInComparisons": 107,
+      "inStockGloves": 422,
+      "participatesInComparisons": 106,
       "uniqueComparisonsEnabled": 48,
       "bestPriceCount": 34
     },
@@ -36,10 +36,10 @@
       "currency": "EUR",
       "type": "retailer",
       "totalGloves": 435,
-      "inStockGloves": 370,
-      "participatesInComparisons": 100,
-      "uniqueComparisonsEnabled": 29,
-      "bestPriceCount": 29
+      "inStockGloves": 369,
+      "participatesInComparisons": 99,
+      "uniqueComparisonsEnabled": 28,
+      "bestPriceCount": 28
     },
     {
       "storeId": "boxfituk",
@@ -50,8 +50,8 @@
       "type": "retailer",
       "totalGloves": 226,
       "inStockGloves": 164,
-      "participatesInComparisons": 73,
-      "uniqueComparisonsEnabled": 35,
+      "participatesInComparisons": 72,
+      "uniqueComparisonsEnabled": 34,
       "bestPriceCount": 28
     },
     {
@@ -62,7 +62,7 @@
       "currency": "AUD",
       "type": "retailer",
       "totalGloves": 413,
-      "inStockGloves": 301,
+      "inStockGloves": 299,
       "participatesInComparisons": 70,
       "uniqueComparisonsEnabled": 25,
       "bestPriceCount": 23
@@ -75,7 +75,7 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 505,
-      "inStockGloves": 256,
+      "inStockGloves": 255,
       "participatesInComparisons": 66,
       "uniqueComparisonsEnabled": 26,
       "bestPriceCount": 23
@@ -88,8 +88,8 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 251,
-      "inStockGloves": 237,
-      "participatesInComparisons": 58,
+      "inStockGloves": 236,
+      "participatesInComparisons": 57,
       "uniqueComparisonsEnabled": 17,
       "bestPriceCount": 22
     },
@@ -140,7 +140,7 @@
       "currency": "GBP",
       "type": "brand",
       "totalGloves": 547,
-      "inStockGloves": 240,
+      "inStockGloves": 239,
       "participatesInComparisons": 41,
       "uniqueComparisonsEnabled": 18,
       "bestPriceCount": 12
@@ -309,7 +309,7 @@
       "currency": "EUR",
       "type": "retailer",
       "totalGloves": 270,
-      "inStockGloves": 182,
+      "inStockGloves": 181,
       "participatesInComparisons": 22,
       "uniqueComparisonsEnabled": 6,
       "bestPriceCount": 3
