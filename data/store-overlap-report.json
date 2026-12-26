@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T04:49:31.145Z",
+  "generatedAt": "2026-12-26T11:00:48.390Z",
   "totalComparedProducts": 378,
   "stores": [
     {
@@ -10,10 +10,10 @@
       "currency": "AUD",
       "type": "retailer",
       "totalGloves": 483,
-      "inStockGloves": 393,
+      "inStockGloves": 392,
       "participatesInComparisons": 121,
       "uniqueComparisonsEnabled": 59,
-      "bestPriceCount": 27
+      "bestPriceCount": 29
     },
     {
       "storeId": "made4fighters",
@@ -39,7 +39,7 @@
       "inStockGloves": 370,
       "participatesInComparisons": 100,
       "uniqueComparisonsEnabled": 29,
-      "bestPriceCount": 31
+      "bestPriceCount": 29
     },
     {
       "storeId": "boxfituk",
@@ -62,7 +62,7 @@
       "currency": "AUD",
       "type": "retailer",
       "totalGloves": 413,
-      "inStockGloves": 303,
+      "inStockGloves": 301,
       "participatesInComparisons": 70,
       "uniqueComparisonsEnabled": 25,
       "bestPriceCount": 23
