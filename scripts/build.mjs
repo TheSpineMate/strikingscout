@@ -28,6 +28,7 @@ import {
   buildProductReviewSchema,
   renderCommunitySection,
   renderNewsletterBand,
+  injectGuideNewsletter,
   renderPrivacyCommunitySection
 } from './lib/community.mjs';
 
@@ -719,7 +720,7 @@ function renderLayout({
     </div>
   </div>
 
-  ${renderNewsletterBand({ siteId: 'strikingscout', siteName: config.siteName, sportLabel: 'boxing and Muay Thai glove', apiUrl: config.communityApiUrl || '', hasZones: true })}
+  ${urlPath === '/' ? '' : renderNewsletterBand({ siteId: 'strikingscout', siteName: config.siteName, sportLabel: 'boxing and Muay Thai glove', apiUrl: config.communityApiUrl || '', hasZones: true })}
 
   <footer class="site-footer">
     <div class="container">
@@ -1044,6 +1045,8 @@ export function buildSite(options = {}) {
         </div>
       </div>
     </section>` : ''}
+
+    ${renderNewsletterBand({ siteId: 'strikingscout', siteName: config.siteName, sportLabel: 'boxing and Muay Thai glove', apiUrl: config.communityApiUrl || '', hasZones: true, variant: 'home' })}
 
     <section class="craft-section" aria-label="How StrikingScout works">
       <div class="container">
@@ -1785,6 +1788,7 @@ export function buildSite(options = {}) {
         <h1>Live Glove Deals</h1>
         ${renderStatPills(dealsProducts.length, dealsComparedCount, dealsMinUsd, defaultCur, ratesData)}
       </div>
+      ${renderNewsletterBand({ siteId: 'strikingscout', siteName: config.siteName, sportLabel: 'boxing and Muay Thai glove', apiUrl: config.communityApiUrl || '', hasZones: true, variant: 'deals' })}
       ${renderFilterBar(dealsProducts)}
       ${dealsProducts.length > 0
         ? `<div class="product-grid" data-product-grid>${dealsProducts.map((p, idx) => renderProductCard(p, cardOpts({ priority: idx < 2 }))).join('')}</div>`
@@ -1865,7 +1869,7 @@ export function buildSite(options = {}) {
         <article class="prose-card" style="margin-top:0.75rem">
           <div style="font-size:0.78rem;font-weight:700;color:var(--emerald);text-transform:uppercase">${g.readingMinutes} Min Read · Interactive 3D Gym Guide</div>
           <h1 style="margin:0.35rem 0 1rem;font-size:clamp(1.5rem,2.6vw,2.05rem)">${escapeHtml(g.title)}</h1>
-          ${g.bodyHtml}
+          ${injectGuideNewsletter(g.bodyHtml, renderNewsletterBand({ siteId: 'strikingscout', siteName: config.siteName, sportLabel: 'boxing and Muay Thai glove', apiUrl: config.communityApiUrl || '', hasZones: true, variant: 'guide' }))}
           ${gFaqHtml}
         </article>
       </div>`;

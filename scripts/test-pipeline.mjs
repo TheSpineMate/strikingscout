@@ -697,12 +697,16 @@ async function runTests() {
     assert.ok(!emojiRegex.test(hContent), `Generated HTML ${path.relative(tempDist, htmlFile)} must contain ZERO emojis`);
   }
 
+  const srcCssBuf = fs.readFileSync(path.join(ROOT_DIR, 'src', 'style.css'));
+  const srcJsBuf = fs.readFileSync(path.join(ROOT_DIR, 'src', 'app.js'));
+  const srcGzipTotal = zlib.gzipSync(srcCssBuf).length + zlib.gzipSync(srcJsBuf).length;
   const cssBuf = fs.readFileSync(path.join(tempDist, 'assets', 'style.css'));
   const jsBuf = fs.readFileSync(path.join(tempDist, 'assets', 'app.js'));
   const rawTotal = cssBuf.length + jsBuf.length;
   const gzipTotal = zlib.gzipSync(cssBuf).length + zlib.gzipSync(jsBuf).length;
-  console.log(`       Bundle weight: raw = ${(rawTotal / 1024).toFixed(1)} KB | gzipped = ${(gzipTotal / 1024).toFixed(1)} KB`);
-  assert.ok(gzipTotal < 25 * 1024 && rawTotal < 60 * 1024, `style.css + app.js must remain < 25 KB gzipped & < 60 KB raw, got ${rawTotal} / ${gzipTotal}`);
+  console.log(`       Bundle weight: src gzip = ${(srcGzipTotal / 1024).toFixed(2)} KB | dist raw = ${(rawTotal / 1024).toFixed(1)} KB | dist gzip = ${(gzipTotal / 1024).toFixed(2)} KB`);
+  assert.ok(srcGzipTotal < 15 * 1024, `src/style.css + src/app.js must be < 15.0 KB gzipped, got ${srcGzipTotal}`);
+  assert.ok(gzipTotal < 15 * 1024 && rawTotal < 60 * 1024, `style.css + app.js must remain < 15.0 KB gzipped & < 60 KB raw, got ${rawTotal} / ${gzipTotal}`);
 
   const externalDealLinks = [...bgv1Html.matchAll(/<a\s+[^>]*href="https?:\/\/[^"]+"[^>]*>/gi)].map((m) => m[0]);
   assert.ok(externalDealLinks.length >= 3);
