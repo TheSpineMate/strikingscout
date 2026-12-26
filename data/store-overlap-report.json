@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:21:28.939Z",
+  "generatedAt": "2026-12-26T04:49:31.145Z",
   "totalComparedProducts": 378,
   "stores": [
     {
@@ -9,8 +9,8 @@
       "country": "AU",
       "currency": "AUD",
       "type": "retailer",
-      "totalGloves": 484,
-      "inStockGloves": 394,
+      "totalGloves": 483,
+      "inStockGloves": 393,
       "participatesInComparisons": 121,
       "uniqueComparisonsEnabled": 59,
       "bestPriceCount": 27
@@ -23,10 +23,10 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 869,
-      "inStockGloves": 426,
+      "inStockGloves": 425,
       "participatesInComparisons": 107,
       "uniqueComparisonsEnabled": 48,
-      "bestPriceCount": 35
+      "bestPriceCount": 34
     },
     {
       "storeId": "combatarena",
@@ -39,7 +39,7 @@
       "inStockGloves": 370,
       "participatesInComparisons": 100,
       "uniqueComparisonsEnabled": 29,
-      "bestPriceCount": 32
+      "bestPriceCount": 31
     },
     {
       "storeId": "boxfituk",
@@ -61,8 +61,8 @@
       "country": "AU",
       "currency": "AUD",
       "type": "retailer",
-      "totalGloves": 414,
-      "inStockGloves": 312,
+      "totalGloves": 413,
+      "inStockGloves": 303,
       "participatesInComparisons": 70,
       "uniqueComparisonsEnabled": 25,
       "bestPriceCount": 23
@@ -140,10 +140,10 @@
       "currency": "GBP",
       "type": "brand",
       "totalGloves": 547,
-      "inStockGloves": 241,
+      "inStockGloves": 240,
       "participatesInComparisons": 41,
       "uniqueComparisonsEnabled": 18,
-      "bestPriceCount": 10
+      "bestPriceCount": 12
     },
     {
       "storeId": "rival-au",
