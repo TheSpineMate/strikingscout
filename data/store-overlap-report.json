@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T04:49:38.442Z",
+  "generatedAt": "2026-12-27T11:12:26.351Z",
   "totalComparedProducts": 377,
   "stores": [
     {
@@ -65,7 +65,7 @@
       "inStockGloves": 297,
       "participatesInComparisons": 70,
       "uniqueComparisonsEnabled": 25,
-      "bestPriceCount": 23
+      "bestPriceCount": 30
     },
     {
       "storeId": "fightequipmentuk",
@@ -75,7 +75,7 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 505,
-      "inStockGloves": 255,
+      "inStockGloves": 254,
       "participatesInComparisons": 66,
       "uniqueComparisonsEnabled": 26,
       "bestPriceCount": 23
@@ -218,7 +218,7 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 237,
-      "inStockGloves": 200,
+      "inStockGloves": 199,
       "participatesInComparisons": 32,
       "uniqueComparisonsEnabled": 13,
       "bestPriceCount": 8
@@ -517,7 +517,7 @@
       "currency": "EUR",
       "type": "brand",
       "totalGloves": 154,
-      "inStockGloves": 145,
+      "inStockGloves": 144,
       "participatesInComparisons": 1,
       "uniqueComparisonsEnabled": 0,
       "bestPriceCount": 0
