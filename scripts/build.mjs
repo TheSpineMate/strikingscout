@@ -31,6 +31,7 @@ import {
   injectGuideNewsletter,
   renderPrivacyCommunitySection
 } from './lib/community.mjs';
+import { buildProductCollectionIndex, renderPdpTieredLinks, renderGuideTierHub } from './lib/tiered-links.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DEFAULT_ROOT = path.resolve(__dirname, '..');
@@ -834,6 +835,7 @@ export function buildSite(options = {}) {
   };
 
   const collections = buildCollections(products, config);
+  const productColsBySlug = buildProductCollectionIndex(collections);
   const guides = buildGuides(catalog, config);
 
   const collectionsByCategory = new Map();
@@ -875,6 +877,7 @@ export function buildSite(options = {}) {
       isIndexable
     };
   }).sort((a, b) => b.comparedCount - a.comparedCount || b.totalCount - a.totalCount || a.name.localeCompare(b.name));
+  const indexableBrandsSet = new Set(brandPages.filter((b) => b.isIndexable).map((b) => b.slug));
 
   const dealsProducts = products
     .filter((p) => p.inStock && (p.maxSameColorSavingPct >= 8 || p.maxRetailSalePct >= 10))
@@ -1723,6 +1726,15 @@ export function buildSite(options = {}) {
             ? `<p style="margin:0;font-size:0.87rem;color:var(--ink2)">30-day range (${hist.validDaysCount} daily checks): <strong><span data-price-amount="${hist.low30dUsd}" data-price-currency="USD">${escapeHtml(formatMoney(hist.low30dUsd, 'USD'))}</span></strong> to <strong><span data-price-amount="${hist.high30dUsd}" data-price-currency="USD">${escapeHtml(formatMoney(hist.high30dUsd, 'USD'))}</span></strong>.</p>${renderPriceHistorySvg(hist.points)}`
             : `<p style="margin:0;font-size:0.87rem;color:var(--muted)">30-day low unlocks once ${config.minDaysFor30dLow ?? 7} days of daily checks are logged (${hist.validDaysCount} of ${config.minDaysFor30dLow ?? 7} days since ${escapeHtml(config.historyFloorDate)}).</p>${renderPriceHistorySvg(hist.points)}`}
         </section>
+        ${renderPdpTieredLinks({
+          parentCat,
+          brandName: p.brand,
+          brandSlug: p.brandSlug,
+          brandIsIndexable: indexableBrandsSet.has(p.brandSlug),
+          productCollections: productColsBySlug.get(p.slug) || [],
+          guidePath: p.category === 'muay-thai-gloves' ? '/guides/boxing-vs-muay-thai-gloves/' : '/guides/boxing-glove-size-weight-guide/',
+          guideLabel: p.category === 'muay-thai-gloves' ? '3D Boxing vs. Muay Thai Guide' : '3D Glove Oz Size Calculator'
+        })}
 
         ${related.length > 0 ? `
         <section class="section">
@@ -1870,6 +1882,7 @@ export function buildSite(options = {}) {
           <div style="font-size:0.78rem;font-weight:700;color:var(--emerald);text-transform:uppercase">${g.readingMinutes} Min Read · Interactive 3D Gym Guide</div>
           <h1 style="margin:0.35rem 0 1rem;font-size:clamp(1.5rem,2.6vw,2.05rem)">${escapeHtml(g.title)}</h1>
           ${injectGuideNewsletter(g.bodyHtml, renderNewsletterBand({ siteId: 'strikingscout', siteName: config.siteName, sportLabel: 'boxing and Muay Thai glove', apiUrl: config.communityApiUrl || '', hasZones: true, variant: 'guide' }))}
+          ${renderGuideTierHub({ currentSlug: g.slug, allGuides: guides, categories: config.categories, collections, topBrands: brandPages, chipStyle: 'pill' })}
           ${gFaqHtml}
         </article>
       </div>`;
