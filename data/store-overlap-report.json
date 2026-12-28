@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T13:10:40.883Z",
+  "generatedAt": "2026-12-28T16:49:47.973Z",
   "totalComparedProducts": 376,
   "stores": [
     {
@@ -26,7 +26,7 @@
       "inStockGloves": 420,
       "participatesInComparisons": 105,
       "uniqueComparisonsEnabled": 48,
-      "bestPriceCount": 34
+      "bestPriceCount": 39
     },
     {
       "storeId": "combatarena",
@@ -36,7 +36,7 @@
       "currency": "EUR",
       "type": "retailer",
       "totalGloves": 435,
-      "inStockGloves": 365,
+      "inStockGloves": 368,
       "participatesInComparisons": 98,
       "uniqueComparisonsEnabled": 28,
       "bestPriceCount": 28
@@ -309,7 +309,7 @@
       "currency": "EUR",
       "type": "retailer",
       "totalGloves": 270,
-      "inStockGloves": 181,
+      "inStockGloves": 180,
       "participatesInComparisons": 22,
       "uniqueComparisonsEnabled": 6,
       "bestPriceCount": 3
@@ -325,7 +325,7 @@
       "inStockGloves": 27,
       "participatesInComparisons": 18,
       "uniqueComparisonsEnabled": 16,
-      "bestPriceCount": 9
+      "bestPriceCount": 11
     },
     {
       "storeId": "strikingsupply",
@@ -403,7 +403,7 @@
       "inStockGloves": 75,
       "participatesInComparisons": 9,
       "uniqueComparisonsEnabled": 1,
-      "bestPriceCount": 2
+      "bestPriceCount": 4
     },
     {
       "storeId": "engageind",
