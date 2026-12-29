@@ -143,6 +143,7 @@ export function buildGuides(catalog, config) {
             </tbody>
           </table>
         </div>
+        <p class="guide-caption">Live catalog check: prices and availability verified twice daily across ${storeCount} specialist shops on ${config.siteName}.</p>
 
         <h2>Don't Spar in Your Heavy Bag Gloves</h2>
         <p>
@@ -256,6 +257,7 @@ export function buildGuides(catalog, config) {
             </tbody>
           </table>
         </div>
+        <p class="guide-caption">Live catalog check: prices and availability verified twice daily across ${storeCount} specialist shops on ${config.siteName}.</p>
 
         <h2>Real Leather vs. Microfiber vs. Cheap Synthetic</h2>
         <ul>
