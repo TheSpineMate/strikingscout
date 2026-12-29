@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T04:49:41.014Z",
+  "generatedAt": "2026-12-29T12:35:57.185Z",
   "totalComparedProducts": 376,
   "stores": [
     {
@@ -10,10 +10,10 @@
       "currency": "AUD",
       "type": "retailer",
       "totalGloves": 484,
-      "inStockGloves": 392,
-      "participatesInComparisons": 121,
+      "inStockGloves": 393,
+      "participatesInComparisons": 122,
       "uniqueComparisonsEnabled": 59,
-      "bestPriceCount": 28
+      "bestPriceCount": 29
     },
     {
       "storeId": "made4fighters",
@@ -62,10 +62,10 @@
       "currency": "AUD",
       "type": "retailer",
       "totalGloves": 413,
-      "inStockGloves": 296,
+      "inStockGloves": 298,
       "participatesInComparisons": 70,
       "uniqueComparisonsEnabled": 25,
-      "bestPriceCount": 30
+      "bestPriceCount": 29
     },
     {
       "storeId": "fightequipmentuk",
@@ -75,7 +75,7 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 505,
-      "inStockGloves": 253,
+      "inStockGloves": 252,
       "participatesInComparisons": 65,
       "uniqueComparisonsEnabled": 25,
       "bestPriceCount": 23
@@ -517,7 +517,7 @@
       "currency": "EUR",
       "type": "brand",
       "totalGloves": 154,
-      "inStockGloves": 145,
+      "inStockGloves": 144,
       "participatesInComparisons": 1,
       "uniqueComparisonsEnabled": 0,
       "bestPriceCount": 0
