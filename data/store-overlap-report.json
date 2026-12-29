@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T16:49:47.973Z",
+  "generatedAt": "2026-12-29T00:39:11.249Z",
   "totalComparedProducts": 376,
   "stores": [
     {
@@ -11,8 +11,8 @@
       "type": "retailer",
       "totalGloves": 484,
       "inStockGloves": 392,
-      "participatesInComparisons": 120,
-      "uniqueComparisonsEnabled": 58,
+      "participatesInComparisons": 121,
+      "uniqueComparisonsEnabled": 59,
       "bestPriceCount": 28
     },
     {
@@ -23,10 +23,10 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 869,
-      "inStockGloves": 420,
+      "inStockGloves": 419,
       "participatesInComparisons": 105,
       "uniqueComparisonsEnabled": 48,
-      "bestPriceCount": 39
+      "bestPriceCount": 40
     },
     {
       "storeId": "combatarena",
@@ -39,7 +39,7 @@
       "inStockGloves": 368,
       "participatesInComparisons": 98,
       "uniqueComparisonsEnabled": 28,
-      "bestPriceCount": 28
+      "bestPriceCount": 30
     },
     {
       "storeId": "boxfituk",
@@ -75,9 +75,9 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 505,
-      "inStockGloves": 254,
-      "participatesInComparisons": 66,
-      "uniqueComparisonsEnabled": 26,
+      "inStockGloves": 253,
+      "participatesInComparisons": 65,
+      "uniqueComparisonsEnabled": 25,
       "bestPriceCount": 23
     },
     {
@@ -100,11 +100,11 @@
       "country": "US",
       "currency": "USD",
       "type": "brand",
-      "totalGloves": 223,
-      "inStockGloves": 221,
+      "totalGloves": 225,
+      "inStockGloves": 224,
       "participatesInComparisons": 45,
       "uniqueComparisonsEnabled": 20,
-      "bestPriceCount": 24
+      "bestPriceCount": 25
     },
     {
       "storeId": "muaythailand",
@@ -120,6 +120,19 @@
       "bestPriceCount": 9
     },
     {
+      "storeId": "venum-uk",
+      "name": "Venum UK",
+      "domain": "uk.venum.com",
+      "country": "GB",
+      "currency": "GBP",
+      "type": "brand",
+      "totalGloves": 547,
+      "inStockGloves": 238,
+      "participatesInComparisons": 41,
+      "uniqueComparisonsEnabled": 18,
+      "bestPriceCount": 10
+    },
+    {
       "storeId": "muaythaifightgear",
       "name": "Muay Thai Fight Gear",
       "domain": "muaythaifightgear.com.au",
@@ -128,22 +141,9 @@
       "type": "retailer",
       "totalGloves": 76,
       "inStockGloves": 75,
-      "participatesInComparisons": 41,
-      "uniqueComparisonsEnabled": 20,
-      "bestPriceCount": 20
-    },
-    {
-      "storeId": "venum-uk",
-      "name": "Venum UK",
-      "domain": "uk.venum.com",
-      "country": "GB",
-      "currency": "GBP",
-      "type": "brand",
-      "totalGloves": 547,
-      "inStockGloves": 237,
-      "participatesInComparisons": 41,
-      "uniqueComparisonsEnabled": 18,
-      "bestPriceCount": 12
+      "participatesInComparisons": 40,
+      "uniqueComparisonsEnabled": 19,
+      "bestPriceCount": 19
     },
     {
       "storeId": "rival-au",
@@ -211,19 +211,6 @@
       "bestPriceCount": 33
     },
     {
-      "storeId": "fightersboutique",
-      "name": "Fighters Boutique",
-      "domain": "fightersboutique.com",
-      "country": "US",
-      "currency": "USD",
-      "type": "retailer",
-      "totalGloves": 237,
-      "inStockGloves": 199,
-      "participatesInComparisons": 32,
-      "uniqueComparisonsEnabled": 13,
-      "bestPriceCount": 8
-    },
-    {
       "storeId": "boxupnation",
       "name": "Box-Up Nation",
       "domain": "boxupnation.com",
@@ -231,9 +218,22 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 101,
-      "inStockGloves": 40,
-      "participatesInComparisons": 31,
+      "inStockGloves": 41,
+      "participatesInComparisons": 32,
       "uniqueComparisonsEnabled": 7,
+      "bestPriceCount": 9
+    },
+    {
+      "storeId": "fightersboutique",
+      "name": "Fighters Boutique",
+      "domain": "fightersboutique.com",
+      "country": "US",
+      "currency": "USD",
+      "type": "retailer",
+      "totalGloves": 237,
+      "inStockGloves": 198,
+      "participatesInComparisons": 32,
+      "uniqueComparisonsEnabled": 13,
       "bestPriceCount": 8
     },
     {
@@ -273,7 +273,7 @@
       "inStockGloves": 45,
       "participatesInComparisons": 28,
       "uniqueComparisonsEnabled": 8,
-      "bestPriceCount": 21
+      "bestPriceCount": 20
     },
     {
       "storeId": "titleboxing",
@@ -283,7 +283,7 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 154,
-      "inStockGloves": 148,
+      "inStockGloves": 147,
       "participatesInComparisons": 27,
       "uniqueComparisonsEnabled": 6,
       "bestPriceCount": 6
@@ -419,6 +419,19 @@
       "bestPriceCount": 7
     },
     {
+      "storeId": "punchequipment",
+      "name": "Punch Equipment",
+      "domain": "punchequipment.com",
+      "country": "AU",
+      "currency": "AUD",
+      "type": "brand",
+      "totalGloves": 50,
+      "inStockGloves": 48,
+      "participatesInComparisons": 6,
+      "uniqueComparisonsEnabled": 6,
+      "bestPriceCount": 5
+    },
+    {
       "storeId": "hitnmove",
       "name": "Hit N Move",
       "domain": "hitnmove.com",
@@ -430,19 +443,6 @@
       "participatesInComparisons": 6,
       "uniqueComparisonsEnabled": 4,
       "bestPriceCount": 0
-    },
-    {
-      "storeId": "punchequipment",
-      "name": "Punch Equipment",
-      "domain": "punchequipment.com",
-      "country": "AU",
-      "currency": "AUD",
-      "type": "brand",
-      "totalGloves": 50,
-      "inStockGloves": 37,
-      "participatesInComparisons": 5,
-      "uniqueComparisonsEnabled": 5,
-      "bestPriceCount": 4
     },
     {
       "storeId": "revgear",
@@ -504,7 +504,7 @@
       "currency": "USD",
       "type": "brand",
       "totalGloves": 118,
-      "inStockGloves": 108,
+      "inStockGloves": 109,
       "participatesInComparisons": 1,
       "uniqueComparisonsEnabled": 1,
       "bestPriceCount": 0
