@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:35:57.185Z",
+  "generatedAt": "2026-12-29T16:49:42.163Z",
   "totalComparedProducts": 376,
   "stores": [
     {
@@ -26,7 +26,7 @@
       "inStockGloves": 419,
       "participatesInComparisons": 105,
       "uniqueComparisonsEnabled": 48,
-      "bestPriceCount": 40
+      "bestPriceCount": 39
     },
     {
       "storeId": "combatarena",
@@ -38,7 +38,7 @@
       "totalGloves": 435,
       "inStockGloves": 368,
       "participatesInComparisons": 98,
-      "uniqueComparisonsEnabled": 28,
+      "uniqueComparisonsEnabled": 27,
       "bestPriceCount": 30
     },
     {
@@ -155,7 +155,7 @@
       "totalGloves": 45,
       "inStockGloves": 44,
       "participatesInComparisons": 36,
-      "uniqueComparisonsEnabled": 8,
+      "uniqueComparisonsEnabled": 7,
       "bestPriceCount": 1
     },
     {
@@ -221,7 +221,7 @@
       "inStockGloves": 41,
       "participatesInComparisons": 32,
       "uniqueComparisonsEnabled": 7,
-      "bestPriceCount": 9
+      "bestPriceCount": 8
     },
     {
       "storeId": "fightersboutique",
@@ -231,7 +231,7 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 237,
-      "inStockGloves": 198,
+      "inStockGloves": 197,
       "participatesInComparisons": 32,
       "uniqueComparisonsEnabled": 13,
       "bestPriceCount": 8
@@ -289,6 +289,19 @@
       "bestPriceCount": 6
     },
     {
+      "storeId": "fight2win",
+      "name": "Fight2Win",
+      "domain": "fight2win.nl",
+      "country": "NL",
+      "currency": "EUR",
+      "type": "retailer",
+      "totalGloves": 270,
+      "inStockGloves": 193,
+      "participatesInComparisons": 25,
+      "uniqueComparisonsEnabled": 6,
+      "bestPriceCount": 3
+    },
+    {
       "storeId": "rival-eu",
       "name": "Rival Boxing Europe",
       "domain": "rivalboxinggear.es",
@@ -302,19 +315,6 @@
       "bestPriceCount": 0
     },
     {
-      "storeId": "fight2win",
-      "name": "Fight2Win",
-      "domain": "fight2win.nl",
-      "country": "NL",
-      "currency": "EUR",
-      "type": "retailer",
-      "totalGloves": 270,
-      "inStockGloves": 180,
-      "participatesInComparisons": 22,
-      "uniqueComparisonsEnabled": 6,
-      "bestPriceCount": 3
-    },
-    {
       "storeId": "phenomboxing",
       "name": "Phenom Boxing",
       "domain": "phenomboxing.com",
@@ -325,7 +325,7 @@
       "inStockGloves": 27,
       "participatesInComparisons": 18,
       "uniqueComparisonsEnabled": 16,
-      "bestPriceCount": 11
+      "bestPriceCount": 10
     },
     {
       "storeId": "strikingsupply",
@@ -517,7 +517,7 @@
       "currency": "EUR",
       "type": "brand",
       "totalGloves": 154,
-      "inStockGloves": 144,
+      "inStockGloves": 146,
       "participatesInComparisons": 1,
       "uniqueComparisonsEnabled": 0,
       "bestPriceCount": 0
