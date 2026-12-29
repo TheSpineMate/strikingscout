@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T16:49:42.163Z",
-  "totalComparedProducts": 376,
+  "generatedAt": "2026-12-29T22:15:20.049Z",
+  "totalComparedProducts": 375,
   "stores": [
     {
       "storeId": "thefightfactory",
@@ -23,7 +23,7 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 869,
-      "inStockGloves": 419,
+      "inStockGloves": 418,
       "participatesInComparisons": 105,
       "uniqueComparisonsEnabled": 48,
       "bestPriceCount": 39
@@ -36,9 +36,9 @@
       "currency": "EUR",
       "type": "retailer",
       "totalGloves": 435,
-      "inStockGloves": 368,
-      "participatesInComparisons": 98,
-      "uniqueComparisonsEnabled": 27,
+      "inStockGloves": 367,
+      "participatesInComparisons": 97,
+      "uniqueComparisonsEnabled": 26,
       "bestPriceCount": 30
     },
     {
@@ -101,10 +101,10 @@
       "currency": "USD",
       "type": "brand",
       "totalGloves": 225,
-      "inStockGloves": 224,
-      "participatesInComparisons": 45,
-      "uniqueComparisonsEnabled": 20,
-      "bestPriceCount": 25
+      "inStockGloves": 223,
+      "participatesInComparisons": 44,
+      "uniqueComparisonsEnabled": 19,
+      "bestPriceCount": 23
     },
     {
       "storeId": "muaythailand",
@@ -127,10 +127,10 @@
       "currency": "GBP",
       "type": "brand",
       "totalGloves": 547,
-      "inStockGloves": 238,
+      "inStockGloves": 242,
       "participatesInComparisons": 41,
       "uniqueComparisonsEnabled": 18,
-      "bestPriceCount": 10
+      "bestPriceCount": 11
     },
     {
       "storeId": "muaythaifightgear",
@@ -192,7 +192,7 @@
       "currency": "THB",
       "type": "retailer",
       "totalGloves": 357,
-      "inStockGloves": 328,
+      "inStockGloves": 327,
       "participatesInComparisons": 33,
       "uniqueComparisonsEnabled": 13,
       "bestPriceCount": 33
@@ -257,7 +257,7 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 71,
-      "inStockGloves": 36,
+      "inStockGloves": 37,
       "participatesInComparisons": 30,
       "uniqueComparisonsEnabled": 6,
       "bestPriceCount": 4
