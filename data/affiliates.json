@@ -1,5 +1,5 @@
 [
-  { "storeId": "mmawarehouse", "program": "In-house", "signupUrl": "https://www.mmawarehouse.com/pages/affiliates", "commission": "", "cookieDays": 30, "status": "pending", "linkTemplate": "" },
+  { "storeId": "mmawarehouse", "program": "UpPromote", "signupUrl": "https://www.mmawarehouse.com/pages/become-affiliate", "commission": "5-10%", "cookieDays": 30, "status": "active", "linkTemplate": "{url}?sca_ref=13035469.fohG3KX61JV7hT2O" },
   { "storeId": "proboxing", "program": "", "signupUrl": "https://proboxingsupplies.com/pages/contact", "commission": "", "cookieDays": 30, "status": "pending", "linkTemplate": "" },
   { "storeId": "boxupnation", "program": "", "signupUrl": "https://boxupnation.com/pages/contact", "commission": "", "cookieDays": 30, "status": "pending", "linkTemplate": "" },
   { "storeId": "fightersboutique", "program": "", "signupUrl": "https://fightersboutique.com/pages/contact", "commission": "", "cookieDays": 30, "status": "pending", "linkTemplate": "" },

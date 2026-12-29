@@ -81,7 +81,7 @@ async function runTests() {
   assert.equal(affByStore.get('revgear')?.program, 'Awin');
   assert.equal(affByStore.get('engageind')?.program, 'Shopify Collabs');
   assert.equal(affByStore.get('phantom-athletics')?.program, 'Shopify Collabs');
-  assert.equal(affByStore.get('mmawarehouse')?.program, 'In-house');
+  assert.equal(affByStore.get('mmawarehouse')?.program, 'UpPromote');
   assert.equal(affByStore.get('fairtex-us')?.program, '');
 
   assert.equal(encodeHandleSafe('adidas®-hybrid-80-gloves'), 'adidas%C2%AE-hybrid-80-gloves', 'Non-ASCII ® must be percent-encoded');
