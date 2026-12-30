@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T04:49:36.787Z",
+  "generatedAt": "2026-12-30T11:55:31.603Z",
   "totalComparedProducts": 375,
   "stores": [
     {
@@ -9,11 +9,11 @@
       "country": "AU",
       "currency": "AUD",
       "type": "retailer",
-      "totalGloves": 484,
-      "inStockGloves": 391,
-      "participatesInComparisons": 121,
+      "totalGloves": 485,
+      "inStockGloves": 392,
+      "participatesInComparisons": 122,
       "uniqueComparisonsEnabled": 59,
-      "bestPriceCount": 29
+      "bestPriceCount": 30
     },
     {
       "storeId": "made4fighters",
@@ -25,7 +25,7 @@
       "totalGloves": 869,
       "inStockGloves": 418,
       "participatesInComparisons": 105,
-      "uniqueComparisonsEnabled": 48,
+      "uniqueComparisonsEnabled": 47,
       "bestPriceCount": 39
     },
     {
@@ -36,7 +36,7 @@
       "currency": "EUR",
       "type": "retailer",
       "totalGloves": 435,
-      "inStockGloves": 367,
+      "inStockGloves": 372,
       "participatesInComparisons": 97,
       "uniqueComparisonsEnabled": 26,
       "bestPriceCount": 31
@@ -62,7 +62,7 @@
       "currency": "AUD",
       "type": "retailer",
       "totalGloves": 413,
-      "inStockGloves": 299,
+      "inStockGloves": 300,
       "participatesInComparisons": 70,
       "uniqueComparisonsEnabled": 25,
       "bestPriceCount": 29
@@ -103,7 +103,7 @@
       "totalGloves": 225,
       "inStockGloves": 222,
       "participatesInComparisons": 44,
-      "uniqueComparisonsEnabled": 19,
+      "uniqueComparisonsEnabled": 18,
       "bestPriceCount": 23
     },
     {
@@ -129,8 +129,8 @@
       "totalGloves": 547,
       "inStockGloves": 241,
       "participatesInComparisons": 41,
-      "uniqueComparisonsEnabled": 18,
-      "bestPriceCount": 10
+      "uniqueComparisonsEnabled": 17,
+      "bestPriceCount": 9
     },
     {
       "storeId": "muaythaifightgear",
@@ -257,7 +257,7 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 71,
-      "inStockGloves": 37,
+      "inStockGloves": 36,
       "participatesInComparisons": 30,
       "uniqueComparisonsEnabled": 6,
       "bestPriceCount": 4
@@ -295,7 +295,7 @@
       "country": "NL",
       "currency": "EUR",
       "type": "retailer",
-      "totalGloves": 270,
+      "totalGloves": 267,
       "inStockGloves": 193,
       "participatesInComparisons": 25,
       "uniqueComparisonsEnabled": 6,
