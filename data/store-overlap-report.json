@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T16:49:29.954Z",
-  "totalComparedProducts": 373,
+  "generatedAt": "2026-12-30T22:07:33.491Z",
+  "totalComparedProducts": 372,
   "stores": [
     {
       "storeId": "thefightfactory",
@@ -26,7 +26,7 @@
       "inStockGloves": 418,
       "participatesInComparisons": 104,
       "uniqueComparisonsEnabled": 46,
-      "bestPriceCount": 43
+      "bestPriceCount": 44
     },
     {
       "storeId": "combatarena",
@@ -36,10 +36,10 @@
       "currency": "EUR",
       "type": "retailer",
       "totalGloves": 435,
-      "inStockGloves": 372,
-      "participatesInComparisons": 97,
-      "uniqueComparisonsEnabled": 26,
-      "bestPriceCount": 31
+      "inStockGloves": 371,
+      "participatesInComparisons": 96,
+      "uniqueComparisonsEnabled": 25,
+      "bestPriceCount": 30
     },
     {
       "storeId": "mmafightstore",
@@ -65,7 +65,7 @@
       "inStockGloves": 162,
       "participatesInComparisons": 70,
       "uniqueComparisonsEnabled": 32,
-      "bestPriceCount": 26
+      "bestPriceCount": 27
     },
     {
       "storeId": "fightequipmentuk",
@@ -75,10 +75,10 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 505,
-      "inStockGloves": 254,
-      "participatesInComparisons": 66,
+      "inStockGloves": 253,
+      "participatesInComparisons": 65,
       "uniqueComparisonsEnabled": 25,
-      "bestPriceCount": 24
+      "bestPriceCount": 23
     },
     {
       "storeId": "fight-trade",
@@ -102,8 +102,8 @@
       "type": "brand",
       "totalGloves": 225,
       "inStockGloves": 222,
-      "participatesInComparisons": 44,
-      "uniqueComparisonsEnabled": 18,
+      "participatesInComparisons": 43,
+      "uniqueComparisonsEnabled": 17,
       "bestPriceCount": 23
     },
     {
@@ -217,9 +217,9 @@
       "country": "US",
       "currency": "USD",
       "type": "retailer",
-      "totalGloves": 101,
-      "inStockGloves": 41,
-      "participatesInComparisons": 32,
+      "totalGloves": 102,
+      "inStockGloves": 42,
+      "participatesInComparisons": 33,
       "uniqueComparisonsEnabled": 7,
       "bestPriceCount": 8
     },
