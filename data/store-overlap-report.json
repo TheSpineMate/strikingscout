@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T11:55:31.603Z",
-  "totalComparedProducts": 375,
+  "generatedAt": "2026-12-30T16:49:29.954Z",
+  "totalComparedProducts": 373,
   "stores": [
     {
       "storeId": "thefightfactory",
@@ -24,9 +24,9 @@
       "type": "retailer",
       "totalGloves": 869,
       "inStockGloves": 418,
-      "participatesInComparisons": 105,
-      "uniqueComparisonsEnabled": 47,
-      "bestPriceCount": 39
+      "participatesInComparisons": 104,
+      "uniqueComparisonsEnabled": 46,
+      "bestPriceCount": 43
     },
     {
       "storeId": "combatarena",
@@ -42,19 +42,6 @@
       "bestPriceCount": 31
     },
     {
-      "storeId": "boxfituk",
-      "name": "Boxfit UK",
-      "domain": "boxfituk.com",
-      "country": "GB",
-      "currency": "GBP",
-      "type": "retailer",
-      "totalGloves": 226,
-      "inStockGloves": 164,
-      "participatesInComparisons": 72,
-      "uniqueComparisonsEnabled": 34,
-      "bestPriceCount": 28
-    },
-    {
       "storeId": "mmafightstore",
       "name": "MMA Fight Store",
       "domain": "mmafightstore.com.au",
@@ -68,6 +55,19 @@
       "bestPriceCount": 29
     },
     {
+      "storeId": "boxfituk",
+      "name": "Boxfit UK",
+      "domain": "boxfituk.com",
+      "country": "GB",
+      "currency": "GBP",
+      "type": "retailer",
+      "totalGloves": 225,
+      "inStockGloves": 162,
+      "participatesInComparisons": 70,
+      "uniqueComparisonsEnabled": 32,
+      "bestPriceCount": 26
+    },
+    {
       "storeId": "fightequipmentuk",
       "name": "Fight Equipment UK",
       "domain": "fightequipmentuk.com",
@@ -75,10 +75,10 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 505,
-      "inStockGloves": 252,
-      "participatesInComparisons": 65,
+      "inStockGloves": 254,
+      "participatesInComparisons": 66,
       "uniqueComparisonsEnabled": 25,
-      "bestPriceCount": 23
+      "bestPriceCount": 24
     },
     {
       "storeId": "fight-trade",
@@ -130,7 +130,7 @@
       "inStockGloves": 241,
       "participatesInComparisons": 41,
       "uniqueComparisonsEnabled": 17,
-      "bestPriceCount": 9
+      "bestPriceCount": 10
     },
     {
       "storeId": "muaythaifightgear",
@@ -271,9 +271,9 @@
       "type": "retailer",
       "totalGloves": 104,
       "inStockGloves": 45,
-      "participatesInComparisons": 28,
-      "uniqueComparisonsEnabled": 8,
-      "bestPriceCount": 20
+      "participatesInComparisons": 27,
+      "uniqueComparisonsEnabled": 7,
+      "bestPriceCount": 19
     },
     {
       "storeId": "titleboxing",
@@ -403,7 +403,7 @@
       "inStockGloves": 75,
       "participatesInComparisons": 9,
       "uniqueComparisonsEnabled": 1,
-      "bestPriceCount": 4
+      "bestPriceCount": 6
     },
     {
       "storeId": "engageind",
@@ -517,7 +517,7 @@
       "currency": "EUR",
       "type": "brand",
       "totalGloves": 154,
-      "inStockGloves": 146,
+      "inStockGloves": 147,
       "participatesInComparisons": 1,
       "uniqueComparisonsEnabled": 0,
       "bestPriceCount": 0
