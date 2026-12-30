@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:15:20.049Z",
+  "generatedAt": "2026-12-30T04:49:36.787Z",
   "totalComparedProducts": 375,
   "stores": [
     {
@@ -10,8 +10,8 @@
       "currency": "AUD",
       "type": "retailer",
       "totalGloves": 484,
-      "inStockGloves": 393,
-      "participatesInComparisons": 122,
+      "inStockGloves": 391,
+      "participatesInComparisons": 121,
       "uniqueComparisonsEnabled": 59,
       "bestPriceCount": 29
     },
@@ -39,7 +39,7 @@
       "inStockGloves": 367,
       "participatesInComparisons": 97,
       "uniqueComparisonsEnabled": 26,
-      "bestPriceCount": 30
+      "bestPriceCount": 31
     },
     {
       "storeId": "boxfituk",
@@ -62,7 +62,7 @@
       "currency": "AUD",
       "type": "retailer",
       "totalGloves": 413,
-      "inStockGloves": 298,
+      "inStockGloves": 299,
       "participatesInComparisons": 70,
       "uniqueComparisonsEnabled": 25,
       "bestPriceCount": 29
@@ -101,7 +101,7 @@
       "currency": "USD",
       "type": "brand",
       "totalGloves": 225,
-      "inStockGloves": 223,
+      "inStockGloves": 222,
       "participatesInComparisons": 44,
       "uniqueComparisonsEnabled": 19,
       "bestPriceCount": 23
@@ -127,10 +127,10 @@
       "currency": "GBP",
       "type": "brand",
       "totalGloves": 547,
-      "inStockGloves": 242,
+      "inStockGloves": 241,
       "participatesInComparisons": 41,
       "uniqueComparisonsEnabled": 18,
-      "bestPriceCount": 11
+      "bestPriceCount": 10
     },
     {
       "storeId": "muaythaifightgear",
