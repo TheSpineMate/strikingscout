@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T22:07:33.491Z",
-  "totalComparedProducts": 372,
+  "generatedAt": "2026-12-31T04:49:44.568Z",
+  "totalComparedProducts": 374,
   "stores": [
     {
       "storeId": "thefightfactory",
@@ -9,11 +9,11 @@
       "country": "AU",
       "currency": "AUD",
       "type": "retailer",
-      "totalGloves": 485,
-      "inStockGloves": 392,
-      "participatesInComparisons": 122,
-      "uniqueComparisonsEnabled": 59,
-      "bestPriceCount": 30
+      "totalGloves": 487,
+      "inStockGloves": 401,
+      "participatesInComparisons": 124,
+      "uniqueComparisonsEnabled": 61,
+      "bestPriceCount": 31
     },
     {
       "storeId": "made4fighters",
@@ -49,7 +49,7 @@
       "currency": "AUD",
       "type": "retailer",
       "totalGloves": 413,
-      "inStockGloves": 300,
+      "inStockGloves": 299,
       "participatesInComparisons": 70,
       "uniqueComparisonsEnabled": 25,
       "bestPriceCount": 29
@@ -75,8 +75,8 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 505,
-      "inStockGloves": 253,
-      "participatesInComparisons": 65,
+      "inStockGloves": 252,
+      "participatesInComparisons": 64,
       "uniqueComparisonsEnabled": 25,
       "bestPriceCount": 23
     },
@@ -88,7 +88,7 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 251,
-      "inStockGloves": 236,
+      "inStockGloves": 235,
       "participatesInComparisons": 57,
       "uniqueComparisonsEnabled": 17,
       "bestPriceCount": 22
@@ -120,19 +120,6 @@
       "bestPriceCount": 9
     },
     {
-      "storeId": "venum-uk",
-      "name": "Venum UK",
-      "domain": "uk.venum.com",
-      "country": "GB",
-      "currency": "GBP",
-      "type": "brand",
-      "totalGloves": 547,
-      "inStockGloves": 241,
-      "participatesInComparisons": 41,
-      "uniqueComparisonsEnabled": 17,
-      "bestPriceCount": 10
-    },
-    {
       "storeId": "muaythaifightgear",
       "name": "Muay Thai Fight Gear",
       "domain": "muaythaifightgear.com.au",
@@ -141,9 +128,22 @@
       "type": "retailer",
       "totalGloves": 76,
       "inStockGloves": 75,
-      "participatesInComparisons": 40,
-      "uniqueComparisonsEnabled": 19,
-      "bestPriceCount": 19
+      "participatesInComparisons": 41,
+      "uniqueComparisonsEnabled": 20,
+      "bestPriceCount": 20
+    },
+    {
+      "storeId": "venum-uk",
+      "name": "Venum UK",
+      "domain": "uk.venum.com",
+      "country": "GB",
+      "currency": "GBP",
+      "type": "brand",
+      "totalGloves": 547,
+      "inStockGloves": 243,
+      "participatesInComparisons": 41,
+      "uniqueComparisonsEnabled": 17,
+      "bestPriceCount": 10
     },
     {
       "storeId": "rival-au",
@@ -193,9 +193,9 @@
       "type": "retailer",
       "totalGloves": 357,
       "inStockGloves": 327,
-      "participatesInComparisons": 33,
-      "uniqueComparisonsEnabled": 13,
-      "bestPriceCount": 33
+      "participatesInComparisons": 34,
+      "uniqueComparisonsEnabled": 14,
+      "bestPriceCount": 34
     },
     {
       "storeId": "rival-ca",
@@ -221,7 +221,7 @@
       "inStockGloves": 42,
       "participatesInComparisons": 33,
       "uniqueComparisonsEnabled": 7,
-      "bestPriceCount": 8
+      "bestPriceCount": 7
     },
     {
       "storeId": "fightersboutique",
@@ -273,7 +273,7 @@
       "inStockGloves": 45,
       "participatesInComparisons": 27,
       "uniqueComparisonsEnabled": 7,
-      "bestPriceCount": 19
+      "bestPriceCount": 20
     },
     {
       "storeId": "titleboxing",
