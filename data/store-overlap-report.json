@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T04:49:27.411Z",
+  "generatedAt": "2027-01-01T12:51:54.409Z",
   "totalComparedProducts": 380,
   "stores": [
     {
@@ -10,7 +10,7 @@
       "currency": "AUD",
       "type": "retailer",
       "totalGloves": 487,
-      "inStockGloves": 401,
+      "inStockGloves": 400,
       "participatesInComparisons": 124,
       "uniqueComparisonsEnabled": 60,
       "bestPriceCount": 31
@@ -75,7 +75,7 @@
       "currency": "AUD",
       "type": "retailer",
       "totalGloves": 413,
-      "inStockGloves": 299,
+      "inStockGloves": 298,
       "participatesInComparisons": 70,
       "uniqueComparisonsEnabled": 24,
       "bestPriceCount": 28
