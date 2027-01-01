@@ -8,7 +8,7 @@
     "date": "2027-01-01"
   },
   "/muay-thai-gloves/": {
-    "hash": "8afd3e1b774a9480d1a6",
+    "hash": "aa3fa2b6376c1eadca85",
     "date": "2027-01-01"
   },
   "/sparring-gloves/": {
@@ -36,11 +36,11 @@
     "date": "2026-12-31"
   },
   "/boxing-gloves/14-oz/": {
-    "hash": "65d9bf3c7e3c728e7a97",
+    "hash": "c00267e44cb841780894",
     "date": "2027-01-01"
   },
   "/boxing-gloves/16-oz/": {
-    "hash": "e76ca8658b83c1745364",
+    "hash": "b2262a48d678eb411f5b",
     "date": "2027-01-01"
   },
   "/boxing-gloves/18-oz/": {
@@ -140,27 +140,27 @@
     "date": "2026-12-31"
   },
   "/boxing-gloves/16-oz-velcro/": {
-    "hash": "f231d68c4e0bf81d0a7b",
+    "hash": "64843c59ad4b206fb4d3",
     "date": "2027-01-01"
   },
   "/muay-thai-gloves/8-oz/": {
-    "hash": "ddd945f3f611a3de141a",
+    "hash": "ecded45a26fc92c9e8b9",
     "date": "2027-01-01"
   },
   "/muay-thai-gloves/10-oz/": {
-    "hash": "6472e228e34ac3f43375",
-    "date": "2026-12-31"
+    "hash": "28aa257ce7776381feb6",
+    "date": "2027-01-01"
   },
   "/muay-thai-gloves/12-oz/": {
-    "hash": "d12a04191d1bf8d8e034",
+    "hash": "2aec93987dd3a8074975",
     "date": "2027-01-01"
   },
   "/muay-thai-gloves/14-oz/": {
-    "hash": "53a87b9ed592ab0276d2",
-    "date": "2026-12-31"
+    "hash": "0801f8bbdba276d03484",
+    "date": "2027-01-01"
   },
   "/muay-thai-gloves/16-oz/": {
-    "hash": "7b2a4afc49bb860691fe",
+    "hash": "1d77615b44eb6d7ef492",
     "date": "2027-01-01"
   },
   "/muay-thai-gloves/18-oz/": {
@@ -168,7 +168,7 @@
     "date": "2026-12-28"
   },
   "/muay-thai-gloves/velcro/": {
-    "hash": "a392580709728ac6ef84",
+    "hash": "5fed66969ea3dbc06025",
     "date": "2027-01-01"
   },
   "/muay-thai-gloves/lace-up/": {
@@ -176,7 +176,7 @@
     "date": "2026-12-31"
   },
   "/muay-thai-gloves/leather/": {
-    "hash": "c132c0b490f0d2579dde",
+    "hash": "e131dcbb43d7277e2082",
     "date": "2027-01-01"
   },
   "/muay-thai-gloves/microfiber/": {
@@ -188,11 +188,11 @@
     "date": "2027-01-01"
   },
   "/muay-thai-gloves/under-100/": {
-    "hash": "fc0ce59c3f248a52e7a8",
+    "hash": "c289bebabb8b34a3a99a",
     "date": "2027-01-01"
   },
   "/muay-thai-gloves/under-150/": {
-    "hash": "dadaff617a3ed54005bd",
+    "hash": "eb48e3298268a9d38126",
     "date": "2027-01-01"
   },
   "/muay-thai-gloves/pro-tier-200-plus/": {
@@ -200,7 +200,7 @@
     "date": "2026-12-31"
   },
   "/muay-thai-gloves/black/": {
-    "hash": "0d55090e21ad91ea6ffe",
+    "hash": "2f70e2e7dea5325bbcf5",
     "date": "2027-01-01"
   },
   "/muay-thai-gloves/white/": {
@@ -232,11 +232,11 @@
     "date": "2026-12-26"
   },
   "/muay-thai-gloves/black-16-oz/": {
-    "hash": "b7f8d5d4bcadfe04de0e",
-    "date": "2026-12-31"
+    "hash": "43ed92b910f77e966a11",
+    "date": "2027-01-01"
   },
   "/muay-thai-gloves/white-16-oz/": {
-    "hash": "afc163a6bf17b9816d61",
+    "hash": "ecf654faee5f4bf64573",
     "date": "2027-01-01"
   },
   "/muay-thai-gloves/red-16-oz/": {
@@ -244,11 +244,11 @@
     "date": "2026-12-31"
   },
   "/muay-thai-gloves/16-oz-leather/": {
-    "hash": "cc6d0f035672cda8e6d4",
+    "hash": "0d1ae85f41794879907a",
     "date": "2027-01-01"
   },
   "/muay-thai-gloves/12-oz-leather/": {
-    "hash": "037090060a529e3a3b49",
+    "hash": "6ed4b0ee770f2083ded6",
     "date": "2027-01-01"
   },
   "/muay-thai-gloves/16-oz-lace-up/": {
@@ -256,7 +256,7 @@
     "date": "2026-12-31"
   },
   "/muay-thai-gloves/16-oz-velcro/": {
-    "hash": "16303d05b254780c5d86",
+    "hash": "c4639864a8a21a52a3c4",
     "date": "2027-01-01"
   },
   "/sparring-gloves/12-oz/": {
@@ -336,8 +336,8 @@
     "date": "2027-01-01"
   },
   "/sparring-gloves/black-16-oz/": {
-    "hash": "50b87abc583c8a667094",
-    "date": "2026-12-31"
+    "hash": "8bd6ea7638e8ffb7117f",
+    "date": "2027-01-01"
   },
   "/sparring-gloves/white-16-oz/": {
     "hash": "ade80d6f5f697442ed86",
@@ -552,8 +552,8 @@
     "date": "2026-12-18"
   },
   "/brands/twins-special/": {
-    "hash": "2a056a089c75a68e49de",
-    "date": "2026-12-31"
+    "hash": "adb185b73a641d59d8eb",
+    "date": "2027-01-01"
   },
   "/brands/leone-1947/": {
     "hash": "fc1ca11a722a6e1e7804",
@@ -848,8 +848,8 @@
     "date": "2026-12-31"
   },
   "/p/rival-rb1-ultra-bag/": {
-    "hash": "f124ab4211fdf58096a1",
-    "date": "2026-12-31"
+    "hash": "e2c758695cd3b174fdcb",
+    "date": "2027-01-01"
   },
   "/p/rival-edition-guerrero-p4p-rfx/": {
     "hash": "ce572687068a5fea8923",
@@ -885,10 +885,6 @@
   },
   "/p/venum-elite-evo/": {
     "hash": "5eb395ebd84931a7b31c",
-    "date": "2026-12-31"
-  },
-  "/p/twins-special-fbgvl3-63/": {
-    "hash": "878e4158cf013784731d",
     "date": "2026-12-31"
   },
   "/p/fairtex-bgv1-falcon/": {
@@ -1018,6 +1014,10 @@
   "/p/fairtex-bgv1-edition-falcon-limited/": {
     "hash": "3a35be3d1b1f0194798a",
     "date": "2026-12-06"
+  },
+  "/p/twins-special-fbgvl3-63/": {
+    "hash": "77e1eb9f8499d1096207",
+    "date": "2027-01-01"
   },
   "/p/pro-box-essential/": {
     "hash": "6b7394cb4e4a55302352",
