@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T21:54:00.278Z",
-  "totalComparedProducts": 381,
+  "generatedAt": "2027-01-01T04:49:27.411Z",
+  "totalComparedProducts": 380,
   "stores": [
     {
       "storeId": "thefightfactory",
@@ -23,9 +23,9 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 869,
-      "inStockGloves": 417,
-      "participatesInComparisons": 105,
-      "uniqueComparisonsEnabled": 46,
+      "inStockGloves": 414,
+      "participatesInComparisons": 104,
+      "uniqueComparisonsEnabled": 45,
       "bestPriceCount": 30
     },
     {
@@ -63,9 +63,9 @@
       "type": "retailer",
       "totalGloves": 502,
       "inStockGloves": 277,
-      "participatesInComparisons": 73,
-      "uniqueComparisonsEnabled": 31,
-      "bestPriceCount": 32
+      "participatesInComparisons": 72,
+      "uniqueComparisonsEnabled": 30,
+      "bestPriceCount": 31
     },
     {
       "storeId": "mmafightstore",
