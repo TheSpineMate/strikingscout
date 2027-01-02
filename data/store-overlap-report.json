@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T22:17:10.668Z",
+  "generatedAt": "2027-01-02T04:49:24.894Z",
   "totalComparedProducts": 379,
   "stores": [
     {
@@ -10,9 +10,9 @@
       "currency": "AUD",
       "type": "retailer",
       "totalGloves": 487,
-      "inStockGloves": 400,
+      "inStockGloves": 399,
       "participatesInComparisons": 124,
-      "uniqueComparisonsEnabled": 60,
+      "uniqueComparisonsEnabled": 61,
       "bestPriceCount": 31
     },
     {
@@ -36,7 +36,7 @@
       "currency": "EUR",
       "type": "retailer",
       "totalGloves": 435,
-      "inStockGloves": 373,
+      "inStockGloves": 372,
       "participatesInComparisons": 97,
       "uniqueComparisonsEnabled": 26,
       "bestPriceCount": 30
@@ -49,7 +49,7 @@
       "currency": "GBP",
       "type": "retailer",
       "totalGloves": 225,
-      "inStockGloves": 161,
+      "inStockGloves": 160,
       "participatesInComparisons": 75,
       "uniqueComparisonsEnabled": 36,
       "bestPriceCount": 29
@@ -75,7 +75,7 @@
       "currency": "AUD",
       "type": "retailer",
       "totalGloves": 413,
-      "inStockGloves": 298,
+      "inStockGloves": 297,
       "participatesInComparisons": 70,
       "uniqueComparisonsEnabled": 24,
       "bestPriceCount": 28
@@ -257,10 +257,10 @@
       "currency": "USD",
       "type": "retailer",
       "totalGloves": 71,
-      "inStockGloves": 36,
-      "participatesInComparisons": 30,
+      "inStockGloves": 35,
+      "participatesInComparisons": 29,
       "uniqueComparisonsEnabled": 6,
-      "bestPriceCount": 4
+      "bestPriceCount": 3
     },
     {
       "storeId": "classicfightshop",
@@ -376,8 +376,8 @@
       "totalGloves": 30,
       "inStockGloves": 24,
       "participatesInComparisons": 11,
-      "uniqueComparisonsEnabled": 6,
-      "bestPriceCount": 9
+      "uniqueComparisonsEnabled": 7,
+      "bestPriceCount": 10
     },
     {
       "storeId": "proboxing",
